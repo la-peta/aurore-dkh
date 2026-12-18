@@ -281,12 +281,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @keyframes fl-quoi{30%{transform:rotate(18deg) scale(1.25)}60%{transform:rotate(-10deg) scale(1.1)}}
 .fl [data-count]{font-variant-numeric:tabular-nums}
 /* blocs arrondis en haut ET en bas ; les suivants se glissent dessous */
-.fl #parle,.fl #raisons,.fl #nutrition,.fl #avis,.fl #faq{border-radius:var(--r);box-shadow:0 -22px 60px rgba(43,36,32,.09),0 22px 60px rgba(43,36,32,.14)}
-.fl #parle,.fl #nutrition{z-index:6}.fl #raisons,.fl #avis{z-index:5}.fl #faq{z-index:4}
-.fl #raisons::before,.fl #moi::before,.fl #avis::before,.fl #faq::before,.fl #guide::before{content:"";display:block;height:var(--r)}
+.fl #raisons,.fl #nutrition,.fl #avis,.fl #faq{border-radius:var(--r);box-shadow:0 -22px 60px rgba(43,36,32,.09),0 22px 60px rgba(43,36,32,.14)}
+.fl #nutrition{z-index:6}.fl #raisons,.fl #avis{z-index:5}.fl #faq{z-index:4}
+.fl #moi::before,.fl #avis::before,.fl #faq::before,.fl #guide::before{content:"";display:block;height:var(--r)}
 .fl #moi,.fl #guide{margin-top:calc(-1*var(--r));border-radius:0;box-shadow:none}
-.fl #etapes,.fl #tarifs{border-radius:0;margin-top:0;box-shadow:none}
-.fl #parle::after,.fl #raisons::after,.fl #moi::after,.fl #quiz::after,.fl #nutrition::after,.fl #avis::after{display:none}
+.fl #parle,.fl #etapes,.fl #tarifs{border-radius:0;margin-top:0;box-shadow:none}
+.fl header.gh+section::after{display:none}
+.fl #raisons::after,.fl #moi::after,.fl #quiz::after,.fl #nutrition::after,.fl #avis::after{display:none}
 </style>
 </head>
 <body>
@@ -485,7 +486,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 <div data-if="mpOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #fff; border-radius: 18px; padding: 14px 16px; font-size: calc(15px - var(--fz))"><span data-v="mpText"></span></p></div>
 </div>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; margin-top: 24px; border-top: 2px solid #463530; padding-top: 36px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; margin-top: 4px">
 <h3 style="font-size: calc(clamp(32px, 4vw, 56px) - var(--fz)); font-weight: 800">Et comment ça se passe<span class="mb"> ?</span></h3>
 <p class="hw2 bas mh">Quatre marches à monter. La première est offerte !<svg class="mh" aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c14 1 29 9 32 28M36 33l-9-6M36 33l5-10"/></svg></p>
 </div>
@@ -691,7 +692,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div aria-hidden="true" style="flex: none; width: 44px; height: 58px; border-radius: 5px 10px 10px 5px; background: #3A4BC2; color: #fff; transform: rotate(-6deg); box-shadow: 4px 6px 0 #E4D6CB; padding: 6px; box-sizing: border-box; font: 800 10px/1 'Bricolage Grotesque', sans-serif">Le guide</div>
 <div style="flex: 1 1 200px">
 <p style="margin: 0; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Guide gratuit</p>
-<h3 style="font-size: calc(clamp(19px, 1.9vw, 24px) - var(--fz)); line-height: 1.1; margin-top: 4px">Reprendre le sport à son rythme</h3>
+<h3 style="font-size: calc(clamp(19px, 1.9vw, 24px) - var(--fz)); line-height: 1.1; margin-top: 4px">Alimentation pleine santé</h3>
 </div>
 <button type="button" class="btn" data-ouvrir="guide" style="background: #3A4BC2; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Télécharger mon guide</button>
 </div>
@@ -857,18 +858,17 @@ if(c.componentDidMount)c.componentDidMount();
 <button type="button" class="x" data-fermer aria-label="Fermer">×</button>
 <div class="col">
 <h2 id="dg-t">Ton guide gratuit</h2>
-<p style="margin: 0">« Reprendre le sport à son rythme » : laisse-moi ton e-mail, je te l'envoie tout de suite.</p>
+<p style="margin: 0">« Alimentation pleine santé » : des clés pour réussir enfin à manger sereinement. Laisse-moi ton e-mail pour le télécharger.</p>
 <div data-if="guideTodo" style="display: none">
 <div class="col" style="gap: 12px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">Ton e-mail
 <input id="guide-email" type="email" required autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #463530; padding: 0 20px; font: 500 17px 'Instrument Sans', sans-serif; color: #463530; box-sizing: border-box; width: 100%; background: #fff"></label>
 <p id="dg-err" role="alert" hidden style="margin: 0; font-weight: 700; font-size: 14px; color: #B3261E">Il me faut une adresse e-mail valide, par exemple prenom@exemple.fr.</p>
 <button type="button" class="btn" data-click="sendGuide" style="background: #3A4BC2; color: #fff; align-self: flex-start">Recevoir mon guide</button>
-<p class="mini">[TITRE ET CONTENU DU GUIDE À VALIDER]</p>
 </div>
 </div>
 <div data-if="guideDone" style="display: none">
-<p role="status" style="margin: 0; font-weight: 700; color: #3A4BC2">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
+<div class="col" style="gap: 12px; align-items: flex-start"><p role="status" style="margin: 0; font-weight: 700; color: #3A4BC2">Merci ! Ton guide est prêt.</p><a class="btn" href="guide/alimentation-pleine-sante.pdf" download="Alimentation-pleine-sante-Aurore-DKH.pdf" style="background: #3A4BC2; color: #fff">Télécharger le guide (PDF, 11 Mo)</a></div>
 </div>
 </div>
 </dialog>
@@ -966,7 +966,7 @@ if(fine){halo=document.createElement('div');halo.id='flh';halo.setAttribute('ari
 // boutons aimantés
 if(fine)$('.btn').forEach((b)=>{b.addEventListener('pointermove',(e)=>{const r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.22).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.3).toFixed(1)+'px';});b.addEventListener('pointerleave',()=>{b.style.translate='';});});
 // fondu enchaîné quand un choix change l'affichage (durée d'engagement, quiz)
-if(document.startViewTransition&&typeof update==='function'){let want=false;document.addEventListener('click',(e)=>{if(e.target.closest('[data-pick],.pill'))want=true;setTimeout(()=>{want=false;},0);},true);const u0=update;update=function(){if(want){want=false;document.startViewTransition(()=>u0());}else u0();};}
+if(document.startViewTransition&&typeof update==='function'){let want=false;document.addEventListener('click',(e)=>{if(e.isTrusted&&e.target.closest('[data-pick],.pill'))want=true;setTimeout(()=>{want=false;},0);},true);const u0=update;update=function(){if(want){want=false;document.startViewTransition(()=>u0());}else u0();};}
 })();
 </script>
 <script id="pop-js">
@@ -1014,6 +1014,8 @@ document.addEventListener('click',(e)=>{
   else if(/prochains ateliers/.test(s)){e.preventDefault();ouvrir(A);}
   else if(/call Déclic/.test(s)){e.preventDefault();payer({sel:'call'});}
 },true);
+// mobile : les 7 raisons défilent seules toutes les 2 s, jusqu'au premier toucher
+{const cad=document.querySelector('[data-list="mr"]');let tic=0,vu=false,stop=false;if(cad){const pas=()=>{if(stop||!vu||!matchMedia('(max-width:720px)').matches||document.hidden)return;const b=[...cad.querySelectorAll('button')];if(!b.length)return;const i=b.findIndex((x)=>x.getAttribute('aria-pressed')==='true');b[(i+1)%b.length].click();};new IntersectionObserver((es)=>es.forEach((e)=>{vu=e.isIntersecting;}),{threshold:.4}).observe(cad.parentElement);tic=setInterval(pas,2000);document.addEventListener('click',(e)=>{if(e.isTrusted&&e.target.closest('[data-list="mr"]')){stop=true;clearInterval(tic);}},true);}}
 // mobile : carrousel infini des formules
 const mob=matchMedia('(max-width:720px)'),inf=document.querySelector('.inf');
 if(inf){const list=inf.querySelector('[data-list]');let setW=0,rel=0,tm=0,n=0;

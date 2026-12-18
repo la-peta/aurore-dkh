@@ -4,6 +4,7 @@ set -euo pipefail
 rm -rf dist
 mkdir -p dist
 cp -r img dist/img
+cp -r guide dist/guide
 npx --yes html-minifier-terser@7.2.0 \
   --collapse-whitespace --remove-comments \
   --minify-css true --minify-js true \
