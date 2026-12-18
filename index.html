@@ -6,14 +6,14 @@
 <title>Aurore DKH · Coach sportive &amp; nutrition</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Aurore DKH, coach sportive diplômée et nutrition : coaching à domicile ou en visio, premier bilan téléphonique offert.">
-<meta name="theme-color" content="#E4D6CB">
+<meta name="theme-color" content="#F4F1EA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,800;1,800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-/* Palette : sable #E4D6CB, craie #F6F0EA, cuir #5D4842, encre #2B2420, bleu #4A5CD6 (bleu DA #5C6EE8 pour le logo).
+/* Palette : magnésie #F4F1EA, encre #16130F, et les couleurs des disques de compétition (rouge 25 kg, bleu 20, jaune 15, vert 10).
    Idée : la page est un mouvement de force athlétique. La barre de l'en-tête se charge au défilement. */
-:root{--sable:#E4D6CB;--craie:#F6F0EA;--cuir:#5D4842;--encre:#2B2420;--bleu:#4A5CD6;--head:68px}
+:root{--sable:#F4F1EA;--craie:#FBFAF6;--cuir:#16130F;--encre:#16130F;--bleu:#2848DC;--rouge:#E03A2B;--jaune:#F7C520;--vert:#15885A;--head:68px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
 body{margin:0;background:#fff;color:var(--cuir);font:400 18px/1.55 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -37,10 +37,10 @@ p{margin:0}
 button{font-family:inherit}
 
 /* En-tête : la barre */
-header{position:fixed;inset:0 0 auto 0;z-index:30;height:var(--head);background:rgba(228,214,203,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(93,72,66,.15)}
+header{position:fixed;inset:0 0 auto 0;z-index:30;height:var(--head);background:rgba(244,241,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,19,15,.15)}
 header .w{height:100%;display:flex;align-items:center;gap:20px}
 .logo{font:800 30px 'Inter Tight',sans-serif;letter-spacing:-.045em;color:var(--encre);text-decoration:none}
-.logo i{color:#5C6EE8}
+.logo i{color:var(--bleu)}
 .barre{flex:1;display:flex;align-items:center;justify-content:center;height:48px;position:relative;min-width:0}
 .barre{max-width:520px;margin-inline:auto}
 .barre::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;border-radius:3px;background:var(--cuir)}
@@ -55,7 +55,7 @@ header .w{height:100%;display:flex;align-items:center;gap:20px}
 
 /* Hero */
 .hero{background:var(--sable);padding-top:var(--head);overflow:hidden}
-.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-block:clamp(28px,5vw,72px) clamp(48px,7vw,96px)}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-block:clamp(28px,5vw,72px) clamp(48px,7vw,96px)}
 .ht{display:flex;flex-direction:column;gap:26px;align-items:flex-start;min-width:0}
 h1{font-size:clamp(58px,10vw,176px);line-height:.84;font-stretch:62%;animation:pompe 1.6s cubic-bezier(.2,.9,.2,1) .2s both}
 @keyframes pompe{0%{font-stretch:50%}55%{font-stretch:112%}100%{font-stretch:62%}}
@@ -67,6 +67,12 @@ h1{font-size:clamp(58px,10vw,176px);line-height:.84;font-stretch:62%;animation:p
 .note{display:flex;align-items:flex-start;gap:8px;color:var(--encre);transform:rotate(-3deg);margin-left:18px}
 .disque{position:relative;width:min(100%,560px);aspect-ratio:1;justify-self:center;border-radius:50%;background:var(--cuir);padding:9%}
 .disque img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.pile{position:relative;width:min(100%,620px);aspect-ratio:1.06;justify-self:center}
+.pl{position:absolute;aspect-ratio:1;border-radius:50%;animation:roule 1.15s cubic-bezier(.2,.8,.2,1) both}
+.pl svg{display:block;width:100%;height:100%;transform:rotate(var(--roll,0deg))}
+.p1{width:76%;right:-9%;top:-5%;animation-delay:.1s}.p2{width:50%;left:-5%;bottom:-3%;animation-delay:.28s}.p3{width:33%;right:0;bottom:1%;animation-delay:.46s;z-index:3}
+.pile .disque{position:absolute;width:66%;left:13%;top:15%;z-index:2;animation:roule 1.15s cubic-bezier(.2,.8,.2,1) .62s both}
+@keyframes roule{from{transform:translateX(115vw) rotate(500deg)}to{transform:none}}
 .disque svg.tour{position:absolute;inset:0;width:100%;height:100%;animation:tour 40s linear infinite}
 @keyframes tour{to{transform:rotate(360deg)}}
 .run{display:flex;gap:48px;width:max-content;animation:run 34s linear infinite}
@@ -79,8 +85,8 @@ h1{font-size:clamp(58px,10vw,176px);line-height:.84;font-stretch:62%;animation:p
 .ex i{position:relative;display:block;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,1.4,.5,1);transform-style:preserve-3d;font-style:normal}
 .ex[aria-pressed=true] i{transform:rotateY(180deg)}
 .ex b{position:absolute;inset:0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:17%;backface-visibility:hidden;-webkit-backface-visibility:hidden;font:800 clamp(15px,1.9vw,27px)/1.05 'Anybody',sans-serif;font-stretch:78%}
-.ex .av{background:var(--sable);color:var(--encre);box-shadow:inset 0 0 0 clamp(8px,1.2vw,16px) var(--cuir),inset 0 0 0 clamp(11px,1.6vw,21px) var(--sable),inset 0 0 0 clamp(13px,1.8vw,24px) var(--cuir)}
-.ex .ar{background:var(--bleu);color:#fff;transform:rotateY(180deg);font:600 clamp(12.5px,1.25vw,18px)/1.25 'Instrument Sans',sans-serif;box-shadow:inset 0 0 0 clamp(6px,.8vw,10px) #fff,inset 0 0 0 clamp(8px,1vw,13px) var(--bleu)}
+.ex .av{background:var(--c);color:var(--t,#fff);box-shadow:inset 0 0 0 clamp(9px,1.3vw,18px) var(--c),inset 0 0 0 clamp(11px,1.5vw,20px) var(--t,#fff)}
+.ex .ar{background:var(--encre);color:#fff;transform:rotateY(180deg);font:600 clamp(12.5px,1.25vw,18px)/1.25 'Instrument Sans',sans-serif;box-shadow:inset 0 0 0 clamp(6px,.8vw,10px) #fff,inset 0 0 0 clamp(8px,1vw,13px) var(--encre)}
 .ex small{font:600 11px 'Instrument Sans',sans-serif;margin-top:6px;opacity:.8}
 .bilan-ex{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;min-height:64px}
 
@@ -103,11 +109,11 @@ h1{font-size:clamp(58px,10vw,176px);line-height:.84;font-stretch:62%;animation:p
 /* Aurore : feuille de match */
 .moi{background:var(--cuir);color:var(--craie)}
 .moi .grille{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-.video{position:relative;aspect-ratio:9/16;border-radius:28px;background:#7a635c;display:flex;align-items:flex-end;padding:22px;font-weight:600;overflow:hidden}
+.video{position:relative;aspect-ratio:9/16;border-radius:28px;background:#2B2723;display:flex;align-items:flex-end;padding:22px;font-weight:600;overflow:hidden}
 .video .lecture{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
 .essais{list-style:none;margin:32px 0 0;padding:0;border-top:2px solid rgba(246,240,234,.35)}
 .essais li{display:grid;grid-template-columns:auto 1fr auto;gap:8px 22px;align-items:center;padding:16px 0;border-bottom:2px solid rgba(246,240,234,.35)}
-.essais b{font:800 clamp(34px,4.4vw,64px)/1 'Anybody',sans-serif;font-stretch:70%;color:var(--sable);min-width:2.6em}
+.essais b{font:800 clamp(34px,4.4vw,64px)/1 'Anybody',sans-serif;font-stretch:70%;color:var(--jaune);min-width:2.6em}
 .essais b small{font:600 14px 'Instrument Sans',sans-serif}
 .feux{display:flex;gap:7px}
 .feux i{width:20px;height:20px;border-radius:50%;border:2px solid rgba(246,240,234,.5);transition:background .3s,box-shadow .3s,border-color .3s}
@@ -115,22 +121,23 @@ h1{font-size:clamp(58px,10vw,176px);line-height:.84;font-stretch:62%;animation:p
 .vu .feux i:nth-child(2){transition-delay:.18s}.vu .feux i:nth-child(3){transition-delay:.36s}
 
 /* Méthode */
-.methode{background:var(--craie);overflow:hidden}
+.methode{background:var(--jaune);color:var(--encre);overflow:hidden}
 .piliers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
 .pilier{background:#fff;border-radius:24px;padding:22px;display:flex;gap:16px;align-items:flex-start}
 .pilier .ic{flex:none;width:56px;height:56px;border-radius:50%;background:var(--bleu);display:inline-flex;align-items:center;justify-content:center}
 .marches{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:end}
 .marches li{border-radius:28px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;background:#fff}
 .marches li>span{font:800 110px/.8 'Anybody',sans-serif;font-stretch:70%;color:var(--bleu)}
-.marches li:nth-child(1){background:var(--bleu);color:#fff}.marches li:nth-child(1)>span{color:#fff}
+.marches li:nth-child(1){background:var(--rouge);color:#fff}.marches li:nth-child(1)>span{color:#fff}
 .marches li:nth-child(2){min-height:470px}.marches li:nth-child(2)>span{font-size:150px}
 .marches li:nth-child(3){min-height:540px}.marches li:nth-child(3)>span{font-size:200px}
-.marches li:nth-child(4){min-height:610px;background:var(--cuir);color:var(--craie)}.marches li:nth-child(4)>span{font-size:250px;color:var(--sable)}
+.marches li:nth-child(4){min-height:610px;background:var(--cuir);color:var(--craie)}.marches li:nth-child(4)>span{font-size:250px;color:var(--jaune)}
 .etq{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 .col{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 
 /* Quiz */
-.quiz{background:var(--bleu);color:#fff}
+.quiz{background:var(--rouge);color:#fff}
+.quiz .pill[aria-pressed=true]{color:var(--rouge)}
 .quiz .grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}
 fieldset{border:0;margin:0;padding:0}
 legend{font:800 22px 'Anybody',sans-serif;font-stretch:85%;padding:0;margin-bottom:12px}
@@ -159,10 +166,11 @@ legend{font:800 22px 'Anybody',sans-serif;font-stretch:85%;padding:0;margin-bott
 .extra{background:#fff;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:8px}
 
 /* Nutrition, bonus */
+.nutri{background:var(--vert);color:#fff}
 .nutri .grille{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:56px;align-items:center}
 .offres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
-.offre{background:var(--craie);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.offre .p{font:800 38px/1 'Anybody',sans-serif;font-stretch:75%;color:var(--bleu)}
+.offre{background:#fff;color:var(--encre);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.offre .p{font:800 38px/1 'Anybody',sans-serif;font-stretch:75%;color:var(--vert)}
 .bonus{background:var(--sable)}
 .bonus .grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .carte{border-radius:32px;padding:clamp(26px,4vw,44px);display:flex;flex-direction:column;gap:18px;align-items:flex-start}
@@ -207,7 +215,7 @@ h2{font-size:31px}h3{font-size:20px}
 header .w{gap:12px}.logo{font-size:26px}.kg{display:none}
 .manche{width:30%}
 .hero .w{grid-template-columns:1fr;gap:16px;padding-block:10px 36px}
-.hero .disque{order:-1;width:min(62vw,250px);padding:7%}
+.pile{order:-1;width:min(78vw,300px);aspect-ratio:1.12}.pile .disque{padding:7%}
 h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 .ht{gap:14px}.ht .lead,.ht .note{order:3}.ht .lead{font-size:16px}
 .note{margin-left:0}
@@ -260,14 +268,17 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 <p class="note craie"><svg aria-hidden="true" width="46" height="40" viewBox="0 0 46 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M42 36C30 34 14 26 8 6M8 6l-5 10M8 6l10 5"/></svg><span>par téléphone, sans engagement,<br>et sans jugement (promis)</span></p>
 <p class="lead">Coach sportive diplômée, à domicile ou en visio. Musculation, renforcement musculaire : un programme fait pour <strong>toi</strong>, ton rythme et ton quotidien. Et si tu veux aller plus loin, on s'occupe aussi de ton assiette.</p>
 </div>
+<div class="pile">
+<div class="pl p1" data-pl="rouge"></div><div class="pl p2" data-pl="bleu"></div><div class="pl p3" data-pl="jaune"></div>
 <div class="disque">
 <img src="img/visio.jpg" alt="Aurore, souriante, assise en tailleur sur son plan de travail avec son ordinateur" style="object-position:62% 40%">
-<svg class="tour" aria-hidden="true" viewBox="0 0 400 400"><defs><path id="c" d="M200,200 m-183,0 a183,183 0 1,1 366,0 a183,183 0 1,1 -366,0"/></defs><text fill="#F6F0EA" font-family="Anybody, sans-serif" font-weight="800" font-size="19" letter-spacing="3"><textPath href="#c" textLength="1140">PREMIER BILAN OFFERT ✦ À DOMICILE OU EN VISIO ✦ COACH SPORTIVE DIPLÔMÉE ✦ NUTRITION ✦</textPath></text></svg>
+<svg class="tour" aria-hidden="true" viewBox="0 0 400 400"><defs><path id="c" d="M200,200 m-183,0 a183,183 0 1,1 366,0 a183,183 0 1,1 -366,0"/></defs><text fill="#FBFAF6" font-family="Anybody, sans-serif" font-weight="800" font-size="19" letter-spacing="3"><textPath href="#c" textLength="1140">PREMIER BILAN OFFERT ✦ À DOMICILE OU EN VISIO ✦ COACH SPORTIVE DIPLÔMÉE ✦ NUTRITION ✦</textPath></text></svg>
+</div>
 </div>
 </div>
 </section>
 
-<div class="bandeau" style="background:var(--cuir);color:var(--sable)"><div class="run">
+<div class="bandeau" style="background:var(--encre);color:var(--jaune)"><div class="run">
 <span>Pas de régime miracle</span><span aria-hidden="true">✦</span><span>Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span>Pas de jugement</span><span aria-hidden="true">✦</span><span>Du fun (si, si)</span><span aria-hidden="true">✦</span><span>Jamais trop tard</span><span aria-hidden="true">✦</span>
 <span aria-hidden="true">Pas de régime miracle</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de jugement</span><span aria-hidden="true">✦</span><span aria-hidden="true">Du fun (si, si)</span><span aria-hidden="true">✦</span><span aria-hidden="true">Jamais trop tard</span><span aria-hidden="true">✦</span>
 </div></div>
@@ -302,7 +313,7 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 <section class="sec moi" id="moi" data-disque>
 <div class="w grille">
 <div class="video" data-video>Vidéo de présentation d'Aurore
-<span class="lecture" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="#4A5CD6"><path d="M7 4v16l14-8z"/></svg></span>
+<span class="lecture" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="#2848DC"><path d="M7 4v16l14-8z"/></svg></span>
 </div>
 <div class="txt">
 <h2>Coach. Et moi-même coachée.</h2>
@@ -375,7 +386,7 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 <div class="offres de" id="offres"></div>
 <div class="mo" style="flex-direction:column;gap:10px;margin-top:20px" id="offresm"></div>
 </div>
-<div class="disque de" style="background:var(--bleu);padding:7%"><img loading="lazy" src="img/cuisine.jpg" alt="Aurore en train de couper des carottes dans sa cuisine, en souriant" style="object-position:50% 15%"></div>
+<div class="disque de" style="background:var(--jaune);padding:7%"><img loading="lazy" src="img/cuisine.jpg" alt="Aurore en train de couper des carottes dans sa cuisine, en souriant" style="object-position:50% 15%"></div>
 </div>
 </section>
 
@@ -392,7 +403,7 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 <p id="guideok" role="status" hidden style="font-weight:700;color:var(--bleu)">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
 </div>
 <div class="carte" style="background:var(--cuir);color:var(--craie)">
-<div aria-hidden="true" style="width:270px;max-width:100%;aspect-ratio:27/17;border-radius:20px;background:var(--bleu);color:#fff;transform:rotate(5deg);box-shadow:-10px 14px 0 rgba(0,0,0,.2);padding:20px;display:flex;flex-direction:column;justify-content:space-between;margin-bottom:10px"><span style="display:flex;justify-content:space-between;align-items:flex-start"><span style="font:800 24px 'Inter Tight',sans-serif;letter-spacing:-.045em">aurore<i>.dkh</i></span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v9h16v-9M2.500 7.500h19V12h-19zM12 7.500V21M12 7.500C10 7.500 7.500 6.500 7.500 4.500 7.500 3 8.500 2.500 9.300 2.500c1.700 0 2.700 2.500 2.700 5zM12 7.500c2 0 4.500-1 4.500-3 0-1.500-1-2-1.800-2-1.700 0-2.700 2.500-2.700 5z"/></svg></span><span style="font:800 30px/1 'Anybody',sans-serif;font-stretch:80%">Carte cadeau</span></div>
+<div aria-hidden="true" style="width:270px;max-width:100%;aspect-ratio:27/17;border-radius:20px;background:var(--rouge);color:#fff;transform:rotate(5deg);box-shadow:-10px 14px 0 rgba(0,0,0,.2);padding:20px;display:flex;flex-direction:column;justify-content:space-between;margin-bottom:10px"><span style="display:flex;justify-content:space-between;align-items:flex-start"><span style="font:800 24px 'Inter Tight',sans-serif;letter-spacing:-.045em">aurore<i>.dkh</i></span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v9h16v-9M2.500 7.500h19V12h-19zM12 7.500V21M12 7.500C10 7.500 7.500 6.500 7.500 4.500 7.500 3 8.500 2.500 9.300 2.500c1.700 0 2.700 2.500 2.700 5zM12 7.500c2 0 4.500-1 4.500-3 0-1.500-1-2-1.800-2-1.700 0-2.700 2.500-2.700 5z"/></svg></span><span style="font:800 30px/1 'Anybody',sans-serif;font-stretch:80%">Carte cadeau</span></div>
 <h3 style="font-size:clamp(26px,3vw,38px)">La carte cadeau qui fait transpirer (ou pas)</h3>
 <p style="font-size:16px">Un atelier nutrition à 25 €, un call Déclic à 65 € ou un pack de 5 séances à 375 € : à glisser sous le sapin ou dans une carte d'anniversaire.</p>
 <a class="btn bw" href="mailto:aurore.dkh@gmail.com?subject=Je%20voudrais%20offrir%20une%20carte%20cadeau" style="margin-top:auto">Offrir une carte cadeau</a>
@@ -422,7 +433,7 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 </div>
 </section>
 
-<div class="bandeau" style="background:var(--bleu);color:#fff"><div class="run" style="animation-direction:reverse">
+<div class="bandeau" style="background:var(--jaune);color:var(--encre)"><div class="run" style="animation-direction:reverse">
 <span>Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span>Raconte-moi</span><span aria-hidden="true">✦</span><span>Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
 <span aria-hidden="true">Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span aria-hidden="true">Raconte-moi</span><span aria-hidden="true">✦</span><span aria-hidden="true">Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
 </div></div>
@@ -439,7 +450,7 @@ h1{font-size:15.5vw;line-height:.92}.rot{margin-top:.08em}
 </div>
 <p style="font-size:16px">Ou viens me dire bonjour sur Instagram : <a href="https://www.instagram.com/aurore_dkh/" style="color:#fff;font-weight:700">@aurore_dkh</a></p>
 </div>
-<div class="disque photo" style="background:var(--sable);padding:6%"><img loading="lazy" src="img/cardigan.jpg" alt="Aurore, installée dans un fauteuil avec son ordinateur, regarde l'objectif" style="object-position:50% 18%"></div>
+<div class="disque photo" style="background:var(--jaune);padding:6%"><img loading="lazy" src="img/cardigan.jpg" alt="Aurore, installée dans un fauteuil avec son ordinateur, regarde l'objectif" style="object-position:50% 18%"></div>
 </div>
 <footer class="w"><span><span style="font:800 20px 'Inter Tight',sans-serif;letter-spacing:-.045em;color:#fff">aurore<i>.dkh</i></span>, coach sportive &amp; nutrition</span><span>aurore.dkh@gmail.com · [Mentions légales]</span></footer>
 </section>
@@ -469,6 +480,9 @@ const PL=[{n:"Intensive",t:"2 séances par semaine",d:"Deux rendez-vous par sema
 {n:"100 % Distancielle",t:"Visio, où que tu sois",d:"Sport ou nutrition à distance : visio tous les 15 jours + retour chaque semaine.",p:[150,135,125,120],b:[250,225,210,200]}];
 const TM=["« [Exemple] Je n'avais jamais tenu plus de trois semaines. Là, ça fait huit mois, et j'ai hâte d'y aller. »","« [Exemple] Je pensais que la muscu n'était pas pour moi. Aurore s'est adaptée, et on rigole pendant les séances. »","« [Exemple] J'ai arrêté de culpabiliser à chaque repas. Je mange mieux, et je mange encore du chocolat. »"];
 const ic=(d,c,s)=>`<svg aria-hidden="true" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const COUL={rouge:['#E03A2B','#fff',25],bleu:['#2848DC','#fff',20],jaune:['#F7C520','#16130F',15],vert:['#15885A','#fff',10]};
+const plaque=(k)=>{const [c,t,kg]=COUL[k];return `<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="${c}"/><circle cx="100" cy="100" r="89" fill="none" stroke="${t}" stroke-width="1.5"/><circle cx="100" cy="100" r="56" fill="none" stroke="${t}" stroke-width="1.5"/><circle cx="100" cy="100" r="9" fill="#16130F"/><text x="100" y="40" text-anchor="middle" font-family="Anybody,sans-serif" font-weight="900" font-size="27" fill="${t}">${kg}</text><text x="100" y="176" text-anchor="middle" font-family="Anybody,sans-serif" font-weight="800" font-size="12" letter-spacing="3" fill="${t}">KG</text></svg>`;};
+document.querySelectorAll('[data-pl]').forEach((e)=>{e.innerHTML=plaque(e.dataset.pl);});
 const HALT="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11";
 const cache={};
 function put(id,html){const el=document.getElementById(id);if(el&&cache[id]!==html){const f=document.activeElement&&el.contains(document.activeElement)?document.activeElement.dataset.a:null;el.innerHTML=html;cache[id]=html;if(f){const b=el.querySelector('[data-a="'+f+'"]');if(b)b.focus();}}}
@@ -477,20 +491,20 @@ const fmt=(n)=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f');
 
 function render(){
   // excuses
-  put('ex',EX.map((x,i)=>`<button type="button" class="ex" data-a="ex:${i}" aria-pressed="${!!S.ex[i]}" aria-label="${esc(x[0]+' '+(S.ex[i]?x[2]:'Retourner le disque'))}"><i><b class="av">${esc(x[0])}<small>${[5,10,15,20][i]} kg d'excuse</small></b><b class="ar">${esc(x[1])}</b></i></button>`).join(''));
+  put('ex',EX.map((x,i)=>`<button type="button" class="ex" data-a="ex:${i}" aria-pressed="${!!S.ex[i]}" aria-label="${esc(x[0]+' '+(S.ex[i]?x[2]:'Retourner le disque'))}"><i><b class="av" style="--c:${['#E03A2B','#2848DC','#F7C520','#15885A'][i]};--t:${i===2?'#16130F':'#fff'}">${esc(x[0])}<small>${[25,20,15,10][i]} kg d'excuse</small></b><b class="ar">${esc(x[1])}</b></i></button>`).join(''));
   const nb=S.ex.reduce((a,b)=>a+b,0),last=S.last;
   $('#exmsg').textContent=nb===4?"Quatre excuses en moins. La barre est vide.":(last!=null&&S.ex[last]?EX[last][2]:(nb?nb+" sur 4 déchargées.":""));
   $('#excta').hidden=nb<4;
   // raisons
-  put('cadran',`<span class="anneau" aria-hidden="true"></span><span class="coeur" aria-hidden="true">${ic(HALT,'#4A5CD6','54%')}</span>`+RS.map((x,i)=>{const a=(-90+i*360/7)*Math.PI/180;return `<button type="button" data-a="r:${i}" aria-pressed="${S.r===i}" aria-label="Raison ${i+1} : ${esc(x[0])}" style="left:${(50+39*Math.cos(a)).toFixed(1)}%;top:${(50+39*Math.sin(a)).toFixed(1)}%">${i+1}</button>`;}).join(''));
+  put('cadran',`<span class="anneau" aria-hidden="true"></span><span class="coeur" aria-hidden="true">${ic(HALT,'#2848DC','54%')}</span>`+RS.map((x,i)=>{const a=(-90+i*360/7)*Math.PI/180;return `<button type="button" data-a="r:${i}" aria-pressed="${S.r===i}" aria-label="Raison ${i+1} : ${esc(x[0])}" style="left:${(50+39*Math.cos(a)).toFixed(1)}%;top:${(50+39*Math.sin(a)).toFixed(1)}%">${i+1}</button>`;}).join(''));
   put('liste',RS.map((x,i)=>`<li><button type="button" data-a="r:${i}" aria-expanded="${S.r===i}"><span>${i+1}</span>${esc(x[0])}</button>${S.r===i?`<p>${esc(x[1])}</p>`:''}</li>`).join(''));
   put('panneau',`<h3 style="color:var(--bleu)">${S.r+1}. ${esc(RS[S.r][0])}</h3><p style="font-size:15px">${esc(RS[S.r][1])}</p>`);
   // piliers
   put('piliers',PS.map((x)=>`<div class="pilier"><span class="ic">${ic(x[2],'#fff',30)}</span><div class="col" style="gap:6px"><h3>${x[0]}</h3><p style="font-size:16px">${esc(x[1])}</p></div></div>`).join(''));
-  put('piliersm',`<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">`+PS.map((x,i)=>{const on=S.p===i;return `<button type="button" data-a="p:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;border-radius:18px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font:800 14px/1.15 'Anybody',sans-serif;font-stretch:85%;background:${on?'#4A5CD6':'#fff'};color:${on?'#fff':'#5D4842'}"><span style="width:44px;height:44px;border-radius:50%;background:${on?'#fff':'#4A5CD6'};display:inline-flex;align-items:center;justify-content:center">${ic(x[2],on?'#4A5CD6':'#fff',24)}</span>${x[0]}</button>`;}).join('')+`</div>`+(S.p>=0?`<p role="status" style="background:#fff;border-radius:18px;padding:14px 16px;font-size:15px">${esc(PS[S.p][1])}</p>`:`<p style="font-size:13px;font-style:italic">Touche une case pour en savoir plus.</p>`));
+  put('piliersm',`<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">`+PS.map((x,i)=>{const on=S.p===i;return `<button type="button" data-a="p:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;border-radius:18px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font:800 14px/1.15 'Anybody',sans-serif;font-stretch:85%;background:${on?'#2848DC':'#fff'};color:${on?'#fff':'#16130F'}"><span style="width:44px;height:44px;border-radius:50%;background:${on?'#fff':'#2848DC'};display:inline-flex;align-items:center;justify-content:center">${ic(x[2],on?'#2848DC':'#fff',24)}</span>${x[0]}</button>`;}).join('')+`</div>`+(S.p>=0?`<p role="status" style="background:#fff;border-radius:18px;padding:14px 16px;font-size:15px">${esc(PS[S.p][1])}</p>`:`<p style="font-size:13px;font-style:italic">Touche une case pour en savoir plus.</p>`));
   // marches
   put('marches',SS.map((x,i)=>`<li><span aria-hidden="true">${i+1}</span><div class="col"><p class="etq">${x[0]}</p><h3 style="font-size:28px">${esc(x[1])}</h3><p style="font-size:16px">${esc(x[2])}</p>${i?'':'<a class="btn bw" href="#contact" style="min-height:46px;padding:0 22px;font-size:16px">Réserver mon bilan</a>'}</div></li>`).join(''));
-  put('marchesm',`<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:end">`+SS.map((x,i)=>{const on=S.m===i;return `<button type="button" data-a="m:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;text-align:left;border-radius:16px;padding:10px;height:${96+i*26}px;display:flex;flex-direction:column;justify-content:space-between;background:${on?'#4A5CD6':'#fff'};color:${on?'#fff':'#5D4842'}"><span aria-hidden="true" style="font:800 ${34+i*8}px/.9 'Anybody',sans-serif;font-stretch:70%;color:${on?'#fff':'#4A5CD6'}">${i+1}</span><span style="font:800 12px/1.15 'Anybody',sans-serif;font-stretch:85%">${esc(x[1])}</span></button>`;}).join('')+`</div><div role="status" class="col" style="background:#fff;border-radius:22px;padding:18px 20px;gap:8px"><p class="etq" style="color:var(--bleu);font-size:12px">${SS[S.m][0]}</p><h3>${esc(SS[S.m][1])}</h3><p style="font-size:15px">${esc(SS[S.m][2])}</p>${S.m?'':'<a class="btn b1" href="#contact" style="min-height:44px">Réserver mon bilan</a>'}</div>`);
+  put('marchesm',`<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:end">`+SS.map((x,i)=>{const on=S.m===i;return `<button type="button" data-a="m:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;text-align:left;border-radius:16px;padding:10px;height:${96+i*26}px;display:flex;flex-direction:column;justify-content:space-between;background:${on?'#2848DC':'#fff'};color:${on?'#fff':'#16130F'}"><span aria-hidden="true" style="font:800 ${34+i*8}px/.9 'Anybody',sans-serif;font-stretch:70%;color:${on?'#fff':'#2848DC'}">${i+1}</span><span style="font:800 12px/1.15 'Anybody',sans-serif;font-stretch:85%">${esc(x[1])}</span></button>`;}).join('')+`</div><div role="status" class="col" style="background:#fff;border-radius:22px;padding:18px 20px;gap:8px"><p class="etq" style="color:var(--bleu);font-size:12px">${SS[S.m][0]}</p><h3>${esc(SS[S.m][1])}</h3><p style="font-size:15px">${esc(SS[S.m][2])}</p>${S.m?'':'<a class="btn b1" href="#contact" style="min-height:44px">Réserver mon bilan</a>'}</div>`);
   // quiz
   put('q-goal',pill('goal','sport','Le sport')+pill('goal','food',"L'alimentation")+pill('goal','both','Les deux, coach'));
   put('q-place',pill('place','home','Chez moi, en vrai')+pill('place','visio','En visio'));
@@ -507,7 +521,7 @@ function render(){
   $('#nutri').textContent=["Proposée à partir de 3 mois d'engagement",'+ 80 € / mois','+ 50 € / mois','Offerte sur 12 mois'][t];
   // nutrition
   put('offres',NS.map((x)=>`<div class="offre"><h3>${x[0]}</h3><p style="font-size:15px;font-weight:600">${x[1]}</p><p class="p">${x[2]}</p><p style="font-size:16px">${esc(x[3])}</p><a class="btn b1" href="${x[5]}" style="min-height:46px;padding:0 22px;font-size:16px;margin-top:auto">${x[4]}</a></div>`).join(''));
-  put('offresm',`<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">`+NS.map((x,i)=>{const on=S.n===i;return `<button type="button" data-a="n:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;text-align:left;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:4px;background:${on?'#4A5CD6':'#F6F0EA'};color:${on?'#fff':'#5D4842'}"><span style="font:800 16px/1.15 'Anybody',sans-serif;font-stretch:85%">${x[0]}</span><span style="font-size:13px">${x[1]}</span><span style="font:800 26px/1.1 'Anybody',sans-serif;font-stretch:78%;color:${on?'#fff':'#4A5CD6'}">${x[2]}</span></button>`;}).join('')+`</div><div role="status" class="col" style="background:var(--craie);border-radius:18px;padding:14px 16px;gap:10px"><p style="font-size:15px">${esc(NS[S.n][3])}</p><a class="btn b1" href="${NS[S.n][5]}" style="min-height:44px">${S.n?'Voir les prochaines dates':NS[0][4]}</a></div>`);
+  put('offresm',`<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">`+NS.map((x,i)=>{const on=S.n===i;return `<button type="button" data-a="n:${i}" aria-pressed="${on}" style="border:0;cursor:pointer;text-align:left;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:4px;background:${on?'#2848DC':'#FBFAF6'};color:${on?'#fff':'#16130F'}"><span style="font:800 16px/1.15 'Anybody',sans-serif;font-stretch:85%">${x[0]}</span><span style="font-size:13px">${x[1]}</span><span style="font:800 26px/1.1 'Anybody',sans-serif;font-stretch:78%;color:${on?'#fff':'#2848DC'}">${x[2]}</span></button>`;}).join('')+`</div><div role="status" class="col" style="background:var(--craie);border-radius:18px;padding:14px 16px;gap:10px"><p style="font-size:15px">${esc(NS[S.n][3])}</p><a class="btn b1" href="${NS[S.n][5]}" style="min-height:44px">${S.n?'Voir les prochaines dates':NS[0][4]}</a></div>`);
   // témoignages
   put('temoins',[0,1].map((k)=>TM.map((q,i)=>`<figure class="temoin" aria-hidden="${!!k}" style="transform:rotate(${['-1.5deg','1deg','-.5deg'][i]})"><span aria-hidden="true" style="font:800 72px/.6 'Anybody',sans-serif;color:var(--bleu);margin-top:14px">“</span><blockquote>${esc(q)}</blockquote><figcaption style="font-size:16px;font-weight:700;color:var(--bleu);margin-top:auto">[Prénom, âge], [formule suivie]</figcaption></figure>`).join('')).join(''));
   // jauge
@@ -532,12 +546,13 @@ $('#guide').addEventListener('submit',(e)=>{e.preventDefault();$('#guide').hidde
 // La barre : un disque par section franchie
 const POIDS=[2.5,2.5,5,5,10,10,5];
 const secs=[...document.querySelectorAll('[data-disque]')];
-['pg','pd'].forEach((id)=>{$('#'+id).outerHTML=POIDS.map((p,i)=>`<span class="dq" data-p="${p}" style="height:${18+p*2.6}px;background:${i%2?'#4A5CD6':'#2B2420'}"></span>`).join('');});
+['pg','pd'].forEach((id)=>{$('#'+id).outerHTML=POIDS.map((p,i)=>`<span class="dq" data-p="${p}" style="height:${18+p*2.6}px;background:${['#E03A2B','#2848DC','#F7C520','#15885A'][i%4]}"></span>`).join('');});
 const dqs=[...document.querySelectorAll('.dq')];let charge=-1;
 function barre(){
   const y=scrollY+innerHeight*.6;let n=0;secs.forEach((s)=>{if(s.offsetTop<y)n++;});
   if(n!==charge){charge=n;dqs.forEach((d,i)=>{const on=(i%POIDS.length)<n;d.classList.toggle('on',on);d.style.width=on?(5+ +d.dataset.p*.8)+'px':'0';});
     $('#kg').textContent=String(20+2*POIDS.slice(0,n).reduce((a,b)=>a+b,0)).replace('.',',');}
+  if(!calme.matches)document.documentElement.style.setProperty('--roll',(scrollY*.14).toFixed(1)+'deg');
   const loin=scrollY>(innerWidth<=760?20:420);$('#fab').hidden=!loin;$('#totop').hidden=!loin;
 }
 addEventListener('scroll',barre,{passive:true});addEventListener('resize',barre);
@@ -552,7 +567,7 @@ function poudre(x,y){if(calme.matches||!x)return;cv.width=innerWidth;cv.height=i
   for(let i=0;i<34;i++){const a=Math.random()*6.283,v=1+Math.random()*5;grains.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1.5,r:1.5+Math.random()*5,t:1});}
   if(!anim)anim=requestAnimationFrame(pas);}
 function pas(){cx.clearRect(0,0,cv.width,cv.height);grains=grains.filter((g)=>g.t>0);
-  grains.forEach((g)=>{g.x+=g.vx;g.y+=g.vy;g.vx*=.93;g.vy=g.vy*.93+.06;g.t-=.03;cx.globalAlpha=Math.max(g.t,0)*.85;cx.fillStyle='#fff';cx.beginPath();cx.arc(g.x,g.y,g.r,0,6.283);cx.fill();cx.globalAlpha=Math.max(g.t,0)*.5;cx.strokeStyle='#5D4842';cx.lineWidth=.6;cx.stroke();});
+  grains.forEach((g)=>{g.x+=g.vx;g.y+=g.vy;g.vx*=.93;g.vy=g.vy*.93+.06;g.t-=.03;cx.globalAlpha=Math.max(g.t,0)*.85;cx.fillStyle='#fff';cx.beginPath();cx.arc(g.x,g.y,g.r,0,6.283);cx.fill();cx.globalAlpha=Math.max(g.t,0)*.5;cx.strokeStyle='#16130F';cx.lineWidth=.6;cx.stroke();});
   anim=grains.length?requestAnimationFrame(pas):0;}
 
 render();barre();
