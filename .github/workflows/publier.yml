@@ -1,17 +1,17 @@
 name: Publier la page de test
 
-# À chaque push sur main : construit la version minifiée et la copie
-# dans le dépôt public la-peta/la-peta.github.io, dossier aurore-dkh/.
+# À chaque push sur main ou v2 : construit la version minifiée et la copie dans le dépôt public
+# la-peta/la-peta.github.io, dossier aurore-dkh/ (main) ou aurore-dkh-v2/ (v2).
 on:
   push:
-    branches: [main]
+    branches: [main, v2]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: publier
+  group: publier-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PAGES_TOKEN: ${{ secrets.PAGES_TOKEN }}
+      DOSSIER: ${{ github.ref_name == 'main' && 'aurore-dkh' || format('aurore-dkh-{0}', github.ref_name) }}
     steps:
       - name: Vérifier la configuration
         if: env.PAGES_TOKEN == ''
@@ -46,9 +47,9 @@ jobs:
       - name: Copier et publier
         if: env.PAGES_TOKEN != ''
         run: |
-          rm -rf public/aurore-dkh
-          mkdir -p public/aurore-dkh
-          cp -r dist/. public/aurore-dkh/
+          rm -rf "public/$DOSSIER"
+          mkdir -p "public/$DOSSIER"
+          cp -r dist/. "public/$DOSSIER/"
           touch public/.nojekyll
           cd public
           git config user.name "github-actions[bot]"
@@ -57,6 +58,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Rien à publier."
           else
-            git commit -m "Publication aurore-dkh (${GITHUB_SHA::7})"
+            git commit -m "Publication $DOSSIER (${GITHUB_SHA::7})"
             git push
           fi
