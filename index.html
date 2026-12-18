@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurore DKH · Coach sportive &amp; nutrition</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Aurore DKH, coach sportive diplômée et nutrition : coaching à domicile ou en visio, premier bilan téléphonique offert.">
+<meta name="theme-color" content="#E4D6CB">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:ital,wght@0,800;1,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#5D4842;font-family:'Instrument Sans',system-ui,sans-serif;font-size:18px;line-height:1.55}
+a{color:#4A5CD6}a:hover{color:#3646b3}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;line-height:1;letter-spacing:-0.02em}
+.w>*{min-width:0}
+.mo{display:none}
+.popin{animation:pop .25s ease-out}
+.w{max-width:1200px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+.sec{padding-block:clamp(64px,9vw,128px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.pill{min-height:46px;padding:0 20px;border-radius:999px;font:600 16px 'Instrument Sans',sans-serif;cursor:pointer}
+.run{display:flex;gap:48px;width:max-content;animation:run 32s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+summary{cursor:pointer;font-weight:700;font-size:20px;padding:22px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+.spin{animation:spin 20s linear infinite;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rot{display:grid;color:#4A5CD6}
+.rot span{grid-area:1/1;opacity:0;animation:rot 9s infinite}
+.rot span:first-child{opacity:1}.rot span:nth-child(2){animation-delay:3s}.rot span:nth-child(3){animation-delay:6s}
+@keyframes rot{0%{opacity:0;transform:translateY(40%)}5%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-40%)}}
+.tilt{transition:transform .2s}.tilt:hover{transform:translateY(-6px) rotate(-1.2deg)}
+@supports (animation-timeline: view()){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
+@keyframes rise{from{transform:translateY(70px) rotate(2deg)}}
+.car{overflow:hidden}.car:hover .run,.car:focus-within .run{animation-play-state:paused}
+.fab{position:fixed;right:84px;bottom:20px;z-index:20;box-shadow:0 10px 30px rgba(43,36,32,.35);animation:pop .25s ease-out}
+.totop{position:fixed;right:20px;bottom:20px;z-index:20;width:52px;height:52px;border-radius:50%;background:#fff;color:#4A5CD6;border:2px solid #4A5CD6;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(43,36,32,.25);animation:pop .25s ease-out}
+@keyframes pop{from{transform:translateY(24px);opacity:0}}
+@media (max-width:720px){
+.mo{display:flex}.nl,.mh{display:none!important}
+body{font-size:16px}h1{font-size:40px!important}h2{font-size:30px!important}h3{font-size:20px!important}
+.o3,.lead{font-size:16px!important}.pp{font-size:40px!important}.bq{font-size:18px!important}
+.fab{left:auto;right:16px;min-height:44px;padding:0 16px;font-size:14px}.totop{right:16px;bottom:72px;width:44px;height:44px}
+.mw{gap:24px!important}.vw{order:1;width:68%;margin-inline:auto}.vid{aspect-ratio:9/16!important}.ag{order:2;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}.an{font-size:30px!important}.mq3{order:3;font-size:19px!important}
+.sec{padding-block:40px}.btn{min-height:48px;padding:0 22px;font-size:15px}
+.hw{padding-block:8px 40px!important;gap:22px!important}.ht{gap:14px!important}.o3{order:3}
+.hi{order:-1;width:100%!important}.hip{aspect-ratio:3/2!important;border-radius:24px!important;object-position:60% 30%!important}
+.hb{transform:scale(.6);transform-origin:0 100%;left:-4px!important;bottom:-16px!important}
+.ph{aspect-ratio:3/2!important;max-width:none!important;border-radius:24px!important;transform:none!important}
+.sc{display:flex!important;flex-direction:row!important;align-items:stretch!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;gap:12px!important;margin-inline:-20px!important;padding:4px 20px 14px!important;scrollbar-width:none}
+.sc::-webkit-scrollbar{display:none}
+.sc>*,.sc>sc-for>*,.sc>[data-list]>*{flex:0 0 80%;scroll-snap-align:start;min-width:0;box-sizing:border-box}
+.sc .rise,.sc>.rise{animation:none}.sc>.tilt:hover{transform:none}
+}
+@media (min-width:1000px){.s2{min-height:470px}.s3{min-height:540px}.s4{min-height:610px}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(255,255,255,.55)}50%{transform:scale(1.12);box-shadow:0 0 0 24px rgba(255,255,255,0)}}
+.flame{animation:flame .9s ease-out,flick 1.1s .9s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes flame{0%{transform:scale(0)}55%{transform:scale(1.8)}100%{transform:scale(1)}}
+@keyframes flick{50%{transform:scale(1.12) rotate(-3deg)}}
+.faq{background:#fff;border-radius:24px;padding:0 24px;transition:background .2s}.faq[open]{background:#4A5CD6;color:#fff}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::after{content:"+";flex:none;width:40px;height:40px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;font:800 26px/1 'Bricolage Grotesque',sans-serif;transition:transform .2s}
+.faq[open] summary::after{transform:rotate(45deg);background:#fff;color:#4A5CD6}
+@media (prefers-reduced-motion: reduce){.run,.spin,.rise,.pulse,.flame,.fab,.totop,.popin,.rot span{animation:none}.car{overflow-x:auto}.btn:hover,.tilt:hover{transform:none}}
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p style="margin: 0; background: #2B2420; color: #F6F0EA; text-align: center; font-size: 12px; font-weight: 600; padding: 7px 12px">Maquette pour validation · [entre crochets] = à compléter</p>
+<div>
+
+<header id="top" style="background: #E4D6CB">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px">
+<a href="#top" aria-label="aurore.dkh, retour en haut de page" style="font: 800 34px 'Inter Tight', sans-serif; color: #2B2420; text-decoration: none; letter-spacing: -0.045em">aurore<span style="color: #5C6EE8; font-style: italic">.dkh</span></a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-weight: 600; font-size: 16px">
+<a class="nl" href="#raisons" style="color: #5D4842; text-decoration: none">Pourquoi un coach</a>
+<a class="nl" href="#moi" style="color: #5D4842; text-decoration: none">Qui suis-je</a>
+<a class="nl" href="#quiz" style="color: #5D4842; text-decoration: none">Ta formule</a>
+<a class="nl" href="#tarifs" style="color: #5D4842; text-decoration: none">Tarifs</a>
+<a class="nl" href="#nutrition" style="color: #5D4842; text-decoration: none">Nutrition</a>
+<a class="btn mh" href="#contact" style="background: #5D4842; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Bilan offert</a>
+<a class="mo" href="https://wa.me/33659788944" aria-label="Écrire à Aurore sur WhatsApp" style="width: 44px; height: 44px; align-items: center; justify-content: center; color: #5D4842"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 20.500l1.300-4.300A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-.800.800c-1-.400-2-1.400-2.500-2.500l.800-.800-1-2z"/></svg></a>
+</nav>
+</div>
+</header>
+
+<section style="background: #E4D6CB; overflow: hidden">
+<div class="w hw" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center; padding-block: clamp(32px, 5vw, 72px) clamp(56px, 8vw, 104px)">
+<div class="ht" style="display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Coach sportive diplômée · chez toi ou en visio</p>
+<h1 style="font-size: clamp(44px, 8.4vw, 118px); font-weight: 800; line-height: 0.92">Plus fort·e <span class="rot"><span>que lundi dernier.</span><span aria-hidden="true">que tes excuses.</span><span aria-hidden="true">que tu ne le crois.</span></span></h1>
+<p class="o3" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); max-width: 30em">Musculation, renforcement musculaire : je t'accompagne avec un programme fait pour <strong>TOI</strong>, ton rythme et ton quotidien. Et si tu veux aller plus loin, on s'occupe aussi de ton assiette.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="#contact" style="background: #4A5CD6; color: #fff">Je réserve mon bilan offert
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn" href="#quiz" style="border-color: #5D4842; color: #5D4842">Trouver ma formule</a>
+</div>
+<p class="mh" style="margin: 0; font-size: 15px">Premier bilan téléphonique gratuit, sans engagement, sans jugement.</p>
+</div>
+<div class="hi" style="position: relative; justify-self: center; width: min(100%, 520px)">
+<img class="hip" src="img/visio.jpg" alt="Aurore, souriante, assise en tailleur sur son plan de travail avec son ordinateur" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 64% 50%; border-radius: 240px 240px 32px 32px">
+<div class="hb" style="position: absolute; left: -16px; bottom: 36px; width: 164px; height: 164px; border-radius: 50%; background: #4A5CD6; color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; box-shadow: 0 12px 30px rgba(93,72,66,.25)">
+<svg class="spin" aria-hidden="true" viewBox="0 0 164 164" style="position: absolute; inset: 0; width: 100%; height: 100%"><defs><path id="ring" d="M82,82 m-64,0 a64,64 0 1,1 128,0 a64,64 0 1,1 -128,0"/></defs><text fill="#fff" font-family="Instrument Sans, sans-serif" font-size="11.5" font-weight="700" textLength="396"><textPath href="#ring" textLength="396">PAR TÉLÉPHONE ✦ SANS ENGAGEMENT ✦ SANS JUGEMENT ✦</textPath></text></svg>
+<span style="font: 800 24px/1 'Bricolage Grotesque', sans-serif; transform: rotate(-10deg)">Bilan<br>offert</span>
+</div>
+</div>
+</div>
+</section>
+
+<div style="background: #5D4842; color: #E4D6CB; overflow: hidden; padding-block: 18px; font: 700 clamp(20px, 2.4vw, 30px) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
+<div class="run">
+<span>Pas de régime miracle</span><span aria-hidden="true">✦</span><span>Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span>Pas de jugement</span><span aria-hidden="true">✦</span><span>Du fun (si, si)</span><span aria-hidden="true">✦</span><span>Jamais trop tard</span><span aria-hidden="true">✦</span>
+<span aria-hidden="true">Pas de régime miracle</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de jugement</span><span aria-hidden="true">✦</span><span aria-hidden="true">Du fun (si, si)</span><span aria-hidden="true">✦</span><span aria-hidden="true">Jamais trop tard</span><span aria-hidden="true">✦</span>
+</div>
+</div>
+
+<section class="sec">
+<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img loading="lazy" decoding="async" class="mh" src="img/doute.jpg" alt="Aurore qui hésite, l'air sceptique, entre une pomme et du chocolat" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 22%; border-radius: 32px; transform: rotate(-2deg)">
+<p class="mh" style="margin: 0; font-size: 15px; font-style: italic">Moi aussi, j'ai cette tête devant le placard à goûter.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Ça te parle ?</h2>
+<div class="mh" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px">
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 24px; line-height: 1.15">« Je m'y remets lundi. »</h3>
+<p style="margin: 0; font-size: 16px">Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.</p>
+</div>
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 24px; line-height: 1.15">« J'ai pas le temps. »</h3>
+<p style="margin: 0; font-size: 16px">On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.</p>
+</div>
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 24px; line-height: 1.15">« Passé un certain âge, c'est foutu. »</h3>
+<p style="margin: 0; font-size: 16px">J'ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.</p>
+</div>
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 24px; line-height: 1.15">« Je mange équilibré. En théorie. »</h3>
+<p style="margin: 0; font-size: 16px">On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs.</p>
+</div>
+</div>
+<div class="mo" style="flex-direction: column; gap: 10px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<span data-list="mq" style="display: contents"></span>
+</div>
+<div data-if="mqOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #F6F0EA; border-radius: 18px; padding: 14px 16px; font-size: 15px"><span data-v="mqText"></span></p></div>
+<div data-if="mqHint" style="display: none"><p style="margin: 0; font-size: 13px; font-style: italic">Touche une phrase pour voir ma réponse.</p></div>
+</div>
+<p style="margin: 0; font: 700 clamp(22px, 2.2vw, 28px)/1.2 'Bricolage Grotesque', sans-serif">Nous sommes tous différents. Il n'existe pas de solution universelle, seulement la tienne.</p>
+</div>
+</div>
+</section>
+
+<section id="raisons" class="sec" style="background: #4A5CD6; color: #fff; overflow: hidden">
+<div class="w" style="position: relative; display: flex; flex-direction: column; gap: 56px">
+<div aria-hidden="true" class="pulse mh" style="position: absolute; top: 0; right: clamp(20px, 5vw, 48px); width: clamp(72px, 9vw, 116px); height: clamp(72px, 9vw, 116px); border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center"><svg style="width: 54%; height: 54%" viewBox="0 0 24 24" fill="none" stroke="#4A5CD6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"/></svg></div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 64px">
+<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; max-width: 9em"><span style="display: block; font-size: 2.4em; line-height: 0.78">7</span>bonnes raisons d'avoir un·e coach</h2>
+<p class="lead" style="margin: 0; max-width: 21em; font-size: clamp(18px, 1.6vw, 22px)">Moi-même, j'ai un coach. Pourquoi ? La liste est vraiment très longue… mais je vais t'en donner sept.</p>
+</div>
+<ol class="mh" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px">
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">1</span>
+<h3 style="font-size: 26px; line-height: 1.1">La motivation</h3>
+<p style="margin: 0; font-size: 16px">Quelqu'un derrière toi qui te pousse à te surpasser : c'est toujours une motivation plus forte que la tienne un dimanche soir.</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">2</span>
+<h3 style="font-size: 26px; line-height: 1.1">L'objectivité</h3>
+<p style="margin: 0; font-size: 16px">Il est rare d'être objectif envers soi-même. Je t'aide à garder les pieds sur terre, pour reconnaître vraiment ton évolution.</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">3</span>
+<h3 style="font-size: 26px; line-height: 1.1">Ta posture s'améliore</h3>
+<p style="margin: 0; font-size: 16px">Je corrige tes mouvements, quel que soit ton sport. Moins de blessures, et des progrès qui arrivent plus vite.</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">4</span>
+<h3 style="font-size: 26px; line-height: 1.1">Une charge mentale en moins</h3>
+<p style="margin: 0; font-size: 16px">Tu n'as plus à te soucier de planifier ta séance. Je m'en charge, il ne te reste qu'à suivre.</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">5</span>
+<h3 style="font-size: 26px; line-height: 1.1">Ta coach t'attend</h3>
+<p style="margin: 0; font-size: 16px">Un rendez-vous fixé, c'est difficile de faire marche arrière. Par respect, tu viens. (Même si parfois, tu auras un impératif.)</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">6</span>
+<h3 style="font-size: 26px; line-height: 1.1">Un vrai retour sur investissement</h3>
+<p style="margin: 0; font-size: 16px">Quand on investit, on honore ses engagements. Tu es plus assidu·e, et les résultats suivent.</p>
+</li>
+<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">7</span>
+<h3 style="font-size: 26px; line-height: 1.1">Des objectifs atteints plus vite</h3>
+<p style="margin: 0; font-size: 16px">Et plus sereinement. Avec un suivi qui te correspond entièrement, tes objectifs deviennent beaucoup plus accessibles.</p>
+</li>
+<li class="rise" style="background: #5D4842; color: #F6F0EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; align-items: flex-start">
+<h3 style="font-size: 34px; line-height: 1.05">Convaincu·e ? Ou presque ?</h3>
+<p style="margin: 0; font-size: 16px">Le premier bilan est offert. C'est le moment de poser toutes tes questions.</p>
+<a class="btn" href="#contact" style="background: #fff; color: #5D4842">On en parle <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+</li>
+</ol>
+<div class="mo" style="flex-direction: column; gap: 18px; align-items: center">
+<div style="position: relative; width: 280px; height: 280px">
+<div aria-hidden="true" style="position: absolute; inset: 32px; border-radius: 50%; border: 2px dashed rgba(255,255,255,.45)"></div>
+<div aria-hidden="true" class="pulse" style="position: absolute; left: 92px; top: 92px; width: 96px; height: 96px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#4A5CD6" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"/></svg></div>
+<span data-list="mr" style="display: contents"></span>
+</div>
+<div role="status" style="background: #fff; color: #5D4842; border-radius: 22px; padding: 18px 20px; width: 100%; box-sizing: border-box; min-height: 132px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="font-size: 20px; line-height: 1.15; color: #4A5CD6"><span data-v="mrTitle"></span></h3>
+<p style="margin: 0; font-size: 15px"><span data-v="mrText"></span></p>
+</div>
+<a class="btn" href="#contact" style="background: #fff; color: #5D4842">Convaincu·e ? On en parle</a>
+</div>
+</div>
+</section>
+
+<section id="moi" class="sec" style="background: #5D4842; color: #F6F0EA">
+<div class="w mw" style="display: flex; flex-direction: column; gap: 64px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
+<img loading="lazy" decoding="async" class="mh" src="img/bol.jpg" alt="Aurore, souriante, un bol à la main" style="width: 100%; max-width: 480px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 38%; border-radius: 32px 32px 240px 240px; justify-self: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: #E4D6CB">Qui suis-je ?</p>
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Coach. Et moi-même coachée.</h2>
+<p class="mh" style="margin: 0">Pour info : oui, je suis coach, et oui, j'ai moi-même un coach. Parce qu'avoir quelqu'un derrière soi qui pousse à se surpasser, ça change tout. Je suis bien placée pour le savoir.</p>
+<ul class="mh" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 600">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #E4D6CB">✦</span>Coach sportive diplômée</li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #E4D6CB">✦</span>Certifiée en nutrition et en naturopathie</li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #E4D6CB">✦</span>Athlète de force athlétique (powerlifting)</li>
+</ul>
+</div>
+</div>
+<div class="ag" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 32px">
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">35<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Première salle de muscu</p><p class="mh" style="margin: 12px 0 0">Je pousse la porte d'une salle de musculation. Pour la première fois.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">37<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Je me lance en force athlétique</p><p class="mh" style="margin: 12px 0 0">Je me lance dans la force athlétique. Un défi, une envie de challenge.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">38<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Première compétition</p><p class="mh" style="margin: 12px 0 0">Première compétition. Le trac, la magnésie, et l'envie de recommencer.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #fff">39<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">5e au Championnat de France</p><p class="mh" style="margin: 12px 0 0">5<sup>e</sup> à mon premier Championnat de France, puis qualifiée pour les Championnats du Monde.</p></div>
+</div>
+<p class="mq3" style="margin: 0; font: 700 clamp(26px, 3.2vw, 44px)/1.1 'Bricolage Grotesque', sans-serif; max-width: 20em">Alors non : après un certain âge, ce n'est pas foutu. Que tu aies 30, 40, 50 ans ou plus.</p>
+<div class="vw" style="position: relative">
+<div data-picture-slot class="vid" style="width: 100%; aspect-ratio: 16 / 9; background: #7a635c; border-radius: 32px; color: #F6F0EA; display: flex; align-items: flex-end; padding: 28px; box-sizing: border-box; font-weight: 600">Vidéo de présentation d'Aurore</div>
+<div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 104px; height: 104px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; pointer-events: none"><svg width="38" height="38" viewBox="0 0 24 24" fill="#4A5CD6"><path d="M7 4v16l14-8z"/></svg></div>
+</div>
+</div>
+</section>
+
+<section id="etapes" class="sec" style="background: #F6F0EA; overflow: hidden">
+<div class="w" style="display: flex; flex-direction: column; gap: 40px">
+<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800">Ce qu'on fait ensemble</h2>
+<div class="mh" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
+<div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"/></svg></span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Coaching sportif</h3><p style="margin: 0; font-size: 16px">Musculation et renforcement musculaire, à ton niveau. Je corrige tes mouvements, tu progresses sans te blesser.</p></div>
+</div>
+<div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-2-2.500-7-1.500-7 4 0 4.500 3.500 9 7 9s7-4.500 7-9c0-5.500-5-6.500-7-4zM12 7c0-2 1-3.500 3-4"/></svg></span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Nutrition</h3><p style="margin: 0; font-size: 16px">Un rééquilibrage alimentaire, pas un régime. Certifiée en nutrition et en naturopathie, spécialisée en santé hormonale de la femme.</p></div>
+</div>
+<div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Le combo</h3><p style="margin: 0; font-size: 16px">Bouger et bien manger, ensemble : tes objectifs arrivent plus vite, et plus sereinement.</p></div>
+</div>
+</div>
+<div class="mo" style="flex-direction: column; gap: 10px">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<span data-list="mp" style="display: contents"></span>
+</div>
+<div data-if="mpOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #fff; border-radius: 18px; padding: 14px 16px; font-size: 15px"><span data-v="mpText"></span></p></div>
+<div data-if="mpHint" style="display: none"><p style="margin: 0; font-size: 13px; font-style: italic">Touche une case pour en savoir plus.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; margin-top: 24px; border-top: 2px solid #5D4842; padding-top: 36px">
+<h3 style="font-size: clamp(32px, 4vw, 56px); font-weight: 800">Et comment ça se passe</h3>
+<p class="lead" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px)">Quatre marches à monter. La première est offerte.</p>
+</div>
+<ol class="mh" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; align-items: end">
+<li class="s1 rise" style="background: #4A5CD6; color: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<span aria-hidden="true" style="font: 800 110px/0.8 'Bricolage Grotesque', sans-serif; color: #fff">1</span>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Offert · par téléphone</p>
+<h3 style="font-size: 28px">Le bilan</h3>
+<p style="margin: 0; font-size: 16px">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. Je t'explique tout, tu décides ensuite.</p>
+<a class="btn" href="#contact" style="background: #fff; color: #5D4842; min-height: 46px; padding: 0 22px; font-size: 16px">Réserver mon bilan</a>
+</div>
+</li>
+<li class="s2 rise" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<span aria-hidden="true" style="font: 800 150px/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">2</span>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Sur mesure</p>
+<h3 style="font-size: 28px">Ton programme</h3>
+<p style="margin: 0; font-size: 16px">Tes objectifs deviennent ton programme. Le tien, pas celui de la voisine.</p>
+</div>
+</li>
+<li class="s3 rise" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<span aria-hidden="true" style="font: 800 200px/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">3</span>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Chez toi ou en visio</p>
+<h3 style="font-size: 28px">On s'y met</h3>
+<p style="margin: 0; font-size: 16px">Tu n'as plus à planifier ta séance : je m'en charge, tu suis. Et on rigole un peu au passage.</p>
+</div>
+</li>
+<li class="s4 rise" style="background: #5D4842; color: #F6F0EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<span aria-hidden="true" style="font: 800 250px/0.8 'Bricolage Grotesque', sans-serif; color: #E4D6CB">4</span>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Tout au long du suivi</p>
+<h3 style="font-size: 28px">On ajuste</h3>
+<p style="margin: 0; font-size: 16px">Ta vie bouge, ton programme aussi. On regarde ton évolution avec objectivité, et on adapte.</p>
+</div>
+</li>
+</ol>
+<div class="mo" style="flex-direction: column; gap: 12px">
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: end">
+<span data-list="ms" style="display: contents"></span>
+</div>
+<div role="status" class="popin" style="background: #fff; border-radius: 22px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #4A5CD6"><span data-v="msTag"></span></p>
+<h3 style="font-size: 20px"><span data-v="msTitle"></span></h3>
+<p style="margin: 0; font-size: 15px"><span data-v="msText"></span></p>
+<div data-if="msCta" style="display: none"><a class="btn" href="#contact" style="background: #4A5CD6; color: #fff; min-height: 44px">Réserver mon bilan</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="quiz" class="sec" style="background: #4A5CD6; color: #fff">
+<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Quelle formule est faite pour toi ?</h2>
+</div>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">1. Tu veux travailler quoi ?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span data-list="goals" style="display: contents"></span>
+</div>
+</fieldset>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">2. Tu me veux où ?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span data-list="places" style="display: contents"></span>
+</div>
+</fieldset>
+<div data-if="showRythm" style="display: none">
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">3. À quel rythme ?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span data-list="rythms" style="display: contents"></span>
+</div>
+</fieldset>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div aria-live="polite" style="background: #fff; color: #5D4842; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; align-items: flex-start; transform: rotate(1.2deg)">
+<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Je te conseille</p>
+<h3 style="font-size: clamp(34px, 4vw, 52px); font-weight: 800; color: #4A5CD6"><span data-v="recoName"></span></h3>
+<p style="margin: 0"><span data-v="recoText"></span></p>
+<p style="margin: 0; font: 800 30px 'Bricolage Grotesque', sans-serif"><span data-v="recoPrice"></span></p>
+<p style="margin: 0; font-size: 15px"><span data-v="recoNote"></span></p>
+<a class="btn" href="#contact" style="background: #4A5CD6; color: #fff">On en parle au bilan offert</a>
+</div>
+<div style="border: 2px solid rgba(255,255,255,.7); border-radius: 28px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<label for="moti" style="font: 700 22px 'Bricolage Grotesque', sans-serif">Ta motivation, là, tout de suite ?</label>
+<div style="display: flex; align-items: center; gap: 10px; min-height: 68px">
+<div data-if="fire" style="display: none"><svg class="flame" aria-hidden="true" width="60" height="60" viewBox="0 0 24 24"><path fill="#FFC46B" d="M8.500 14.500A2.500 2.500 0 0 0 11 12c0-1.380-.500-2-1-3-1.072-2.143-.224-4.054 2-6 .500 2.500 2 4.900 4 6.500 2 1.600 3 3.500 3 5.500a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.500 2.500 0 0 0 2.500 2.500z"/></svg></div>
+<output for="moti" style="font: 800 40px/1 'Bricolage Grotesque', sans-serif"><span data-v="moti"></span> %</output>
+</div>
+</div>
+<input id="moti" type="range" min="0" max="100" step="5" value="50" data-input="setMoti" style="width: 100%; height: 44px; accent-color: #fff; cursor: pointer">
+<p role="status" style="margin: 0; font-weight: 600"><span data-v="motiMsg"></span></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="tarifs" class="sec" style="background: #E4D6CB">
+<div class="w" style="display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Les formules</h2>
+<p class="mh" style="margin: 0; max-width: 28em">Plus tu t'engages longtemps, plus le tarif mensuel baisse. Et comme tu le sais : quand on investit, on honore ses rendez-vous.</p>
+</div>
+<div role="group" aria-label="Durée d'engagement" style="display: flex; flex-wrap: wrap; gap: 6px; background: #fff; border-radius: 28px; padding: 6px">
+<span data-list="terms" style="display: contents"></span>
+</div>
+</div>
+<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; align-items: stretch">
+<span data-list="plans" style="display: contents"></span>
+</div>
+<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
+<div style="background: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="font-size: 24px">Option suivi nutritionnel</h3>
+<p style="margin: 0; font-size: 16px">À ajouter aux formules Essentielle, Équilibre et Intensive.</p>
+<p style="margin: 0; font: 800 26px 'Bricolage Grotesque', sans-serif; color: #4A5CD6"><span data-v="nutri"></span></p>
+</div>
+<div style="background: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="font-size: 24px">À la carte, sans engagement</h3>
+<p style="margin: 0; font-size: 16px">Pour tester, ou pour une piqûre de rappel.</p>
+<p style="margin: 0; font-weight: 700">Séance seule à domicile : 80 € · Pack de 5 séances : 375 €</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="nutrition" class="sec">
+<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; align-self: flex-start; background: #4A5CD6; color: #fff; border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase">Nouveau · côté nutrition</p>
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Apprendre à se nourrir, sans culpabiliser</h2>
+<div class="mh" style="display: flex; flex-direction: column; gap: 16px">
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; width: 100%">
+<h3 style="font-size: 26px">Le call Déclic · 1 h en visio</h3>
+<p style="margin: 0; font: 800 34px/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">65 €</p>
+</div>
+<p style="margin: 0; font-size: 16px">Un objectif précis, une heure pour le débloquer. Tu remplis un questionnaire avant, tu repars avec ton plan d'action après.</p>
+<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20r%C3%A9serve%20un%20call%20D%C3%A9clic" style="background: #4A5CD6; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Réserver mon call</a>
+</div>
+<div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; width: 100%">
+<h3 style="font-size: 26px">Les ateliers nutrition · en petit groupe</h3>
+<p style="margin: 0; font: 800 34px/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">25 €<span style="font: 600 15px 'Instrument Sans', sans-serif; color: #5D4842"> / atelier</span></p>
+</div>
+<p style="margin: 0; font-size: 16px">Un thème par atelier, des réponses concrètes, et le plaisir de voir qu'on n'est pas seul·e à se poser la question.</p>
+<a href="mailto:aurore.dkh@gmail.com?subject=Dates%20des%20prochains%20ateliers%20nutrition" style="font-weight: 700; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Voir les dates des prochains ateliers</a>
+</div>
+</div>
+<div class="mo" style="flex-direction: column; gap: 10px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<span data-list="mn" style="display: contents"></span>
+</div>
+<div role="status" class="popin" style="background: #F6F0EA; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<p style="margin: 0; font-size: 15px"><span data-v="mnText"></span></p>
+<a class="btn" href="#" data-href="mnHref" style="background: #4A5CD6; color: #fff; min-height: 44px"><span data-v="mnCta"></span></a>
+</div>
+</div>
+</div>
+<img loading="lazy" decoding="async" class="mh" src="img/cuisine.jpg" alt="Aurore en train de couper des carottes dans sa cuisine, en souriant" style="width: 100%; max-width: 500px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 240px 240px 32px 32px; justify-self: center">
+</div>
+</section>
+
+<section class="sec" style="background: #E4D6CB; overflow: hidden">
+<div class="w">
+<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px">
+<div class="rise" style="background: #fff; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+<div aria-hidden="true" class="mh" style="width: 150px; height: 196px; border-radius: 10px 18px 18px 10px; background: #4A5CD6; color: #fff; transform: rotate(-6deg); box-shadow: 10px 14px 0 #E4D6CB; padding: 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; font: 800 22px/1 'Bricolage Grotesque', sans-serif"><span>Le guide</span><span style="font: 700 12px 'Instrument Sans', sans-serif; letter-spacing: 0.08em">GRATUIT · PDF</span></div>
+<p style="margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">Cadeau · le guide gratuit</p>
+<h3 style="font-size: clamp(28px, 3vw, 38px); line-height: 1.05">Reprendre le sport sans abandonner au bout de trois semaines</h3>
+<p style="margin: 0; font-size: 16px">[TITRE ET CONTENU DU GUIDE À VALIDER] Laisse-moi ton e-mail, je te l'envoie tout de suite.</p>
+<div data-if="guideTodo" style="display: none">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%; align-items: flex-end">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; flex: 1 1 220px">Ton e-mail
+<input id="guide-email" type="email" autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #5D4842; padding: 0 20px; font: 500 17px 'Instrument Sans', sans-serif; color: #5D4842; box-sizing: border-box; width: 100%"></label>
+<button type="button" class="btn" data-click="sendGuide" style="background: #4A5CD6; color: #fff">Je le reçois</button>
+</div>
+</div>
+<div data-if="guideDone" style="display: none">
+<p role="status" style="margin: 0; font-weight: 700; color: #4A5CD6">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
+</div>
+</div>
+<div class="rise" style="background: #5D4842; color: #F6F0EA; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+<div aria-hidden="true" class="tilt" style="width: 270px; max-width: 100%; aspect-ratio: 27 / 17; border-radius: 20px; background: #4A5CD6; color: #fff; transform: rotate(5deg); box-shadow: -10px 14px 0 rgba(0,0,0,.2); padding: 20px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 10px"><span style="display: flex; justify-content: space-between; align-items: flex-start"><span style="font: 800 24px 'Inter Tight', sans-serif; letter-spacing: -0.045em">aurore<i>.dkh</i></span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v9h16v-9M2.500 7.500h19V12h-19zM12 7.500V21M12 7.500C10 7.500 7.500 6.500 7.500 4.500 7.500 3 8.500 2.500 9.300 2.500c1.700 0 2.700 2.500 2.700 5zM12 7.500c2 0 4.500-1 4.500-3 0-1.500-1-2-1.800-2-1.700 0-2.700 2.500-2.700 5z"/></svg></span><span style="font: 800 30px/1 'Bricolage Grotesque', sans-serif">Carte cadeau</span></div>
+<p style="margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #E4D6CB">À offrir</p>
+<h3 style="font-size: clamp(28px, 3vw, 38px); line-height: 1.05">La carte cadeau qui fait transpirer (ou pas)</h3>
+<p style="margin: 0; font-size: 16px">Un atelier nutrition à 25 €, un call Déclic à 65 € ou un pack de 5 séances à 375 € : à glisser sous le sapin ou dans une carte d'anniversaire.</p>
+<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20voudrais%20offrir%20une%20carte%20cadeau" style="background: #fff; color: #5D4842; margin-top: auto">Offrir une carte cadeau</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" style="background: #F6F0EA; overflow: hidden">
+<div class="w" style="display: flex; flex-direction: column; gap: 28px">
+<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; max-width: 11em; color: #4A5CD6">Mes coachés en parlent mieux que moi</h2>
+<p style="margin: 0; align-self: flex-start; border: 2px dashed #5D4842; border-radius: 16px; padding: 10px 18px; font-weight: 600; font-size: 16px">Maquette : textes d'exemple, à remplacer par de vrais témoignages avant la mise en ligne.</p>
+</div>
+<div class="car" style="margin-top: 40px; padding-block: 12px 20px">
+<div class="run" style="gap: 0; animation-duration: 45s">
+<span data-list="testis" style="display: contents"></span>
+</div>
+</div>
+</section>
+
+<section id="faq" class="sec" style="background: #E4D6CB; overflow: hidden">
+<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Les questions qu'on me pose tout le temps</h2>
+<img loading="lazy" decoding="async" class="mh" src="img/cardigan.jpg" alt="Aurore, installée dans un fauteuil avec son ordinateur, regarde l'objectif" style="width: 100%; max-width: 400px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 32px; transform: rotate(-2deg)">
+<p style="margin: 0; font-size: 16px; font-style: italic">La tienne n'est pas dans la liste ? Pose-la-moi pendant le bilan offert.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<details class="faq"><summary>Je débute complètement. C'est grave ?</summary><p style="margin: 0 0 24px">Pas du tout. Chaque programme part de toi : ton niveau, ton quotidien, tes envies. Le but n'est pas que tu fasses du sport comme moi (sauf si tu en as envie).</p></details>
+<details class="faq" open><summary>On peut te retrouver ailleurs qu'en coaching ?</summary><p style="margin: 0 0 24px">Oui ! Tu peux aussi me retrouver chez [STUDIO 1], [STUDIO 2] et [STUDIO 3] pour du Pilates Reformer. Viens me faire coucou.</p></details>
+<details class="faq"><summary>Comment fonctionne le suivi à distance ?</summary><p style="margin: 0 0 24px">Une visio tous les 15 jours et un retour chaque semaine, sur le sport, la nutrition ou les deux. Chez toi, au travail ou en vacances.</p></details>
+<details class="faq"><summary>Je peux m'engager sans durée ?</summary><p style="margin: 0 0 24px">Oui. Toutes les formules existent sans engagement, et tu peux aussi prendre une séance seule ou un pack de 5.</p></details>
+<details class="faq"><summary>Tu te déplaces où ?</summary><p style="margin: 0 0 24px">[ZONE DE DÉPLACEMENT À PRÉCISER]. Et partout ailleurs en visio.</p></details>
+<details class="faq"><summary>Il me faut du matériel ?</summary><p style="margin: 0 0 24px">[RÉPONSE D'AURORE À COMPLÉTER]</p></details>
+</div>
+</div>
+</section>
+
+<div style="background: #4A5CD6; color: #fff; overflow: hidden; padding-block: 18px; font: 700 clamp(20px, 2.4vw, 30px) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
+<div class="run" style="animation-direction: reverse">
+<span>Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span>Raconte-moi</span><span aria-hidden="true">✦</span><span>Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
+<span aria-hidden="true">Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span aria-hidden="true">Raconte-moi</span><span aria-hidden="true">✦</span><span aria-hidden="true">Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
+</div>
+</div>
+
+<section id="contact" style="background: #5D4842; color: #F6F0EA">
+<div class="w sec" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 26px; align-items: flex-start">
+<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: #E4D6CB">Premier bilan téléphonique offert</p>
+<h2 style="font-size: clamp(44px, 6.4vw, 88px); font-weight: 800; line-height: 0.95">On commence par en parler ?</h2>
+<p class="lead" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px)">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. On regarde ensemble quelle formule aurait du sens pour toi.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20pr%C3%A9pare%20mon%20appel%20bilan" style="background: #fff; color: #2B2420">Préparer mon appel <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<a class="btn" href="tel:+33659788944" style="border-color: #F6F0EA; color: #F6F0EA">06 59 78 89 44</a>
+</div>
+<p style="margin: 0; font-size: 16px">Ou viens me dire bonjour sur Instagram : <a href="https://www.instagram.com/aurore_dkh/" style="color: #fff; font-weight: 700">@aurore_dkh</a></p>
+</div>
+<img loading="lazy" decoding="async" class="ph" src="img/laptop.jpg" alt="Aurore, souriante, en visio sur son ordinateur, assise sur son plan de travail" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 28%; border-radius: 32px; transform: rotate(2deg); justify-self: center">
+</div>
+<div class="w" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 24px 110px; border-top: 1px solid rgba(246,240,234,.3); font-size: 15px">
+<span><span style="font: 800 20px 'Inter Tight', sans-serif; letter-spacing: -0.045em; color: #fff">aurore<i>.dkh</i></span> · Coach sportive &amp; nutrition</span>
+<span>aurore.dkh@gmail.com · [Mentions légales]</span>
+</div>
+</section>
+
+<div data-if="away" style="display: none">
+<a class="btn fab" href="#contact" style="background: #4A5CD6; color: #fff; border-color: #fff">Bilan offert <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<a class="totop" href="#top" aria-label="Retour en haut de page"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</div>
+
+</div>
+<script>
+const TPL={"mq": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; min-height: 86px; font: 700 16px/1.2 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.t }}</button>"}, "mr": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.aria }}\" data-pick style=\"position: absolute; left: {{ o.x }}; top: {{ o.y }}; width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; font: 800 22px 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.n }}</button>"}, "mp": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 700 14px/1.15 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"width: 44px; height: 44px; border-radius: 50%; background: {{ o.ibg }}; display: inline-flex; align-items: center; justify-content: center\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"{{ o.ifg }}\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"{{ o.d }}\"/></svg></span>{{ o.t }}</button>"}, "ms": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 16px; padding: 10px; height: {{ o.h }}; display: flex; flex-direction: column; justify-content: space-between; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"font: 800 {{ o.fs }}/0.9 'Bricolage Grotesque', sans-serif; color: {{ o.nc }}\">{{ o.n }}</span><span style=\"font: 700 12px/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span></button>"}, "goals": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "places": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "rythms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "terms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "plans": {"as": "p", "html": "<div style=\"background: {{ p.bg }}; color: {{ p.fg }}; border-radius: 28px; padding: 30px 26px; display: flex; flex-direction: column; gap: 16px\">\n<p style=\"margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase\">{{ p.tag }}</p>\n<h3 style=\"font-size: 32px; font-weight: 800; min-height: 64px\">{{ p.name }}</h3>\n<p style=\"margin: 0; font-size: 16px; min-height: 4.6em\">{{ p.desc }}</p>\n<p class=\"pp\" style=\"margin: 0; font: 800 56px/1 'Bricolage Grotesque', sans-serif\">{{ p.price }} €<span style=\"font: 600 16px 'Instrument Sans', sans-serif\"> / mois</span></p>\n<p style=\"margin: 0; font-size: 15px; min-height: 3em\">{{ p.total }}</p>\n<a class=\"btn\" href=\"{{ p.mail }}\" style=\"background: {{ p.btnBg }}; color: {{ p.btnFg }}; justify-content: center; text-align: center; margin-top: auto\"><span>{{ p.cta }}</span></a>\n</div>"}, "mn": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: {{ o.bg }}; color: {{ o.fg }}\"><span style=\"font: 700 16px/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span><span style=\"font-size: 13px\">{{ o.sub }}</span><span style=\"font: 800 26px/1.1 'Bricolage Grotesque', sans-serif; color: {{ o.pc }}\">{{ o.price }}</span></button>"}, "testis": {"as": "t", "html": "<figure aria-hidden=\"{{ t.hide }}\" style=\"margin: 0 20px 0 0; flex: none; width: min(82vw, 420px); box-sizing: border-box; background: #fff; border: 3px solid #4A5CD6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; transform: rotate({{ t.rot }})\">\n<span aria-hidden=\"true\" style=\"font: 800 72px/0.6 'Bricolage Grotesque', sans-serif; color: #4A5CD6; margin-top: 14px\">“</span>\n<blockquote class=\"bq\" style=\"margin: 0; font: 700 22px/1.3 'Bricolage Grotesque', sans-serif\">{{ t.q }}</blockquote>\n<figcaption style=\"font-size: 16px; font-weight: 700; color: #4A5CD6; margin-top: auto\">[Prénom, âge] · [Formule suivie]</figcaption>\n</figure>"}};
+class DCLogic{constructor(p){this.props=p||{};}setState(p){Object.assign(this.state,p);update();}}
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { term: 3, goal: 'sport', place: 'home', rythm: 'mix', guide: false, moti: 50, away: false, mq: -1, mr: 0, mp: -1, ms: 0, mn: 0 };
+  }
+  componentDidMount() {
+    this.onScroll = (e) => {
+      const t = e.target;
+      const doc = !t || t === document || t === document.documentElement || t === document.body;
+      if (!doc && t.scrollHeight <= t.clientHeight + 2) return;
+      const y = doc ? (window.scrollY || document.documentElement.scrollTop || 0) : t.scrollTop;
+      const away = y > (window.innerWidth <= 720 ? 20 : 420);
+      if (away !== this.state.away) this.setState({ away: away });
+    };
+    window.addEventListener('scroll', this.onScroll, true);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll, true);
+  }
+  opts(key, list, onBg, onFg, offFg) {
+    return list.map((o) => {
+      const on = this.state[key] === o.id;
+      return { label: o.label, on: on ? 'true' : 'false', bg: on ? onBg : 'transparent', fg: on ? onFg : offFg, pick: () => this.setState({ [key]: o.id }) };
+    });
+  }
+  renderVals() {
+    const s = this.state;
+    const t = s.term;
+    const months = [0, 3, 6, 12][t];
+    const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
+    const data = [
+      { name: 'Essentielle', tag: '1 séance / semaine', desc: 'Un rendez-vous par semaine avec moi, chez toi. La bonne porte d\u2019entrée.', prices: [345, 310, 295, 275] },
+      { name: 'Équilibre', tag: 'Le meilleur des deux', desc: 'Une séance avec moi + 1 à 2 séances en autonomie sur ton programme perso.', prices: [405, 365, 345, 325], hot: true },
+      { name: 'Intensive', tag: '2 séances / semaine', desc: 'Deux rendez-vous par semaine, chez toi. L\u2019accompagnement le plus complet.', prices: [695, 625, 590, 555] },
+      { name: '100 % Distancielle', tag: 'Visio, où que tu sois', desc: 'Sport ou nutrition à distance : visio tous les 15 jours + retour chaque semaine.', prices: [150, 135, 125, 120], both: [250, 225, 210, 200] }
+    ];
+    const plans = data.map((p) => {
+      const price = p.prices[t];
+      let total = months ? 'Soit ' + fmt(price * months) + ' € sur ' + months + ' mois.' : 'Sans durée imposée.';
+      if (p.both) total = 'Sport ET nutrition : ' + p.both[t] + ' € / mois.';
+      return {
+        name: p.name, cta: p.both ? 'Je choisis le distanciel' : 'Je choisis ' + p.name, tag: p.tag, desc: p.desc, price: price, total: total,
+        bg: p.hot ? '#5D4842' : '#fff', fg: p.hot ? '#F6F0EA' : '#5D4842',
+        btnBg: p.hot ? '#fff' : '#4A5CD6', btnFg: p.hot ? '#5D4842' : '#fff',
+        mail: 'mailto:aurore.dkh@gmail.com?subject=' + encodeURIComponent('Formule ' + p.name + (months ? ' — ' + months + ' mois' : ' — sans engagement'))
+      };
+    });
+    const nutri = ['Proposée à partir de 3 mois d\u2019engagement', '+ 80 € / mois', '+ 50 € / mois', 'Offerte sur 12 mois'][t];
+
+    const QA = ["Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.", "J\u2019ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."];
+    const RS = [["La motivation", "Quelqu\u2019un derrière toi qui te pousse à te surpasser : c\u2019est toujours une motivation plus forte que la tienne un dimanche soir."], ["L\u2019objectivité", "Il est rare d\u2019être objectif envers soi-même. Je t\u2019aide à garder les pieds sur terre, pour reconnaître vraiment ton évolution."], ["Ta posture s\u2019améliore", "Je corrige tes mouvements, quel que soit ton sport. Moins de blessures, et des progrès qui arrivent plus vite."], ["Une charge mentale en moins", "Tu n\u2019as plus à te soucier de planifier ta séance. Je m\u2019en charge, il ne te reste qu\u2019à suivre."], ["Ta coach t\u2019attend", "Un rendez-vous fixé, c\u2019est difficile de faire marche arrière. Par respect, tu viens. (Même si parfois, tu auras un impératif.)"], ["Un vrai retour sur investissement", "Quand on investit, on honore ses engagements. Tu es plus assidu·e, et les résultats suivent."], ["Des objectifs atteints plus vite", "Et plus sereinement. Avec un suivi qui te correspond entièrement, tes objectifs deviennent beaucoup plus accessibles."]];
+    const PS = [["Coaching sportif", "Musculation et renforcement musculaire, à ton niveau. Je corrige tes mouvements, tu progresses sans te blesser.", "M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"], ["Nutrition", "Un rééquilibrage alimentaire, pas un régime. Certifiée en nutrition et en naturopathie, spécialisée en santé hormonale de la femme.", "M12 7c-2-2.500-7-1.500-7 4 0 4.500 3.500 9 7 9s7-4.500 7-9c0-5.500-5-6.500-7-4zM12 7c0-2 1-3.500 3-4"], ["Le combo", "Bouger et bien manger, ensemble : tes objectifs arrivent plus vite, et plus sereinement.", "M13 2 4 14h7l-1 8 9-12h-7z"]];
+    const SS = [["Offert · par téléphone", "Le bilan", "Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd\u2019hui. Je t\u2019explique tout, tu décides ensuite."], ["Sur mesure", "Ton programme", "Tes objectifs deviennent ton programme. Le tien, pas celui de la voisine."], ["Chez toi ou en visio", "On s\u2019y met", "Tu n\u2019as plus à planifier ta séance : je m\u2019en charge, tu suis. Et on rigole un peu au passage."], ["Tout au long du suivi", "On ajuste", "Ta vie bouge, ton programme aussi. On regarde ton évolution avec objectivité, et on adapte."]];
+    const NS = [["Le call Déclic", "1 h en visio", "65 €", "Un objectif précis, une heure pour le débloquer. Tu remplis un questionnaire avant, tu repars avec ton plan d\u2019action après.", "Réserver mon call", "mailto:aurore.dkh@gmail.com?subject=Je%20r%C3%A9serve%20un%20call%20D%C3%A9clic"], ["Les ateliers nutrition", "en petit groupe", "25 €", "Un thème par atelier, des réponses concrètes, et le plaisir de voir qu\u2019on n\u2019est pas seul·e à se poser la question.", "Voir les prochaines dates", "mailto:aurore.dkh@gmail.com?subject=Dates%20des%20prochains%20ateliers%20nutrition"]];
+    const remote = s.place === 'visio' || s.goal === 'food';
+    let recoName, recoText, recoPrice, recoNote;
+    if (remote) {
+      const both = s.goal === 'both';
+      recoName = '100 % Distancielle';
+      recoText = both ? 'Sport et nutrition à distance : une visio tous les 15 jours et un retour chaque semaine.' : (s.goal === 'food' ? 'Le volet nutrition, à distance : une visio tous les 15 jours et un retour chaque semaine.' : 'Le volet sport, à distance : une visio tous les 15 jours et un retour chaque semaine.');
+      recoPrice = both ? 'Dès 200 € / mois' : 'Dès 120 € / mois';
+      recoNote = 'Tarif avec 12 mois d\u2019engagement. Sans engagement : ' + (both ? '250' : '150') + ' € / mois.';
+    } else {
+      const m = { one: ['Essentielle', 'Une séance par semaine avec moi, chez toi.', 275, 345], mix: ['Équilibre', 'Une séance avec moi chaque semaine, plus 1 à 2 séances en autonomie sur ton programme personnalisé.', 325, 405], two: ['Intensive', 'Deux séances par semaine avec moi, chez toi. On ne lâche rien.', 555, 695] }[s.rythm];
+      recoName = m[0];
+      recoText = m[1] + (s.goal === 'both' ? ' Avec l\u2019option suivi nutritionnel en plus.' : '');
+      recoPrice = 'Dès ' + m[2] + ' € / mois';
+      recoNote = 'Tarif avec 12 mois d\u2019engagement' + (s.goal === 'both' ? ', suivi nutritionnel offert' : '') + '. Sans engagement : ' + m[3] + ' € / mois.';
+    }
+    return {
+      testis: [0, 1].flatMap((k) => ['« [Exemple] Je n\u2019avais jamais tenu plus de trois semaines. Là, ça fait huit mois, et j\u2019ai hâte d\u2019y aller. »', '« [Exemple] Je pensais que la muscu n\u2019était pas pour moi. Aurore s\u2019est adaptée, et on rigole pendant les séances. »', '« [Exemple] J\u2019ai arrêté de culpabiliser à chaque repas. Je mange mieux, et je mange encore du chocolat. »'].map((q, i) => ({ q: q, hide: k ? 'true' : 'false', rot: ['-1.5deg', '1deg', '-0.5deg'][i] }))),
+      moti: s.moti, fire: s.moti >= 100, setMoti: (e) => this.setState({ moti: Number(e.target.value) }),
+      motiMsg: s.moti >= 100 ? 'En feu ! Réserve ton bilan tant que c\u2019est chaud.' : s.moti >= 65 ? 'Ça chauffe. Encore un petit effort…' : s.moti >= 25 ? 'Il y a de l\u2019idée. Le reste, on va le chercher ensemble.' : 'On a vu pire. Et c\u2019est justement mon métier.',
+      away: s.away,
+      mq: [["« Je m\u2019y remets lundi. »", "Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière."], ["« J\u2019ai pas le temps. »", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances."], ["« Passé un certain âge, c\u2019est foutu. »", "J\u2019ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire."], ["« Je mange équilibré. En théorie. »", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."]].map((x, i) => ({ t: x[0], a: x[1], on: s.mq === i ? 'true' : 'false', bg: s.mq === i ? '#4A5CD6' : '#F6F0EA', fg: s.mq === i ? '#fff' : '#5D4842', pick: () => this.setState({ mq: s.mq === i ? -1 : i }) })),
+      mqOpen: s.mq >= 0, mqText: s.mq >= 0 ? QA[s.mq] : '', mqHint: s.mq < 0,
+      mr: RS.map((x, i) => { const a = (-90 + i * 360 / 7) * Math.PI / 180; return { n: i + 1, aria: 'Raison ' + (i + 1) + ' : ' + x[0], x: Math.round(114 + 108 * Math.cos(a)) + 'px', y: Math.round(114 + 108 * Math.sin(a)) + 'px', on: s.mr === i ? 'true' : 'false', bg: s.mr === i ? '#fff' : '#4A5CD6', fg: s.mr === i ? '#4A5CD6' : '#fff', pick: () => this.setState({ mr: i }) }; }),
+      mrTitle: (s.mr + 1) + '. ' + RS[s.mr][0], mrText: RS[s.mr][1],
+      mp: PS.map((x, i) => ({ t: x[0], d: x[2], on: s.mp === i ? 'true' : 'false', bg: s.mp === i ? '#4A5CD6' : '#fff', fg: s.mp === i ? '#fff' : '#5D4842', ibg: s.mp === i ? '#fff' : '#4A5CD6', ifg: s.mp === i ? '#4A5CD6' : '#fff', pick: () => this.setState({ mp: s.mp === i ? -1 : i }) })),
+      mpOpen: s.mp >= 0, mpText: s.mp >= 0 ? PS[s.mp][1] : '', mpHint: s.mp < 0,
+      ms: SS.map((x, i) => ({ n: i + 1, t: x[1], h: (96 + i * 26) + 'px', fs: (34 + i * 8) + 'px', on: s.ms === i ? 'true' : 'false', bg: s.ms === i ? '#4A5CD6' : '#fff', fg: s.ms === i ? '#fff' : '#5D4842', nc: s.ms === i ? '#fff' : '#4A5CD6', pick: () => this.setState({ ms: i }) })),
+      msTag: SS[s.ms][0], msTitle: SS[s.ms][1], msText: SS[s.ms][2], msCta: s.ms === 0,
+      mn: NS.map((x, i) => ({ t: x[0], sub: x[1], price: x[2], on: s.mn === i ? 'true' : 'false', bg: s.mn === i ? '#4A5CD6' : '#F6F0EA', fg: s.mn === i ? '#fff' : '#5D4842', pc: s.mn === i ? '#fff' : '#4A5CD6', pick: () => this.setState({ mn: i }) })),
+      mnText: NS[s.mn][3], mnCta: NS[s.mn][4], mnHref: NS[s.mn][5],
+      guideTodo: !s.guide, guideDone: s.guide, sendGuide: () => this.setState({ guide: true }),
+      terms: this.opts('term', [{ id: 0, label: 'Sans engagement' }, { id: 1, label: '3 mois' }, { id: 2, label: '6 mois' }, { id: 3, label: '12 mois' }], '#5D4842', '#fff', '#5D4842'),
+      goals: this.opts('goal', [{ id: 'sport', label: 'Le sport' }, { id: 'food', label: 'L\u2019alimentation' }, { id: 'both', label: 'Les deux, coach' }], '#fff', '#4A5CD6', '#fff'),
+      places: this.opts('place', [{ id: 'home', label: 'Chez moi, en vrai' }, { id: 'visio', label: 'En visio' }], '#fff', '#4A5CD6', '#fff'),
+      rythms: this.opts('rythm', [{ id: 'one', label: '1 fois / semaine' }, { id: 'mix', label: '1 fois + en solo' }, { id: 'two', label: '2 fois / semaine' }], '#fff', '#4A5CD6', '#fff'),
+      showRythm: !remote,
+      plans: plans, nutri: nutri,
+      recoName: recoName, recoText: recoText, recoPrice: recoPrice, recoNote: recoNote
+    };
+  }
+}
+const c=new Component({});let vals={};const cache={};
+const esc=(x)=>String(x).replace(/[&<>"]/g,(m)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function update(){
+  vals=c.renderVals();
+  const act=document.activeElement,fl=act&&act.closest?act.closest('[data-list]'):null,fi=fl&&act.dataset?act.dataset.i:null;
+  document.querySelectorAll('[data-list]').forEach((el)=>{
+    const n=el.dataset.list,t=TPL[n],re=new RegExp('\\{\\{\\s*'+t.as+'\\.(\\w+)\\s*\\}\\}','g');
+    const h=(vals[n]||[]).map((it,i)=>t.html.replace(re,(m,k)=>esc(it[k])).replace('data-pick','data-pick data-i="'+i+'"')).join('');
+    if(cache[n]!==h){el.innerHTML=h;cache[n]=h;}
+  });
+  if(fl&&fi!=null){const b=fl.querySelector('[data-i="'+fi+'"]');if(b&&b!==document.activeElement)b.focus();}
+  document.querySelectorAll('[data-v]').forEach((el)=>{const v=String(vals[el.dataset.v]);if(el.textContent!==v)el.textContent=v;});
+  document.querySelectorAll('[data-href]').forEach((el)=>{el.setAttribute('href',vals[el.dataset.href]);});
+  document.querySelectorAll('[data-if]').forEach((el)=>{el.style.display=vals[el.dataset.if]?'contents':'none';});
+}
+document.addEventListener('click',(e)=>{
+  const b=e.target.closest('[data-pick]');
+  if(b){const l=b.closest('[data-list]');vals[l.dataset.list][Number(b.dataset.i)].pick();return;}
+  const k=e.target.closest('[data-click]');if(k)vals[k.dataset.click](e);
+});
+document.addEventListener('input',(e)=>{const k=e.target.dataset&&e.target.dataset.input;if(k)vals[k](e);});
+const start=(d)=>{Object.assign(c.state,d||{});const r=document.getElementById('moti');if(r)r.value=c.state.moti;update();};
+start({});
+if(c.componentDidMount)c.componentDidMount();
+</script>
+</body>
+</html>
