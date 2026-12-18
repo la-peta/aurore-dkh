@@ -85,7 +85,7 @@ html{scroll-behavior:smooth}
 #raisons ol.mh>li:hover>p,#raisons ol.mh>li:focus>p,#raisons ol.mh>li:focus-within>p{opacity:1;visibility:visible;transition:opacity .35s,visibility 0s}
 }
 /* bandeau guide */
-#guide .gb{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px;padding-block:30px}
+#guide .gb{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-block:16px}
 #guide .gt{display:flex;align-items:center;gap:20px;flex:1 1 380px}
 #guide .gf{flex:1 1 360px}
 .fl #guide{border-radius:0;margin-top:0;box-shadow:none}.fl #faq::after,.fl #guide::after{display:none}
@@ -688,26 +688,12 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 <section id="guide" style="background: #F6F0EA">
 <div class="w gb">
-<div class="gt">
-<div aria-hidden="true" style="flex: none; width: 58px; height: 76px; border-radius: 6px 12px 12px 6px; background: #3A4BC2; color: #fff; transform: rotate(-6deg); box-shadow: 5px 7px 0 #E4D6CB; padding: 8px; box-sizing: border-box; font: 800 calc(12px - var(--fz))/1 'Bricolage Grotesque', sans-serif">Le guide</div>
-<div>
-<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Cadeau · le guide gratuit</p>
-<h3 style="font-size: calc(clamp(20px, 2vw, 26px) - var(--fz)); line-height: 1.1; margin-top: 6px">Reprendre le sport sans abandonner au bout de trois semaines</h3>
-<p style="margin: 6px 0 0; font-size: calc(14px - var(--fz))">[TITRE ET CONTENU DU GUIDE À VALIDER]</p>
+<div aria-hidden="true" style="flex: none; width: 44px; height: 58px; border-radius: 5px 10px 10px 5px; background: #3A4BC2; color: #fff; transform: rotate(-6deg); box-shadow: 4px 6px 0 #E4D6CB; padding: 6px; box-sizing: border-box; font: 800 10px/1 'Bricolage Grotesque', sans-serif">Le guide</div>
+<div style="flex: 1 1 200px">
+<p style="margin: 0; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Guide gratuit</p>
+<h3 style="font-size: calc(clamp(19px, 1.9vw, 24px) - var(--fz)); line-height: 1.1; margin-top: 4px">Reprendre le sport à son rythme</h3>
 </div>
-</div>
-<div class="gf">
-<div data-if="guideTodo" style="display: none">
-<div style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%; align-items: flex-end">
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: calc(15px - var(--fz)); flex: 1 1 220px">Ton e-mail
-<input id="guide-email" type="email" autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #463530; padding: 0 20px; font: 500 calc(17px - var(--fz)) 'Instrument Sans', sans-serif; color: #463530; box-sizing: border-box; width: 100%"></label>
-<button type="button" class="btn" data-click="sendGuide" style="background: #3A4BC2; color: #fff"><span class="dk">Je le reçois</span><span class="mb">Recevoir mon guide</span></button>
-</div>
-</div>
-<div data-if="guideDone" style="display: none">
-<p role="status" style="margin: 0; font-weight: 700; color: #3A4BC2">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
-</div>
-</div>
+<button type="button" class="btn" data-ouvrir="guide" style="background: #3A4BC2; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Télécharger mon guide</button>
 </div>
 </section>
 
@@ -867,6 +853,25 @@ const start=(d)=>{Object.assign(c.state,d||{});const r=document.getElementById('
 start({});
 if(c.componentDidMount)c.componentDidMount();
 </script>
+<dialog id="dlg-guide" class="dlg" aria-labelledby="dg-t" data-lenis-prevent>
+<button type="button" class="x" data-fermer aria-label="Fermer">×</button>
+<div class="col">
+<h2 id="dg-t">Ton guide gratuit</h2>
+<p style="margin: 0">« Reprendre le sport à son rythme » : laisse-moi ton e-mail, je te l'envoie tout de suite.</p>
+<div data-if="guideTodo" style="display: none">
+<div class="col" style="gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">Ton e-mail
+<input id="guide-email" type="email" required autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #463530; padding: 0 20px; font: 500 17px 'Instrument Sans', sans-serif; color: #463530; box-sizing: border-box; width: 100%; background: #fff"></label>
+<p id="dg-err" role="alert" hidden style="margin: 0; font-weight: 700; font-size: 14px; color: #B3261E">Il me faut une adresse e-mail valide, par exemple prenom@exemple.fr.</p>
+<button type="button" class="btn" data-click="sendGuide" style="background: #3A4BC2; color: #fff; align-self: flex-start">Recevoir mon guide</button>
+<p class="mini">[TITRE ET CONTENU DU GUIDE À VALIDER]</p>
+</div>
+</div>
+<div data-if="guideDone" style="display: none">
+<p role="status" style="margin: 0; font-weight: 700; color: #3A4BC2">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
+</div>
+</div>
+</dialog>
 <dialog id="dlg-ateliers" class="dlg" aria-labelledby="da-t" data-lenis-prevent>
 <button type="button" class="x" data-fermer aria-label="Fermer">×</button>
 <div class="col">
@@ -975,7 +980,10 @@ const BOTH=[250,225,210,200],NUT=[null,80,50,0],MOIS=[0,3,6,12];
 let st={sel:'Équilibre',t:3,lib:''};
 const fmt=(n)=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+' €';
 const ouvrir=(d)=>{d.showModal();if(window.__lenis)window.__lenis.stop();document.documentElement.style.overflow='hidden';};
-[A,P].forEach((d)=>{d.addEventListener('close',()=>{if(window.__lenis)window.__lenis.start();document.documentElement.style.overflow='';});d.addEventListener('click',(e)=>{if(e.target===d||e.target.closest('[data-fermer]'))d.close();});});
+const G=document.getElementById('dlg-guide');
+[A,P,G].forEach((d)=>{d.addEventListener('close',()=>{if(window.__lenis)window.__lenis.start();document.documentElement.style.overflow='';});d.addEventListener('click',(e)=>{if(e.target===d||e.target.closest('[data-fermer]'))d.close();});});
+document.addEventListener('click',(e)=>{if(e.target.closest('[data-ouvrir="guide"]')){ouvrir(G);const i=G.querySelector('#guide-email');if(i)i.focus();return;}const b=e.target.closest('#dlg-guide [data-click="sendGuide"]');if(b){const i=G.querySelector('#guide-email'),ok=i.value.trim()!==''&&i.checkValidity();G.querySelector('#dg-err').hidden=ok;if(!ok){e.stopPropagation();i.focus();}}},true);
+G.addEventListener('input',()=>{G.querySelector('#dg-err').hidden=true;});
 const abo=q('#dp-abo'),carte=q('#dp-carte');
 [abo,carte].forEach((d)=>d.addEventListener('toggle',()=>{if(d.open)(d===abo?carte:abo).open=false;}));
 const radio=(id,nom,sous,prix)=>'<label><input type="radio" name="dp-choix" value="'+id+'"'+(st.sel===id?' checked':'')+'><span>'+nom+'<small>'+sous+'</small></span><b>'+prix+'</b></label>';
