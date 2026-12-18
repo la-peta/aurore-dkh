@@ -7,9 +7,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Aurore DKH, coach sportive diplômée et nutrition : coaching à domicile ou en visio, premier bilan téléphonique offert.">
 <meta name="theme-color" content="#E4D6CB">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:ital,wght@0,800;1,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:ital,wght@0,800;1,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#fff;color:#5D4842;font-family:'Instrument Sans',system-ui,sans-serif;font-size:18px;line-height:1.55}
+body{margin:0;background:#fff;color:#5D4842;font-family:'Instrument Sans',system-ui,sans-serif;font-size: calc(18px - var(--fz));line-height:1.55}
 a{color:#4A5CD6}a:hover{color:#3646b3}
 h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;line-height:1;letter-spacing:-0.02em}
 .w>*{min-width:0}
@@ -17,12 +17,12 @@ h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0;line-he
 .popin{animation:pop .25s ease-out}
 .w{max-width:1200px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
 .sec{padding-block:clamp(64px,9vw,128px)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size: calc(17px - var(--fz));text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s}
 .btn:hover{transform:translateY(-2px) rotate(-1deg)}
-.pill{min-height:46px;padding:0 20px;border-radius:999px;font:600 16px 'Instrument Sans',sans-serif;cursor:pointer}
+.pill{min-height:46px;padding:0 20px;border-radius:999px;font: 600 calc(16px - var(--fz)) 'Instrument Sans',sans-serif;cursor:pointer}
 .run{display:flex;gap:48px;width:max-content;animation:run 32s linear infinite}
 @keyframes run{to{transform:translateX(-50%)}}
-summary{cursor:pointer;font-weight:700;font-size:20px;padding:22px 0;list-style:none}
+summary{cursor:pointer;font-weight:700;font-size: calc(20px - var(--fz));padding:22px 0;list-style:none}
 summary::-webkit-details-marker{display:none}
 .spin{animation:spin 20s linear infinite;transform-origin:center}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -39,11 +39,11 @@ summary::-webkit-details-marker{display:none}
 @keyframes pop{from{transform:translateY(24px);opacity:0}}
 @media (max-width:720px){
 .mo{display:flex}.nl,.mh{display:none!important}
-body{font-size:16px}h1{font-size:40px!important}h2{font-size:30px!important}h3{font-size:20px!important}
-.o3,.lead{font-size:16px!important}.pp{font-size:40px!important}.bq{font-size:18px!important}
-.fab{left:auto;right:16px;min-height:44px;padding:0 16px;font-size:14px}.totop{right:16px;bottom:72px;width:44px;height:44px}
-.mw{gap:24px!important}.vw{order:1;width:68%;margin-inline:auto}.vid{aspect-ratio:9/16!important}.ag{order:2;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}.an{font-size:30px!important}.mq3{order:3;font-size:19px!important}
-.sec{padding-block:40px}.btn{min-height:48px;padding:0 22px;font-size:15px}
+body{font-size: calc(16px - var(--fz))}h1{font-size: calc(40px - var(--fz))!important}h2{font-size: calc(30px - var(--fz))!important}h3{font-size: calc(20px - var(--fz))!important}
+.o3,.lead{font-size: calc(16px - var(--fz))!important}.pp{font-size: calc(40px - var(--fz))!important}.bq{font-size: calc(18px - var(--fz))!important}
+.fab{left:auto;right:16px;min-height:44px;padding:0 16px;font-size: calc(14px - var(--fz))}.totop{right:16px;bottom:72px;width:44px;height:44px}
+.mw{gap:24px!important}.vw{order:1;width:68%;margin-inline:auto}.vid{aspect-ratio:9/16!important}.ag{order:2;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}.an{font-size: calc(30px - var(--fz))!important}.mq3{order:3;font-size: calc(19px - var(--fz))!important}
+.sec{padding-block:40px}.btn{min-height:48px;padding:0 22px;font-size: calc(15px - var(--fz))}
 .hw{padding-block:8px 40px!important;gap:22px!important}.ht{gap:14px!important}.o3{order:3}
 .hi{order:-1;width:100%!important}.hip{aspect-ratio:3/2!important;border-radius:24px!important;object-position:60% 30%!important}
 .hb{transform:scale(.6);transform-origin:0 100%;left:-4px!important;bottom:-16px!important}
@@ -61,12 +61,58 @@ body{font-size:16px}h1{font-size:40px!important}h2{font-size:30px!important}h3{f
 @keyframes flick{50%{transform:scale(1.12) rotate(-3deg)}}
 .faq{background:#fff;border-radius:24px;padding:0 24px;transition:background .2s}.faq[open]{background:#4A5CD6;color:#fff}
 .faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.faq summary::after{content:"+";flex:none;width:40px;height:40px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;font:800 26px/1 'Bricolage Grotesque',sans-serif;transition:transform .2s}
+.faq summary::after{content:"+";flex:none;width:40px;height:40px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;font: 800 calc(26px - var(--fz))/1 'Bricolage Grotesque',sans-serif;transition:transform .2s}
 .faq[open] summary::after{transform:rotate(45deg);background:#fff;color:#4A5CD6}
 @media (prefers-reduced-motion: reduce){.run,.spin,.rise,.pulse,.flame,.fab,.totop,.popin,.rot span{animation:none}.car{overflow-x:auto}.btn:hover,.tilt:hover{transform:none}}
 
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style id="pop">
+:root{--fz:1px}
+@media (max-width:720px){:root{--fz:0px}}
+/* légendes manuscrites */
+.hw2{display:inline-flex;align-items:flex-start;gap:10px;margin:0;font:600 clamp(21px,1.75vw,27px)/1.12 'Caveat',cursive;rotate:-1.5deg;max-width:22em}
+.hw2 svg{flex:none;width:44px;height:38px;margin-top:-6px}
+.hw2.bas svg{margin-top:8px;order:2}
+.hw2 a{font-weight:700}
+/* 7 raisons : texte au survol (ordinateur) */
+@media (min-width:721px){
+#raisons ol.mh{align-items:start;margin-bottom:44px}
+#raisons ol.mh>li{position:relative;outline-offset:4px}
+#raisons ol.mh>li>p{position:absolute;left:-1px;right:-1px;top:100%;box-sizing:border-box;margin:0;padding:0 28px 26px;background:inherit;border:inherit;border-top:0;border-radius:0 0 28px 28px;-webkit-backdrop-filter:inherit;backdrop-filter:inherit;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility 0s .3s}
+#raisons ol.mh>li:hover,#raisons ol.mh>li:focus,#raisons ol.mh>li:focus-within{z-index:6;border-bottom-left-radius:0!important;border-bottom-right-radius:0!important}
+#raisons ol.mh>li:hover>p,#raisons ol.mh>li:focus>p,#raisons ol.mh>li:focus-within>p{opacity:1;visibility:visible;transition:opacity .35s,visibility 0s}
+}
+/* bandeau guide */
+#guide .gb{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px;padding-block:30px}
+#guide .gt{display:flex;align-items:center;gap:20px;flex:1 1 380px}
+#guide .gf{flex:1 1 360px}
+.fl #guide{border-radius:0;margin-top:0;box-shadow:none}.fl #faq::after,.fl #guide::after{display:none}
+/* fenêtres */
+.dlg{width:min(580px,calc(100vw - 24px));max-height:min(88vh,860px);overflow:auto;box-sizing:border-box;border:0;border-radius:32px;padding:clamp(22px,4vw,36px);background:#F6F0EA;color:#5D4842;box-shadow:0 40px 120px rgba(43,36,32,.45);opacity:0;translate:0 28px;scale:.97;transition:opacity .35s,translate .55s cubic-bezier(.16,1,.3,1),scale .55s cubic-bezier(.16,1,.3,1),overlay .55s allow-discrete,display .55s allow-discrete}
+.dlg[open]{opacity:1;translate:none;scale:1}
+@starting-style{.dlg[open]{opacity:0;translate:0 28px;scale:.97}}
+.dlg::backdrop{background:rgba(43,36,32,.5);-webkit-backdrop-filter:blur(10px) saturate(1.3);backdrop-filter:blur(10px) saturate(1.3)}
+.dlg h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;padding-right:52px}
+.dlg .x{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:2px solid #5D4842;background:transparent;color:#5D4842;font:700 22px/1 'Instrument Sans',sans-serif;cursor:pointer}
+.dlg .x:hover{background:#5D4842;color:#fff}
+.dlg .col{display:flex;flex-direction:column;gap:18px}
+.dlg .card{background:#fff;border-radius:22px;padding:18px 20px}
+.dlg .lg{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.dlg .mini{font-size:14px;margin:0}
+.dlg .chip{display:inline-block;border:2px dashed #5D4842;border-radius:999px;padding:2px 12px;font-weight:700;font-size:13px}
+.dlg .date{flex:none;width:92px;border-radius:18px;background:#4A5CD6;color:#fff;text-align:center;padding:12px 6px;font:700 13px/1.2 'Instrument Sans',sans-serif}
+.dlg .date b{display:block;font:800 40px/1 'Bricolage Grotesque',sans-serif}
+.dlg .pills{display:flex;flex-wrap:wrap;gap:6px}
+.dlg .pills button{min-height:42px;padding:0 16px;border-radius:999px;border:2px solid #5D4842;background:transparent;color:#5D4842;font:600 15px 'Instrument Sans',sans-serif;cursor:pointer}
+.dlg .pills button[aria-pressed=true]{background:#5D4842;color:#fff}
+.dlg label.ck{display:flex;align-items:center;gap:12px;font-weight:600;cursor:pointer;flex:1 1 220px}
+.dlg input[type=checkbox]{width:22px;height:22px;accent-color:#4A5CD6;flex:none}
+.dlg input[type=number]{width:120px;min-height:46px;border-radius:999px;border:2px solid #5D4842;padding:0 16px;font:600 17px 'Instrument Sans',sans-serif;color:#5D4842;box-sizing:border-box;background:#fff}
+.dlg input:disabled{opacity:.4}
+.dlg .tot{font:800 clamp(30px,4vw,42px)/1 'Bricolage Grotesque',sans-serif;color:#4A5CD6}
+.dlg :focus-visible{outline:3px solid #4A5CD6;outline-offset:2px}
 </style>
 <style id="fluide">
 /* ===== Couche « fluide » : verre dépoli, feuilles qui se recouvrent, révélations. Active seulement si html.fl (posé par le script). ===== */
@@ -106,7 +152,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .fl #raisons li.tilt{background:rgba(22,28,104,.30)!important;color:#fff!important;-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 24px 50px rgba(18,24,96,.28)}
 .fl #raisons li.tilt{transition:transform .5s var(--e),background .5s var(--e),border-color .5s var(--e)}
 .fl #raisons li.tilt>span:first-child{transition:color .4s var(--e),border-color .4s var(--e),box-shadow .4s var(--e)}
-.fl #raisons li.tilt:hover{background:rgba(22,28,104,.46)!important;border-color:rgba(255,255,255,.6)}
+.fl #raisons li.tilt:hover,.fl #raisons li.tilt:focus,.fl #raisons li.tilt:focus-within{background:rgba(38,48,150,.96)!important;border-color:rgba(255,255,255,.6)}
 .fl #raisons li.tilt:hover>span:first-child{color:#fff!important;border-color:#fff!important;box-shadow:0 0 0 6px rgba(255,255,255,.14)}
 .fl #tarifs [data-list] [style*="background: #fff"]:not(a):not(button),.fl .faq:not([open]){background:rgba(255,255,255,.58)!important;-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff,0 18px 44px rgba(93,72,66,.10)}
 .fl .faq{border:1px solid transparent;transition:background .5s var(--e)}
@@ -145,20 +191,20 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </style>
 </head>
 <body>
-<p style="margin: 0; background: #2B2420; color: #F6F0EA; text-align: center; font-size: 12px; font-weight: 600; padding: 7px 12px">Maquette pour validation · [entre crochets] = à compléter</p>
+<p style="margin: 0; background: #2B2420; color: #F6F0EA; text-align: center; font-size: calc(12px - var(--fz)); font-weight: 600; padding: 7px 12px">Maquette pour validation · [entre crochets] = à compléter</p>
 <div>
 
 <header id="top" style="background: #E4D6CB">
 <div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px">
-<a href="#top" aria-label="aurore.dkh, retour en haut de page" style="font: 800 34px 'Inter Tight', sans-serif; color: #2B2420; text-decoration: none; letter-spacing: -0.045em">aurore<span style="color: #5C6EE8; font-style: italic">.dkh</span></a>
-<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-weight: 600; font-size: 16px">
+<a href="#top" aria-label="aurore.dkh, retour en haut de page" style="font: 800 calc(34px - var(--fz)) 'Inter Tight', sans-serif; color: #2B2420; text-decoration: none; letter-spacing: -0.045em">aurore<span style="color: #5C6EE8; font-style: italic">.dkh</span></a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-weight: 600; font-size: calc(16px - var(--fz))">
 <a class="nl" href="#raisons" style="color: #5D4842; text-decoration: none">Pourquoi un coach</a>
 <a class="nl" href="#moi" style="color: #5D4842; text-decoration: none">Qui suis-je</a>
 <a class="nl" href="#quiz" style="color: #5D4842; text-decoration: none">Ta formule</a>
 <a class="nl" href="#tarifs" style="color: #5D4842; text-decoration: none">Tarifs</a>
 <a class="nl" href="#nutrition" style="color: #5D4842; text-decoration: none">Nutrition</a>
 <a class="mh wa" href="https://wa.me/33659788944" aria-label="Écrire à Aurore sur WhatsApp" style="width: 46px; height: 46px; border-radius: 50%; border: 2px solid #5D4842; display: inline-flex; align-items: center; justify-content: center; color: #5D4842; box-sizing: border-box"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.3A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-.8.800c-1-.400-2-1.400-2.500-2.500l.8-.800-1-2z"/></svg></a>
-<a class="btn mh" href="#contact" style="background: #5D4842; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Bilan offert</a>
+<a class="btn mh" href="#contact" style="background: #5D4842; color: #fff; min-height: 46px; padding: 0 22px; font-size: calc(16px - var(--fz))">Bilan offert</a>
 <a class="mo" href="https://wa.me/33659788944" aria-label="Écrire à Aurore sur WhatsApp" style="width: 44px; height: 44px; align-items: center; justify-content: center; color: #5D4842"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 20.500l1.300-4.300A8.500 8.500 0 1 1 8 19.400z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-.800.800c-1-.400-2-1.400-2.500-2.500l.800-.800-1-2z"/></svg></a>
 </nav>
 </div>
@@ -167,27 +213,27 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section style="background: #E4D6CB; overflow: hidden">
 <div class="w hw" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center; padding-block: clamp(32px, 5vw, 72px) clamp(56px, 8vw, 104px)">
 <div class="ht" style="display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Coach sportive diplômée · chez toi ou en visio</p>
-<h1 style="font-size: clamp(44px, 8.4vw, 118px); font-weight: 800; line-height: 0.92">Plus fort·e <span class="rot"><span>que lundi dernier.</span><span aria-hidden="true">que tes excuses.</span><span aria-hidden="true">que tu ne le crois.</span></span></h1>
-<p class="o3" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); max-width: 30em">Musculation, renforcement musculaire : je t'accompagne avec un programme fait pour <strong>TOI</strong>, ton rythme et ton quotidien. Et si tu veux aller plus loin, on s'occupe aussi de ton assiette.</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Coach sportive diplômée · chez toi ou en visio</p>
+<h1 style="font-size: calc(clamp(44px, 8.4vw, 118px) - var(--fz)); font-weight: 800; line-height: 0.92">Plus fort·e <span class="rot"><span>que lundi dernier.</span><span aria-hidden="true">que tes excuses.</span><span aria-hidden="true">que tu ne le crois.</span></span></h1>
+<p class="o3" style="margin: 0; font-size: calc(clamp(18px, 1.6vw, 22px) - var(--fz)); max-width: 30em">Musculation, renforcement musculaire : je t'accompagne avec un programme fait pour <strong>TOI</strong>, ton rythme et ton quotidien. Et si tu veux aller plus loin, on s'occupe aussi de ton assiette.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <a class="btn" href="#contact" style="background: #4A5CD6; color: #fff">Je réserve mon bilan offert
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="btn" href="#quiz" style="border-color: #5D4842; color: #5D4842">Trouver ma formule</a>
 </div>
-<p class="mh" style="margin: 0; font-size: 15px">Premier bilan téléphonique gratuit, sans engagement, sans jugement.</p>
+<p class="mh hw2"><svg aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M40 34C27 33 12 25 9 5M9 5l-6 9M9 5l9 6"/></svg>Premier bilan téléphonique gratuit, sans engagement, sans jugement.</p>
 </div>
 <div class="hi" style="position: relative; justify-self: center; width: min(100%, 520px)">
 <img class="hip" src="img/visio.jpg" alt="Aurore, souriante, assise en tailleur sur son plan de travail avec son ordinateur" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 64% 50%; border-radius: 240px 240px 32px 32px">
 <div class="hb" style="position: absolute; left: -16px; bottom: 36px; width: 164px; height: 164px; border-radius: 50%; background: #4A5CD6; color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; box-shadow: 0 12px 30px rgba(93,72,66,.25)">
 <svg class="spin" aria-hidden="true" viewBox="0 0 164 164" style="position: absolute; inset: 0; width: 100%; height: 100%"><defs><path id="ring" d="M82,82 m-64,0 a64,64 0 1,1 128,0 a64,64 0 1,1 -128,0"/></defs><text fill="#fff" font-family="Instrument Sans, sans-serif" font-size="11.5" font-weight="700" textLength="396"><textPath href="#ring" textLength="396">PAR TÉLÉPHONE ✦ SANS ENGAGEMENT ✦ SANS JUGEMENT ✦</textPath></text></svg>
-<span style="font: 800 24px/1 'Bricolage Grotesque', sans-serif; transform: rotate(-10deg)">Bilan<br>offert</span>
+<span style="font: 800 calc(24px - var(--fz))/1 'Bricolage Grotesque', sans-serif; transform: rotate(-10deg)">Bilan<br>offert</span>
 </div>
 </div>
 </div>
 </section>
 
-<div style="background: #5D4842; color: #E4D6CB; overflow: hidden; padding-block: 18px; font: 700 clamp(20px, 2.4vw, 30px) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
+<div style="background: #5D4842; color: #E4D6CB; overflow: hidden; padding-block: 18px; font: 700 calc(clamp(20px, 2.4vw, 30px) - var(--fz)) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
 <div class="run">
 <span>Pas de régime miracle</span><span aria-hidden="true">✦</span><span>Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span>Pas de jugement</span><span aria-hidden="true">✦</span><span>Du fun (si, si)</span><span aria-hidden="true">✦</span><span>Jamais trop tard</span><span aria-hidden="true">✦</span>
 <span aria-hidden="true">Pas de régime miracle</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de programme copié-collé</span><span aria-hidden="true">✦</span><span aria-hidden="true">Pas de jugement</span><span aria-hidden="true">✦</span><span aria-hidden="true">Du fun (si, si)</span><span aria-hidden="true">✦</span><span aria-hidden="true">Jamais trop tard</span><span aria-hidden="true">✦</span>
@@ -198,36 +244,36 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <img loading="lazy" decoding="async" class="mh" src="img/doute.jpg" alt="Aurore qui hésite, l'air sceptique, entre une pomme et du chocolat" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 22%; border-radius: 32px; transform: rotate(-2deg)">
-<p class="mh" style="margin: 0; font-size: 15px; font-style: italic">Moi aussi, j'ai cette tête devant le placard à goûter.</p>
+<p class="mh hw2"><svg aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M40 34C27 33 12 25 9 5M9 5l-6 9M9 5l9 6"/></svg>Moi aussi, j'ai cette tête devant le placard à goûter.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 32px">
-<h2 class="chars" style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Ça te parle ?</h2>
+<h2 class="chars" style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Ça te parle ?</h2>
 <div class="mh" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px">
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="font-size: 24px; line-height: 1.15">« Je m'y remets lundi. »</h3>
-<p style="margin: 0; font-size: 16px">Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.</p>
+<h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« Je m'y remets lundi. »</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.</p>
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="font-size: 24px; line-height: 1.15">« J'ai pas le temps. »</h3>
-<p style="margin: 0; font-size: 16px">On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.</p>
+<h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« J'ai pas le temps. »</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.</p>
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="font-size: 24px; line-height: 1.15">« Passé un certain âge, c'est foutu. »</h3>
-<p style="margin: 0; font-size: 16px">J'ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.</p>
+<h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« Passé un certain âge, c'est foutu. »</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">J'ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.</p>
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<h3 style="font-size: 24px; line-height: 1.15">« Je mange équilibré. En théorie. »</h3>
-<p style="margin: 0; font-size: 16px">On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs.</p>
+<h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« Je mange équilibré. En théorie. »</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs.</p>
 </div>
 </div>
 <div class="mo" style="flex-direction: column; gap: 10px">
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
 <span data-list="mq" style="display: contents"></span>
 </div>
-<div data-if="mqOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #F6F0EA; border-radius: 18px; padding: 14px 16px; font-size: 15px"><span data-v="mqText"></span></p></div>
-<div data-if="mqHint" style="display: none"><p style="margin: 0; font-size: 13px; font-style: italic">Touche une phrase pour voir ma réponse.</p></div>
+<div data-if="mqOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #F6F0EA; border-radius: 18px; padding: 14px 16px; font-size: calc(15px - var(--fz))"><span data-v="mqText"></span></p></div>
+<div data-if="mqHint" style="display: none"><p style="margin: 0; font-size: calc(13px - var(--fz)); font-style: italic">Touche une phrase pour voir ma réponse.</p></div>
 </div>
-<p style="margin: 0; font: 700 clamp(22px, 2.2vw, 28px)/1.2 'Bricolage Grotesque', sans-serif">Nous sommes tous différents. Il n'existe pas de solution universelle, seulement la tienne.</p>
+<p style="margin: 0; font: 700 calc(clamp(22px, 2.2vw, 28px) - var(--fz))/1.2 'Bricolage Grotesque', sans-serif">Nous sommes tous différents. Il n'existe pas de solution universelle, seulement la tienne.</p>
 </div>
 </div>
 </section>
@@ -236,48 +282,48 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="position: relative; display: flex; flex-direction: column; gap: 56px">
 <div aria-hidden="true" class="pulse mh" style="position: absolute; top: 0; right: clamp(20px, 5vw, 48px); width: clamp(72px, 9vw, 116px); height: clamp(72px, 9vw, 116px); border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center"><svg style="width: 54%; height: 54%" viewBox="0 0 24 24" fill="none" stroke="#4A5CD6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"/></svg></div>
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 64px">
-<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; max-width: 9em"><span data-count="7" style="display: block; font-size: 2.4em; line-height: 0.78">7</span>bonnes raisons d'avoir un·e coach</h2>
-<p class="lead" style="margin: 0; max-width: 21em; font-size: clamp(18px, 1.6vw, 22px)">Moi-même, j'ai un coach. Pourquoi ? La liste est vraiment très longue… mais je vais t'en donner sept.</p>
+<h2 style="font-size: calc(clamp(44px, 6.4vw, 92px) - var(--fz)); font-weight: 800; max-width: 9em"><span data-count="7" style="display: block; font-size: 2.4em; line-height: 0.78">7</span>bonnes raisons d'avoir un·e coach</h2>
+<p class="lead" style="margin: 0; max-width: 21em; font-size: calc(clamp(18px, 1.6vw, 22px) - var(--fz))">Moi-même, j'ai un coach. Pourquoi ? La liste est vraiment très longue… mais je vais t'en donner sept.</p>
 </div>
 <ol class="mh" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px">
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">1</span>
-<h3 style="font-size: 26px; line-height: 1.1">La motivation</h3>
-<p style="margin: 0; font-size: 16px">Quelqu'un derrière toi qui te pousse à te surpasser : c'est toujours une motivation plus forte que la tienne un dimanche soir.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">1</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">La motivation</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Quelqu'un derrière toi qui te pousse à te surpasser : c'est toujours une motivation plus forte que la tienne un dimanche soir.</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">2</span>
-<h3 style="font-size: 26px; line-height: 1.1">L'objectivité</h3>
-<p style="margin: 0; font-size: 16px">Il est rare d'être objectif envers soi-même. Je t'aide à garder les pieds sur terre, pour reconnaître vraiment ton évolution.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">2</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">L'objectivité</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Il est rare d'être objectif envers soi-même. Je t'aide à garder les pieds sur terre, pour reconnaître vraiment ton évolution.</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">3</span>
-<h3 style="font-size: 26px; line-height: 1.1">Ta posture s'améliore</h3>
-<p style="margin: 0; font-size: 16px">Je corrige tes mouvements, quel que soit ton sport. Moins de blessures, et des progrès qui arrivent plus vite.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">3</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">Ta posture s'améliore</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Je corrige tes mouvements, quel que soit ton sport. Moins de blessures, et des progrès qui arrivent plus vite.</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">4</span>
-<h3 style="font-size: 26px; line-height: 1.1">Une charge mentale en moins</h3>
-<p style="margin: 0; font-size: 16px">Tu n'as plus à te soucier de planifier ta séance. Je m'en charge, il ne te reste qu'à suivre.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">4</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">Une charge mentale en moins</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Tu n'as plus à te soucier de planifier ta séance. Je m'en charge, il ne te reste qu'à suivre.</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">5</span>
-<h3 style="font-size: 26px; line-height: 1.1">Ta coach t'attend</h3>
-<p style="margin: 0; font-size: 16px">Un rendez-vous fixé, c'est difficile de faire marche arrière. Par respect, tu viens. (Même si parfois, tu auras un impératif.)</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">5</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">Ta coach t'attend</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Un rendez-vous fixé, c'est difficile de faire marche arrière. Par respect, tu viens. (Même si parfois, tu auras un impératif.)</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">6</span>
-<h3 style="font-size: 26px; line-height: 1.1">Un vrai retour sur investissement</h3>
-<p style="margin: 0; font-size: 16px">Quand on investit, on honore ses engagements. Tu es plus assidu·e, et les résultats suivent.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">6</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">Un vrai retour sur investissement</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Quand on investit, on honore ses engagements. Tu es plus assidu·e, et les résultats suivent.</p>
 </li>
-<li class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 38px 'Bricolage Grotesque', sans-serif">7</span>
-<h3 style="font-size: 26px; line-height: 1.1">Des objectifs atteints plus vite</h3>
-<p style="margin: 0; font-size: 16px">Et plus sereinement. Avec un suivi qui te correspond entièrement, tes objectifs deviennent beaucoup plus accessibles.</p>
+<li tabindex="0" class="rise tilt" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span aria-hidden="true" style="width: 68px; height: 68px; border-radius: 50%; border: 6px solid #4A5CD6; color: #4A5CD6; display: inline-flex; align-items: center; justify-content: center; font: 800 calc(38px - var(--fz)) 'Bricolage Grotesque', sans-serif">7</span>
+<h3 style="font-size: calc(26px - var(--fz)); line-height: 1.1">Des objectifs atteints plus vite</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Et plus sereinement. Avec un suivi qui te correspond entièrement, tes objectifs deviennent beaucoup plus accessibles.</p>
 </li>
-<li class="rise" style="background: #5D4842; color: #F6F0EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; align-items: flex-start">
-<h3 style="font-size: 34px; line-height: 1.05">Convaincu·e ? Ou presque ?</h3>
-<p style="margin: 0; font-size: 16px">Le premier bilan est offert. C'est le moment de poser toutes tes questions.</p>
+<li tabindex="0" class="rise" style="background: #5D4842; color: #F6F0EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; align-items: flex-start">
+<h3 style="font-size: calc(34px - var(--fz)); line-height: 1.05">Convaincu·e ? Ou presque ?</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Le premier bilan est offert. C'est le moment de poser toutes tes questions.</p>
 <a class="btn" href="#contact" style="background: #fff; color: #5D4842">On en parle <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
 </li>
 </ol>
@@ -288,8 +334,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <span data-list="mr" style="display: contents"></span>
 </div>
 <div role="status" style="background: #fff; color: #5D4842; border-radius: 22px; padding: 18px 20px; width: 100%; box-sizing: border-box; min-height: 132px; display: flex; flex-direction: column; gap: 6px">
-<h3 style="font-size: 20px; line-height: 1.15; color: #4A5CD6"><span data-v="mrTitle"></span></h3>
-<p style="margin: 0; font-size: 15px"><span data-v="mrText"></span></p>
+<h3 style="font-size: calc(20px - var(--fz)); line-height: 1.15; color: #4A5CD6"><span data-v="mrTitle"></span></h3>
+<p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="mrText"></span></p>
 </div>
 <a class="btn" href="#contact" style="background: #fff; color: #5D4842">Convaincu·e ? On en parle</a>
 </div>
@@ -301,8 +347,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
 <img loading="lazy" decoding="async" class="mh" src="img/bol.jpg" alt="Aurore, souriante, un bol à la main" style="width: 100%; max-width: 480px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 38%; border-radius: 32px 32px 240px 240px; justify-self: center">
 <div style="display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: #E4D6CB">Qui suis-je ?</p>
-<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Je ne coache pas que tes muscles.</h2>
+<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase; color: #E4D6CB">Qui suis-je ?</p>
+<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Je ne coache pas que tes muscles.</h2>
 <p class="mh" style="margin: 0">Le sport, l'assiette, les hormones : tout se tient. C'est pour ça que je me suis formée aux trois. Tu n'as pas à choisir entre une coach et une nutritionniste, ni à tout réexpliquer à chaque fois.</p>
 <ul class="mh" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-weight: 600">
 <li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #E4D6CB">✦</span>Coach sportive diplômée</li>
@@ -312,12 +358,12 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 </div>
 <div class="ag" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 32px">
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">35<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Première salle de muscu</p><p class="mh" style="margin: 12px 0 0">Je pousse la porte d'une salle de musculation. Pour la première fois.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">37<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Je me lance en force athlétique</p><p class="mh" style="margin: 12px 0 0">Je me lance dans la force athlétique. Un défi, une envie de challenge.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">38<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">Première compétition</p><p class="mh" style="margin: 12px 0 0">Première compétition. Le trac, la magnésie, et l'envie de recommencer.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 clamp(64px, 7vw, 96px)/0.9 'Bricolage Grotesque', sans-serif; color: #fff">39<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: 12px; line-height: 1.25">5e au Championnat de France</p><p class="mh" style="margin: 12px 0 0">5<sup>e</sup> à mon premier Championnat de France, puis qualifiée pour les Championnats du Monde.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">35<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Première salle de muscu</p><p class="mh" style="margin: 12px 0 0">Je pousse la porte d'une salle de musculation. Pour la première fois.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">37<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Je me lance en force athlétique</p><p class="mh" style="margin: 12px 0 0">Je me lance dans la force athlétique. Un défi, une envie de challenge.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">38<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Première compétition</p><p class="mh" style="margin: 12px 0 0">Première compétition. Le trac, la magnésie, et l'envie de recommencer.</p></div>
+<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #fff">39<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">5e au Championnat de France</p><p class="mh" style="margin: 12px 0 0">5<sup>e</sup> à mon premier Championnat de France, puis qualifiée pour les Championnats du Monde.</p></div>
 </div>
-<p class="mq3" style="margin: 0; font: 700 clamp(26px, 3.2vw, 44px)/1.1 'Bricolage Grotesque', sans-serif; max-width: 20em">Alors non : après un certain âge, ce n'est pas foutu. Que tu aies 30, 40, 50 ans ou plus.</p>
+<p class="mq3" style="margin: 0; font: 700 calc(clamp(26px, 3.2vw, 44px) - var(--fz))/1.1 'Bricolage Grotesque', sans-serif; max-width: 20em">Alors non : après un certain âge, ce n'est pas foutu. Que tu aies 30, 40, 50 ans ou plus.</p>
 <div class="vw" style="position: relative">
 <div data-picture-slot class="vid" style="width: 100%; aspect-ratio: 16 / 9; background: #7a635c; border-radius: 32px; color: #F6F0EA; display: flex; align-items: flex-end; padding: 28px; box-sizing: border-box; font-weight: 600">Vidéo de présentation d'Aurore</div>
 <div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 104px; height: 104px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; pointer-events: none"><svg width="38" height="38" viewBox="0 0 24 24" fill="#4A5CD6"><path d="M7 4v16l14-8z"/></svg></div>
@@ -327,64 +373,64 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 <section id="etapes" class="sec" style="background: #F6F0EA; overflow: hidden">
 <div class="w" style="display: flex; flex-direction: column; gap: 40px">
-<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800">Ce qu'on fait ensemble</h2>
+<h2 style="font-size: calc(clamp(44px, 6.4vw, 92px) - var(--fz)); font-weight: 800">Ce qu'on fait ensemble</h2>
 <div class="mh" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
 <div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
 <span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"/></svg></span>
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Coaching sportif</h3><p style="margin: 0; font-size: 16px">Musculation et renforcement musculaire, à ton niveau. Je corrige tes mouvements, tu progresses sans te blesser.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: calc(24px - var(--fz))">Coaching sportif</h3><p style="margin: 0; font-size: calc(16px - var(--fz))">Musculation et renforcement musculaire, à ton niveau. Je corrige tes mouvements, tu progresses sans te blesser.</p></div>
 </div>
 <div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
 <span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-2-2.500-7-1.500-7 4 0 4.500 3.500 9 7 9s7-4.500 7-9c0-5.500-5-6.500-7-4zM12 7c0-2 1-3.500 3-4"/></svg></span>
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Nutrition</h3><p style="margin: 0; font-size: 16px">Un rééquilibrage alimentaire, pas un régime. Certifiée en nutrition et en naturopathie, spécialisée en santé hormonale de la femme.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: calc(24px - var(--fz))">Nutrition</h3><p style="margin: 0; font-size: calc(16px - var(--fz))">Un rééquilibrage alimentaire, pas un régime. Certifiée en nutrition et en naturopathie, spécialisée en santé hormonale de la femme.</p></div>
 </div>
 <div class="rise" style="background: #fff; border-radius: 24px; padding: 22px; display: flex; gap: 16px; align-items: flex-start">
 <span aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #4A5CD6; display: inline-flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 24px">Le combo</h3><p style="margin: 0; font-size: 16px">Bouger et bien manger, ensemble : tes objectifs arrivent plus vite, et plus sereinement.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: calc(24px - var(--fz))">Le combo</h3><p style="margin: 0; font-size: calc(16px - var(--fz))">Bouger et bien manger, ensemble : tes objectifs arrivent plus vite, et plus sereinement.</p></div>
 </div>
 </div>
 <div class="mo" style="flex-direction: column; gap: 10px">
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
 <span data-list="mp" style="display: contents"></span>
 </div>
-<div data-if="mpOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #fff; border-radius: 18px; padding: 14px 16px; font-size: 15px"><span data-v="mpText"></span></p></div>
-<div data-if="mpHint" style="display: none"><p style="margin: 0; font-size: 13px; font-style: italic">Touche une case pour en savoir plus.</p></div>
+<div data-if="mpOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #fff; border-radius: 18px; padding: 14px 16px; font-size: calc(15px - var(--fz))"><span data-v="mpText"></span></p></div>
+<div data-if="mpHint" style="display: none"><p style="margin: 0; font-size: calc(13px - var(--fz)); font-style: italic">Touche une case pour en savoir plus.</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; margin-top: 24px; border-top: 2px solid #5D4842; padding-top: 36px">
-<h3 style="font-size: clamp(32px, 4vw, 56px); font-weight: 800">Et comment ça se passe</h3>
-<p class="lead" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px)">Quatre marches à monter. La première est offerte.</p>
+<h3 style="font-size: calc(clamp(32px, 4vw, 56px) - var(--fz)); font-weight: 800">Et comment ça se passe</h3>
+<p class="hw2 bas">Quatre marches à monter. La première est offerte.<svg class="mh" aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c14 1 29 9 32 28M36 33l-9-6M36 33l5-10"/></svg></p>
 </div>
 <ol class="mh" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; align-items: end">
 <li class="s1 rise" style="background: #4A5CD6; color: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-<span aria-hidden="true" style="font: 800 110px/0.8 'Bricolage Grotesque', sans-serif; color: #fff">1</span>
+<span aria-hidden="true" style="font: 800 calc(110px - var(--fz))/0.8 'Bricolage Grotesque', sans-serif; color: #fff">1</span>
 <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Offert · par téléphone</p>
-<h3 style="font-size: 28px">Le bilan</h3>
-<p style="margin: 0; font-size: 16px">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. Je t'explique tout, tu décides ensuite.</p>
-<a class="btn" href="#contact" style="background: #fff; color: #5D4842; min-height: 46px; padding: 0 22px; font-size: 16px">Réserver mon bilan</a>
+<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Offert · par téléphone</p>
+<h3 style="font-size: calc(28px - var(--fz))">Le bilan</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. Je t'explique tout, tu décides ensuite.</p>
+<a class="btn" href="#contact" style="background: #fff; color: #5D4842; min-height: 46px; padding: 0 22px; font-size: calc(16px - var(--fz))">Réserver mon bilan</a>
 </div>
 </li>
 <li class="s2 rise" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-<span aria-hidden="true" style="font: 800 150px/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">2</span>
+<span aria-hidden="true" style="font: 800 calc(150px - var(--fz))/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">2</span>
 <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Sur mesure</p>
-<h3 style="font-size: 28px">Ton programme</h3>
-<p style="margin: 0; font-size: 16px">Tes objectifs deviennent ton programme. Le tien, pas celui de la voisine.</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Sur mesure</p>
+<h3 style="font-size: calc(28px - var(--fz))">Ton programme</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Tes objectifs deviennent ton programme. Le tien, pas celui de la voisine.</p>
 </div>
 </li>
 <li class="s3 rise" style="background: #fff; color: #5D4842; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-<span aria-hidden="true" style="font: 800 200px/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">3</span>
+<span aria-hidden="true" style="font: 800 calc(200px - var(--fz))/0.8 'Bricolage Grotesque', sans-serif; color: #4A5CD6">3</span>
 <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Chez toi ou en visio</p>
-<h3 style="font-size: 28px">On s'y met</h3>
-<p style="margin: 0; font-size: 16px">Tu n'as plus à planifier ta séance : je m'en charge, tu suis. Et on rigole un peu au passage.</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Chez toi ou en visio</p>
+<h3 style="font-size: calc(28px - var(--fz))">On s'y met</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Tu n'as plus à planifier ta séance : je m'en charge, tu suis. Et on rigole un peu au passage.</p>
 </div>
 </li>
 <li class="s4 rise" style="background: #5D4842; color: #F6F0EA; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-<span aria-hidden="true" style="font: 800 250px/0.8 'Bricolage Grotesque', sans-serif; color: #E4D6CB">4</span>
+<span aria-hidden="true" style="font: 800 calc(250px - var(--fz))/0.8 'Bricolage Grotesque', sans-serif; color: #E4D6CB">4</span>
 <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">Tout au long du suivi</p>
-<h3 style="font-size: 28px">On ajuste</h3>
-<p style="margin: 0; font-size: 16px">Ta vie bouge, ton programme aussi. On regarde ton évolution avec objectivité, et on adapte.</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Tout au long du suivi</p>
+<h3 style="font-size: calc(28px - var(--fz))">On ajuste</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Ta vie bouge, ton programme aussi. On regarde ton évolution avec objectivité, et on adapte.</p>
 </div>
 </li>
 </ol>
@@ -393,9 +439,9 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <span data-list="ms" style="display: contents"></span>
 </div>
 <div role="status" class="popin" style="background: #fff; border-radius: 22px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #4A5CD6"><span data-v="msTag"></span></p>
-<h3 style="font-size: 20px"><span data-v="msTitle"></span></h3>
-<p style="margin: 0; font-size: 15px"><span data-v="msText"></span></p>
+<p style="margin: 0; font-weight: 700; font-size: calc(12px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase; color: #4A5CD6"><span data-v="msTag"></span></p>
+<h3 style="font-size: calc(20px - var(--fz))"><span data-v="msTitle"></span></h3>
+<p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="msText"></span></p>
 <div data-if="msCta" style="display: none"><a class="btn" href="#contact" style="background: #4A5CD6; color: #fff; min-height: 44px">Réserver mon bilan</a></div>
 </div>
 </div>
@@ -408,23 +454,23 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Quelle formule est faite pour toi ?</h2>
+<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Quelle formule est faite pour toi ?</h2>
 </div>
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">1. Tu veux travailler quoi ?</legend>
+<legend style="font: 700 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">1. Tu veux travailler quoi ?</legend>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span data-list="goals" style="display: contents"></span>
 </div>
 </fieldset>
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">2. Tu me veux où ?</legend>
+<legend style="font: 700 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">2. Tu me veux où ?</legend>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span data-list="places" style="display: contents"></span>
 </div>
 </fieldset>
 <div data-if="showRythm" style="display: none">
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<legend style="font: 700 22px 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">3. À quel rythme ?</legend>
+<legend style="font: 700 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">3. À quel rythme ?</legend>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span data-list="rythms" style="display: contents"></span>
 </div>
@@ -433,19 +479,19 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div aria-live="polite" style="background: #fff; color: #5D4842; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; align-items: flex-start; transform: rotate(1.2deg)">
-<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase">Je te conseille</p>
-<h3 style="font-size: clamp(34px, 4vw, 52px); font-weight: 800; color: #4A5CD6"><span data-v="recoName"></span></h3>
+<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Je te conseille</p>
+<h3 style="font-size: calc(clamp(34px, 4vw, 52px) - var(--fz)); font-weight: 800; color: #4A5CD6"><span data-v="recoName"></span></h3>
 <p style="margin: 0"><span data-v="recoText"></span></p>
-<p style="margin: 0; font: 800 30px 'Bricolage Grotesque', sans-serif"><span data-v="recoPrice"></span></p>
-<p style="margin: 0; font-size: 15px"><span data-v="recoNote"></span></p>
+<p style="margin: 0; font: 800 calc(30px - var(--fz)) 'Bricolage Grotesque', sans-serif"><span data-v="recoPrice"></span></p>
+<p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="recoNote"></span></p>
 <a class="btn" href="#contact" style="background: #4A5CD6; color: #fff">On en parle au bilan offert</a>
 </div>
 <div style="border: 2px solid rgba(255,255,255,.7); border-radius: 28px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
-<label for="moti" style="font: 700 22px 'Bricolage Grotesque', sans-serif">Ta motivation, là, tout de suite ?</label>
+<label for="moti" style="font: 700 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif">Ta motivation, là, tout de suite ?</label>
 <div style="display: flex; align-items: center; gap: 10px; min-height: 68px">
 <div data-if="fire" style="display: none"><svg class="flame" aria-hidden="true" width="60" height="60" viewBox="0 0 24 24"><path fill="#FFC46B" d="M8.500 14.500A2.500 2.500 0 0 0 11 12c0-1.380-.500-2-1-3-1.072-2.143-.224-4.054 2-6 .500 2.500 2 4.900 4 6.500 2 1.600 3 3.500 3 5.500a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.500 2.500 0 0 0 2.500 2.500z"/></svg></div>
-<output for="moti" style="font: 800 40px/1 'Bricolage Grotesque', sans-serif"><span data-v="moti"></span> %</output>
+<output for="moti" style="font: 800 calc(40px - var(--fz))/1 'Bricolage Grotesque', sans-serif"><span data-v="moti"></span> %</output>
 </div>
 </div>
 <input id="moti" type="range" min="0" max="100" step="5" value="50" data-input="setMoti" style="width: 100%; height: 44px; accent-color: #fff; cursor: pointer">
@@ -459,7 +505,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Les formules</h2>
+<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Les formules</h2>
 <p class="mh" style="margin: 0; max-width: 28em">Plus tu t'engages longtemps, plus le tarif mensuel baisse. Et comme tu le sais : quand on investit, on honore ses rendez-vous.</p>
 </div>
 <div role="group" aria-label="Durée d'engagement" style="display: flex; flex-wrap: wrap; gap: 6px; background: #fff; border-radius: 28px; padding: 6px">
@@ -471,13 +517,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 <div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
 <div style="background: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="font-size: 24px">Option suivi nutritionnel</h3>
-<p style="margin: 0; font-size: 16px">À ajouter aux formules Essentielle, Équilibre et Intensive.</p>
-<p style="margin: 0; font: 800 26px 'Bricolage Grotesque', sans-serif; color: #4A5CD6"><span data-v="nutri"></span></p>
+<h3 style="font-size: calc(24px - var(--fz))">Option suivi nutritionnel</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">À ajouter aux formules Essentielle, Équilibre et Intensive.</p>
+<p style="margin: 0; font: 800 calc(26px - var(--fz)) 'Bricolage Grotesque', sans-serif; color: #4A5CD6"><span data-v="nutri"></span></p>
 </div>
 <div style="background: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="font-size: 24px">À la carte, sans engagement</h3>
-<p style="margin: 0; font-size: 16px">Pour tester, ou pour une piqûre de rappel.</p>
+<h3 style="font-size: calc(24px - var(--fz))">À la carte, sans engagement</h3>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Pour tester, ou pour une piqûre de rappel.</p>
 <p style="margin: 0; font-weight: 700">Séance seule à domicile : 80 € · Pack de 5 séances : 375 €</p>
 </div>
 </div>
@@ -487,23 +533,23 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section id="nutrition" class="sec">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; align-self: flex-start; background: #4A5CD6; color: #fff; border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase">Nouveau · côté nutrition</p>
-<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Apprendre à se nourrir, sans culpabiliser</h2>
+<p style="margin: 0; align-self: flex-start; background: #4A5CD6; color: #fff; border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.06em; text-transform: uppercase">Nouveau · côté nutrition</p>
+<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Apprendre à se nourrir, sans culpabiliser</h2>
 <div class="mh" style="display: flex; flex-direction: column; gap: 16px">
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; width: 100%">
-<h3 style="font-size: 26px">Le call Déclic · 1 h en visio</h3>
-<p style="margin: 0; font: 800 34px/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">65 €</p>
+<h3 style="font-size: calc(26px - var(--fz))">Le call Déclic · 1 h en visio</h3>
+<p style="margin: 0; font: 800 calc(34px - var(--fz))/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">65 €</p>
 </div>
-<p style="margin: 0; font-size: 16px">Un objectif précis, une heure pour le débloquer. Tu remplis un questionnaire avant, tu repars avec ton plan d'action après.</p>
-<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20r%C3%A9serve%20un%20call%20D%C3%A9clic" style="background: #4A5CD6; color: #fff; min-height: 46px; padding: 0 22px; font-size: 16px">Réserver mon call</a>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Un objectif précis, une heure pour le débloquer. Tu remplis un questionnaire avant, tu repars avec ton plan d'action après.</p>
+<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20r%C3%A9serve%20un%20call%20D%C3%A9clic" style="background: #4A5CD6; color: #fff; min-height: 46px; padding: 0 22px; font-size: calc(16px - var(--fz))">Réserver mon call</a>
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; width: 100%">
-<h3 style="font-size: 26px">Les ateliers nutrition · en petit groupe</h3>
-<p style="margin: 0; font: 800 34px/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">25 €<span style="font: 600 15px 'Instrument Sans', sans-serif; color: #5D4842"> / atelier</span></p>
+<h3 style="font-size: calc(26px - var(--fz))">Les ateliers nutrition · en petit groupe</h3>
+<p style="margin: 0; font: 800 calc(34px - var(--fz))/1 'Bricolage Grotesque', sans-serif; color: #4A5CD6">25 €<span style="font: 600 calc(15px - var(--fz)) 'Instrument Sans', sans-serif; color: #5D4842"> / atelier</span></p>
 </div>
-<p style="margin: 0; font-size: 16px">Un thème par atelier, des réponses concrètes, et le plaisir de voir qu'on n'est pas seul·e à se poser la question.</p>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Un thème par atelier, des réponses concrètes, et le plaisir de voir qu'on n'est pas seul·e à se poser la question.</p>
 <a href="mailto:aurore.dkh@gmail.com?subject=Dates%20des%20prochains%20ateliers%20nutrition" style="font-weight: 700; display: inline-flex; align-items: center; gap: 8px; min-height: 44px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Voir les dates des prochains ateliers</a>
 </div>
 </div>
@@ -512,7 +558,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <span data-list="mn" style="display: contents"></span>
 </div>
 <div role="status" class="popin" style="background: #F6F0EA; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
-<p style="margin: 0; font-size: 15px"><span data-v="mnText"></span></p>
+<p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="mnText"></span></p>
 <a class="btn" href="#" data-href="mnHref" style="background: #4A5CD6; color: #fff; min-height: 44px"><span data-v="mnCta"></span></a>
 </div>
 </div>
@@ -521,40 +567,9 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 </section>
 
-<section class="sec" style="background: #E4D6CB; overflow: hidden">
-<div class="w">
-<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px">
-<div class="rise" style="background: #fff; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<div aria-hidden="true" class="mh" style="width: 150px; height: 196px; border-radius: 10px 18px 18px 10px; background: #4A5CD6; color: #fff; transform: rotate(-6deg); box-shadow: 10px 14px 0 #E4D6CB; padding: 18px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; font: 800 22px/1 'Bricolage Grotesque', sans-serif"><span>Le guide</span><span style="font: 700 12px 'Instrument Sans', sans-serif; letter-spacing: 0.08em">GRATUIT · PDF</span></div>
-<p style="margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase">Cadeau · le guide gratuit</p>
-<h3 style="font-size: clamp(28px, 3vw, 38px); line-height: 1.05">Reprendre le sport sans abandonner au bout de trois semaines</h3>
-<p style="margin: 0; font-size: 16px">[TITRE ET CONTENU DU GUIDE À VALIDER] Laisse-moi ton e-mail, je te l'envoie tout de suite.</p>
-<div data-if="guideTodo" style="display: none">
-<div style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%; align-items: flex-end">
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; flex: 1 1 220px">Ton e-mail
-<input id="guide-email" type="email" autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #5D4842; padding: 0 20px; font: 500 17px 'Instrument Sans', sans-serif; color: #5D4842; box-sizing: border-box; width: 100%"></label>
-<button type="button" class="btn" data-click="sendGuide" style="background: #4A5CD6; color: #fff">Je le reçois</button>
-</div>
-</div>
-<div data-if="guideDone" style="display: none">
-<p role="status" style="margin: 0; font-weight: 700; color: #4A5CD6">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
-</div>
-</div>
-<div class="rise" style="background: #5D4842; color: #F6F0EA; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<div aria-hidden="true" class="tilt" style="width: 270px; max-width: 100%; aspect-ratio: 27 / 17; border-radius: 20px; background: #4A5CD6; color: #fff; transform: rotate(5deg); box-shadow: -10px 14px 0 rgba(0,0,0,.2); padding: 20px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 10px"><span style="display: flex; justify-content: space-between; align-items: flex-start"><span style="font: 800 24px 'Inter Tight', sans-serif; letter-spacing: -0.045em">aurore<i>.dkh</i></span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v9h16v-9M2.500 7.500h19V12h-19zM12 7.500V21M12 7.500C10 7.500 7.500 6.500 7.500 4.500 7.500 3 8.500 2.500 9.300 2.500c1.700 0 2.700 2.500 2.700 5zM12 7.500c2 0 4.500-1 4.500-3 0-1.500-1-2-1.800-2-1.700 0-2.700 2.500-2.700 5z"/></svg></span><span style="font: 800 30px/1 'Bricolage Grotesque', sans-serif">Carte cadeau</span></div>
-<p style="margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #E4D6CB">À offrir</p>
-<h3 style="font-size: clamp(28px, 3vw, 38px); line-height: 1.05">La carte cadeau qui fait transpirer (ou pas)</h3>
-<p style="margin: 0; font-size: 16px">Un atelier nutrition à 25 €, un call Déclic à 65 € ou un pack de 5 séances à 375 € : à glisser sous le sapin ou dans une carte d'anniversaire.</p>
-<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20voudrais%20offrir%20une%20carte%20cadeau" style="background: #fff; color: #5D4842; margin-top: auto">Offrir une carte cadeau</a>
-</div>
-</div>
-</div>
-</section>
-
 <section class="sec" style="background: #F6F0EA; overflow: hidden">
 <div class="w" style="display: flex; flex-direction: column; gap: 28px">
-<h2 style="font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; max-width: 11em; color: #4A5CD6">Mes coachés en parlent mieux que moi</h2>
-<p style="margin: 0; align-self: flex-start; border: 2px dashed #5D4842; border-radius: 16px; padding: 10px 18px; font-weight: 600; font-size: 16px">Maquette : textes d'exemple, à remplacer par de vrais témoignages avant la mise en ligne.</p>
+<h2 style="font-size: calc(clamp(44px, 6.4vw, 92px) - var(--fz)); font-weight: 800; max-width: 11em; color: #4A5CD6">Mes coachés en parlent mieux que moi</h2>
 </div>
 <div class="car" style="margin-top: 40px; padding-block: 12px 20px">
 <div class="run" style="gap: 0; animation-duration: 45s">
@@ -566,13 +581,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section id="faq" class="sec" style="background: #E4D6CB; overflow: hidden">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 28px">
-<h2 style="font-size: clamp(40px, 5.4vw, 72px); font-weight: 800">Les questions qu'on me pose tout le temps</h2>
+<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Les questions qu'on me pose tout le temps</h2>
 <img loading="lazy" decoding="async" class="mh" src="img/cardigan.jpg" alt="Aurore, installée dans un fauteuil avec son ordinateur, regarde l'objectif" style="width: 100%; max-width: 400px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 32px; transform: rotate(-2deg)">
-<p style="margin: 0; font-size: 16px; font-style: italic">La tienne n'est pas dans la liste ? Pose-la-moi pendant le bilan offert.</p>
+<p class="hw2">La tienne n'est pas dans la liste ? Pose-la-moi pendant le bilan offert.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 12px">
 <details class="faq"><summary>Je débute complètement. C'est grave ?</summary><p style="margin: 0 0 24px">Pas du tout. Chaque programme part de toi : ton niveau, ton quotidien, tes envies. Le but n'est pas que tu fasses du sport comme moi (sauf si tu en as envie).</p></details>
-<details class="faq" open><summary>On peut te retrouver ailleurs qu'en coaching ?</summary><p style="margin: 0 0 24px">Oui ! Tu peux aussi me retrouver chez [STUDIO 1], [STUDIO 2] et [STUDIO 3] pour du Pilates Reformer. Viens me faire coucou.</p></details>
+<details class="faq"><summary>On peut te retrouver ailleurs qu'en coaching ?</summary><p style="margin: 0 0 24px">Oui ! Tu peux aussi me retrouver chez [STUDIO 1], [STUDIO 2] et [STUDIO 3] pour du Pilates Reformer. Viens me faire coucou.</p></details>
 <details class="faq"><summary>Comment fonctionne le suivi à distance ?</summary><p style="margin: 0 0 24px">Une visio tous les 15 jours et un retour chaque semaine, sur le sport, la nutrition ou les deux. Chez toi, au travail ou en vacances.</p></details>
 <details class="faq"><summary>Je peux m'engager sans durée ?</summary><p style="margin: 0 0 24px">Oui. Toutes les formules existent sans engagement, et tu peux aussi prendre une séance seule ou un pack de 5.</p></details>
 <details class="faq"><summary>Tu te déplaces où ?</summary><p style="margin: 0 0 24px">[ZONE DE DÉPLACEMENT À PRÉCISER]. Et partout ailleurs en visio.</p></details>
@@ -581,7 +596,32 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 </section>
 
-<div style="background: #4A5CD6; color: #fff; overflow: hidden; padding-block: 18px; font: 700 clamp(20px, 2.4vw, 30px) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
+<section id="guide" style="background: #F6F0EA">
+<div class="w gb">
+<div class="gt">
+<div aria-hidden="true" style="flex: none; width: 58px; height: 76px; border-radius: 6px 12px 12px 6px; background: #4A5CD6; color: #fff; transform: rotate(-6deg); box-shadow: 5px 7px 0 #E4D6CB; padding: 8px; box-sizing: border-box; font: 800 calc(12px - var(--fz))/1 'Bricolage Grotesque', sans-serif">Le guide</div>
+<div>
+<p style="margin: 0; font-weight: 700; font-size: calc(13px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Cadeau · le guide gratuit</p>
+<h3 style="font-size: calc(clamp(20px, 2vw, 26px) - var(--fz)); line-height: 1.1; margin-top: 6px">Reprendre le sport sans abandonner au bout de trois semaines</h3>
+<p style="margin: 6px 0 0; font-size: calc(14px - var(--fz))">[TITRE ET CONTENU DU GUIDE À VALIDER]</p>
+</div>
+</div>
+<div class="gf">
+<div data-if="guideTodo" style="display: none">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%; align-items: flex-end">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: calc(15px - var(--fz)); flex: 1 1 220px">Ton e-mail
+<input id="guide-email" type="email" autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #5D4842; padding: 0 20px; font: 500 calc(17px - var(--fz)) 'Instrument Sans', sans-serif; color: #5D4842; box-sizing: border-box; width: 100%"></label>
+<button type="button" class="btn" data-click="sendGuide" style="background: #4A5CD6; color: #fff">Je le reçois</button>
+</div>
+</div>
+<div data-if="guideDone" style="display: none">
+<p role="status" style="margin: 0; font-weight: 700; color: #4A5CD6">C'est noté, regarde ta boîte mail ! (Maquette : l'envoi sera branché à la mise en ligne.)</p>
+</div>
+</div>
+</div>
+</section>
+
+<div style="background: #4A5CD6; color: #fff; overflow: hidden; padding-block: 18px; font: 700 calc(clamp(20px, 2.4vw, 30px) - var(--fz)) 'Bricolage Grotesque', sans-serif; white-space: nowrap">
 <div class="run" style="animation-direction: reverse">
 <span>Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span>Raconte-moi</span><span aria-hidden="true">✦</span><span>Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
 <span aria-hidden="true">Si tu es arrivé·e jusque-là, va jusqu'au bout</span><span aria-hidden="true">✦</span><span aria-hidden="true">Raconte-moi</span><span aria-hidden="true">✦</span><span aria-hidden="true">Ton bien-être commence maintenant</span><span aria-hidden="true">✦</span>
@@ -591,20 +631,20 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section id="contact" style="background: #5D4842; color: #F6F0EA">
 <div class="w sec" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 26px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: #E4D6CB">Premier bilan téléphonique offert</p>
-<h2 style="font-size: clamp(44px, 6.4vw, 88px); font-weight: 800; line-height: 0.95">On commence par en parler ?</h2>
-<p class="lead" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px)">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. On regarde ensemble quelle formule aurait du sens pour toi.</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.12em; text-transform: uppercase; color: #E4D6CB">Premier bilan téléphonique offert</p>
+<h2 style="font-size: calc(clamp(44px, 6.4vw, 88px) - var(--fz)); font-weight: 800; line-height: 0.95">On commence par en parler ?</h2>
+<p class="lead" style="margin: 0; font-size: calc(clamp(18px, 1.6vw, 22px) - var(--fz))">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. On regarde ensemble quelle formule aurait du sens pour toi.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20pr%C3%A9pare%20mon%20appel%20bilan" style="background: #fff; color: #2B2420">Préparer mon appel <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
 <a class="btn" href="tel:+33659788944" style="border-color: #F6F0EA; color: #F6F0EA">06 59 78 89 44</a>
 </div>
-<p style="margin: 0; font-size: 16px">Ou viens me dire bonjour sur Instagram : <a href="https://www.instagram.com/aurore_dkh/" style="color: #fff; font-weight: 700">@aurore_dkh</a></p>
+<p class="hw2"><span>Ou viens me dire bonjour sur Instagram : <a href="https://www.instagram.com/aurore_dkh/" style="color: #fff; font-weight: 700">@aurore_dkh</a></span></p>
 </div>
 <img loading="lazy" decoding="async" class="ph" src="img/laptop.jpg" alt="Aurore, souriante, en visio sur son ordinateur, assise sur son plan de travail" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 28%; border-radius: 32px; transform: rotate(2deg); justify-self: center">
 </div>
-<div class="w" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 24px 110px; border-top: 1px solid rgba(246,240,234,.3); font-size: 15px">
-<span><span style="font: 800 20px 'Inter Tight', sans-serif; letter-spacing: -0.045em; color: #fff">aurore<i>.dkh</i></span> · Coach sportive &amp; nutrition</span>
-<span>aurore.dkh@gmail.com · [Mentions légales]</span>
+<div class="w" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 24px 110px; border-top: 1px solid rgba(246,240,234,.3); font-size: calc(15px - var(--fz))">
+<span><span style="font: 800 calc(20px - var(--fz)) 'Inter Tight', sans-serif; letter-spacing: -0.045em; color: #fff">aurore<i>.dkh</i></span> · Coach sportive &amp; nutrition</span>
+<span><a href="#guide" style="color: #fff; font-weight: 700">Recevoir le guide gratuit</a> · aurore.dkh@gmail.com · [Mentions légales]</span>
 </div>
 </section>
 
@@ -615,7 +655,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 </div>
 <script>
-const TPL={"mq": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; min-height: 86px; font: 700 16px/1.2 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.t }}</button>"}, "mr": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.aria }}\" data-pick style=\"position: absolute; left: {{ o.x }}; top: {{ o.y }}; width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; font: 800 22px 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.n }}</button>"}, "mp": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 700 14px/1.15 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"width: 44px; height: 44px; border-radius: 50%; background: {{ o.ibg }}; display: inline-flex; align-items: center; justify-content: center\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"{{ o.ifg }}\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"{{ o.d }}\"/></svg></span>{{ o.t }}</button>"}, "ms": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 16px; padding: 10px; height: {{ o.h }}; display: flex; flex-direction: column; justify-content: space-between; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"font: 800 {{ o.fs }}/0.9 'Bricolage Grotesque', sans-serif; color: {{ o.nc }}\">{{ o.n }}</span><span style=\"font: 700 12px/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span></button>"}, "goals": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "places": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "rythms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "terms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "plans": {"as": "p", "html": "<div style=\"background: {{ p.bg }}; color: {{ p.fg }}; border-radius: 28px; padding: 30px 26px; display: flex; flex-direction: column; gap: 16px\">\n<p style=\"margin: 0; font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase\">{{ p.tag }}</p>\n<h3 style=\"font-size: 32px; font-weight: 800; min-height: 64px\">{{ p.name }}</h3>\n<p style=\"margin: 0; font-size: 16px; min-height: 4.6em\">{{ p.desc }}</p>\n<p class=\"pp\" style=\"margin: 0; font: 800 56px/1 'Bricolage Grotesque', sans-serif\">{{ p.price }} €<span style=\"font: 600 16px 'Instrument Sans', sans-serif\"> / mois</span></p>\n<p style=\"margin: 0; font-size: 15px; min-height: 3em\">{{ p.total }}</p>\n<a class=\"btn\" href=\"{{ p.mail }}\" style=\"background: {{ p.btnBg }}; color: {{ p.btnFg }}; justify-content: center; text-align: center; margin-top: auto\"><span>{{ p.cta }}</span></a>\n</div>"}, "mn": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: {{ o.bg }}; color: {{ o.fg }}\"><span style=\"font: 700 16px/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span><span style=\"font-size: 13px\">{{ o.sub }}</span><span style=\"font: 800 26px/1.1 'Bricolage Grotesque', sans-serif; color: {{ o.pc }}\">{{ o.price }}</span></button>"}, "testis": {"as": "t", "html": "<figure aria-hidden=\"{{ t.hide }}\" style=\"margin: 0 20px 0 0; flex: none; width: min(82vw, 420px); box-sizing: border-box; background: #fff; border: 3px solid #4A5CD6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; transform: rotate({{ t.rot }})\">\n<span aria-hidden=\"true\" style=\"font: 800 72px/0.6 'Bricolage Grotesque', sans-serif; color: #4A5CD6; margin-top: 14px\">“</span>\n<blockquote class=\"bq\" style=\"margin: 0; font: 700 22px/1.3 'Bricolage Grotesque', sans-serif\">{{ t.q }}</blockquote>\n<figcaption style=\"font-size: 16px; font-weight: 700; color: #4A5CD6; margin-top: auto\">[Prénom, âge] · [Formule suivie]</figcaption>\n</figure>"}};
+const TPL={"mq": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; min-height: 86px; font: 700 calc(16px - var(--fz))/1.2 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.t }}</button>"}, "mr": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.aria }}\" data-pick style=\"position: absolute; left: {{ o.x }}; top: {{ o.y }}; width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; font: 800 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.n }}</button>"}, "mp": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 700 calc(14px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"width: 44px; height: 44px; border-radius: 50%; background: {{ o.ibg }}; display: inline-flex; align-items: center; justify-content: center\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"{{ o.ifg }}\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"{{ o.d }}\"/></svg></span>{{ o.t }}</button>"}, "ms": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 16px; padding: 10px; height: {{ o.h }}; display: flex; flex-direction: column; justify-content: space-between; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"font: 800 {{ o.fs }}/0.9 'Bricolage Grotesque', sans-serif; color: {{ o.nc }}\">{{ o.n }}</span><span style=\"font: 700 calc(12px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span></button>"}, "goals": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "places": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "rythms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "terms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "plans": {"as": "p", "html": "<div style=\"background: {{ p.bg }}; color: {{ p.fg }}; border-radius: 28px; padding: 30px 26px; display: flex; flex-direction: column; gap: 16px\">\n<p style=\"margin: 0; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase\">{{ p.tag }}</p>\n<h3 style=\"font-size: calc(32px - var(--fz)); font-weight: 800; min-height: 64px\">{{ p.name }}</h3>\n<p style=\"margin: 0; font-size: calc(16px - var(--fz)); min-height: 4.6em\">{{ p.desc }}</p>\n<p class=\"pp\" style=\"margin: 0; font: 800 calc(56px - var(--fz))/1 'Bricolage Grotesque', sans-serif\">{{ p.price }} €<span style=\"font: 600 calc(16px - var(--fz)) 'Instrument Sans', sans-serif\"> / mois</span></p>\n<p style=\"margin: 0; font-size: calc(15px - var(--fz)); min-height: 3em\">{{ p.total }}</p>\n<a class=\"btn\" href=\"{{ p.mail }}\" style=\"background: {{ p.btnBg }}; color: {{ p.btnFg }}; justify-content: center; text-align: center; margin-top: auto\"><span>{{ p.cta }}</span></a>\n</div>"}, "mn": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: {{ o.bg }}; color: {{ o.fg }}\"><span style=\"font: 700 calc(16px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span><span style=\"font-size: calc(13px - var(--fz))\">{{ o.sub }}</span><span style=\"font: 800 calc(26px - var(--fz))/1.1 'Bricolage Grotesque', sans-serif; color: {{ o.pc }}\">{{ o.price }}</span></button>"}, "testis": {"as": "t", "html": "<figure aria-hidden=\"{{ t.hide }}\" style=\"margin: 0 20px 0 0; flex: none; width: min(82vw, 420px); box-sizing: border-box; background: #fff; border: 3px solid #4A5CD6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; transform: rotate({{ t.rot }})\">\n<span aria-hidden=\"true\" style=\"font: 800 calc(72px - var(--fz))/0.6 'Bricolage Grotesque', sans-serif; color: #4A5CD6; margin-top: 14px\">“</span>\n<blockquote class=\"bq\" style=\"margin: 0; font: 700 calc(22px - var(--fz))/1.3 'Bricolage Grotesque', sans-serif\">{{ t.q }}</blockquote>\n<figcaption style=\"font-size: calc(16px - var(--fz)); font-weight: 700; color: #4A5CD6; margin-top: auto\">[Prénom, âge] · [Formule suivie]</figcaption>\n</figure>"}};
 class DCLogic{constructor(p){this.props=p||{};}setState(p){Object.assign(this.state,p);update();}}
 class Component extends DCLogic {
   constructor(props) {
@@ -737,6 +777,41 @@ const start=(d)=>{Object.assign(c.state,d||{});const r=document.getElementById('
 start({});
 if(c.componentDidMount)c.componentDidMount();
 </script>
+<dialog id="dlg-ateliers" class="dlg" aria-labelledby="da-t" data-lenis-prevent>
+<button type="button" class="x" data-fermer aria-label="Fermer">×</button>
+<div class="col">
+<h2 id="da-t">Les prochains ateliers nutrition</h2>
+<p class="mini">Un thème par atelier, en petit groupe, 25 € par personne.</p>
+<div class="card" style="display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap">
+<div class="date">mardi<b>2</b>février 2027</div>
+<div class="col" style="gap: 8px; flex: 1 1 240px">
+<span class="chip" style="align-self: flex-start">Exemple</span>
+<h3 style="font-size: 22px; line-height: 1.1">Atelier nutrition chez Selini</h3>
+<p class="mini">[THÈME DE L'ATELIER] · [HORAIRE] · [ADRESSE DE SELINI]</p>
+<p class="mini">[DÉROULÉ : ce qu'on fait, ce qu'on repart avec] · [NOMBRE DE PLACES]</p>
+<div class="lg" style="margin-top: 6px"><b style="font: 800 26px 'Bricolage Grotesque', sans-serif; color: #4A5CD6">25 €</b><button type="button" class="btn" data-atelier="chez Selini, mardi 2 février 2027" style="background: #4A5CD6; color: #fff">Réserver ma place</button></div>
+</div>
+</div>
+<p class="mini">Aucune date ne te convient ? <a href="mailto:aurore.dkh@gmail.com?subject=Pr%C3%A9viens-moi%20des%20prochains%20ateliers" style="font-weight: 700">Écris-moi</a>, je te préviens des suivantes.</p>
+</div>
+</dialog>
+<dialog id="dlg-pay" class="dlg" aria-labelledby="dp-t" data-lenis-prevent>
+<button type="button" class="x" data-fermer aria-label="Fermer">×</button>
+<div class="col">
+<h2 id="dp-t">Ton récapitulatif</h2>
+<div class="card col" style="gap: 8px">
+<div class="lg"><h3 id="dp-nom" style="font-size: 22px; line-height: 1.1"></h3><b id="dp-prix" style="font: 800 22px 'Bricolage Grotesque', sans-serif"></b></div>
+<p id="dp-desc" class="mini"></p>
+</div>
+<div id="dp-eng" class="col" style="gap: 8px"><p class="mini" style="font-weight: 700">Durée d'engagement</p><div id="dp-pills" class="pills"><button type="button">Sans engagement</button><button type="button">3 mois</button><button type="button">6 mois</button><button type="button">12 mois</button></div></div>
+<div id="dp-opt" class="card lg"><label class="ck"><input id="dp-nut" type="checkbox"><span id="dp-nutl"></span></label></div>
+<div class="card lg"><label class="ck"><input id="dp-kdo" type="checkbox"><span>Ajouter une carte cadeau à offrir</span></label><label style="display: flex; align-items: center; gap: 8px; font-weight: 600"><span class="mini">Montant</span><input id="dp-kdom" type="number" min="25" step="5" inputmode="numeric" placeholder="50" aria-label="Montant de la carte cadeau en euros"><span>€</span></label></div>
+<div class="lg"><div><p class="mini" style="font-weight: 700">À régler aujourd'hui</p><p id="dp-tot" class="tot" style="margin: 4px 0 0"></p></div><button type="button" id="dp-go" class="btn" style="background: #4A5CD6; color: #fff">Passer au paiement</button></div>
+<p id="dp-suite" class="mini"></p>
+<p id="dp-ok" role="status" hidden style="margin: 0; font-weight: 700; color: #4A5CD6">Maquette : le paiement sécurisé sera branché ici à la mise en ligne.</p>
+<p class="mini"><a href="#contact" data-fermer style="font-weight: 700">Je préfère d'abord mon bilan offert</a></p>
+</div>
+</dialog>
 <script id="lenis">(function(){var e=`1.3.31`;function t(e,t,n){return Math.max(e,Math.min(t,n))}function n(e,t,n){return(1-n)*e+n*t}function r(e,t,r,i){return n(e,t,1-Math.exp(-r*i))}function i(e,t){return(e%t+t)%t}var a=class{isRunning=!1;value=0;from=0;to=0;currentTime=0;lerp;duration;easing;onUpdate;advance(e){if(!this.isRunning)return;let n=!1;if(this.duration&&this.easing){this.currentTime+=e;let r=t(0,this.currentTime/this.duration,1);n=r>=1;let i=n?1:this.easing(r);this.value=this.from+(this.to-this.from)*i}else this.lerp?(this.value=r(this.value,this.to,this.lerp*60,e),Math.abs(this.to-this.value)<.05&&(this.value=this.to,n=!0)):(this.value=this.to,n=!0);n&&this.stop(),this.onUpdate?.(this.value,n)}stop(){this.isRunning=!1}fromTo(e,t,{lerp:n,duration:r,easing:i,onStart:a,onUpdate:o}){this.from=this.value=e,this.to=t,this.lerp=n,this.duration=r,this.easing=i,this.currentTime=0,this.isRunning=!0,a?.(),this.onUpdate=o}};function o(e,t){let n;return function(...r){clearTimeout(n),n=setTimeout(()=>{n=void 0,e.apply(this,r)},t)}}var s=class{wrapper;content;width=0;height=0;scrollHeight=0;scrollWidth=0;debouncedResize;wrapperResizeObserver;contentResizeObserver;constructor(e,t,{autoResize:n=!0,debounce:r=250}={}){this.wrapper=e,this.content=t,n&&(this.debouncedResize=o(this.resize,r),this.wrapper instanceof Window?window.addEventListener(`resize`,this.debouncedResize):(this.wrapperResizeObserver=new ResizeObserver(this.debouncedResize),this.wrapperResizeObserver.observe(this.wrapper)),this.contentResizeObserver=new ResizeObserver(this.debouncedResize),this.contentResizeObserver.observe(this.content)),this.resize()}destroy(){this.wrapperResizeObserver?.disconnect(),this.contentResizeObserver?.disconnect(),this.wrapper===window&&this.debouncedResize&&window.removeEventListener(`resize`,this.debouncedResize)}resize=()=>{this.onWrapperResize(),this.onContentResize()};onWrapperResize=()=>{this.wrapper instanceof Window?(this.width=window.innerWidth,this.height=window.innerHeight):(this.width=this.wrapper.clientWidth,this.height=this.wrapper.clientHeight)};onContentResize=()=>{this.wrapper instanceof Window?(this.scrollHeight=this.content.scrollHeight,this.scrollWidth=this.content.scrollWidth):(this.scrollHeight=this.wrapper.scrollHeight,this.scrollWidth=this.wrapper.scrollWidth)};get limit(){return{x:this.scrollWidth-this.width,y:this.scrollHeight-this.height}}},c=class{events={};emit(e,...t){let n=this.events[e]||[];for(let e=0,r=n.length;e<r;e++)n[e]?.(...t)}on(e,t){return this.events[e]?this.events[e].push(t):this.events[e]=[t],()=>{this.events[e]=this.events[e]?.filter(e=>t!==e)}}off(e,t){this.events[e]=this.events[e]?.filter(e=>t!==e)}destroy(){this.events={}}};let l={passive:!1};function u(e,t){return e===1?16.666666666666668:e===2?t:1}var d=class{element;options;touchStart={x:0,y:0};lastDelta={x:0,y:0};window={width:0,height:0};emitter=new c;constructor(e,t={wheelMultiplier:1,touchMultiplier:1}){this.element=e,this.options=t,window.addEventListener(`resize`,this.onWindowResize),this.onWindowResize(),this.element.addEventListener(`wheel`,this.onWheel,l),this.element.addEventListener(`touchstart`,this.onTouchStart,l),this.element.addEventListener(`touchmove`,this.onTouchMove,l),this.element.addEventListener(`touchend`,this.onTouchEnd,l)}on(e,t){return this.emitter.on(e,t)}destroy(){this.emitter.destroy(),window.removeEventListener(`resize`,this.onWindowResize),this.element.removeEventListener(`wheel`,this.onWheel,l),this.element.removeEventListener(`touchstart`,this.onTouchStart,l),this.element.removeEventListener(`touchmove`,this.onTouchMove,l),this.element.removeEventListener(`touchend`,this.onTouchEnd,l)}onTouchStart=e=>{let{clientX:t,clientY:n}=e.targetTouches?e.targetTouches[0]:e;this.touchStart.x=t,this.touchStart.y=n,this.lastDelta={x:0,y:0},this.emitter.emit(`scroll`,{deltaX:0,deltaY:0,event:e})};onTouchMove=e=>{let{clientX:t,clientY:n}=e.targetTouches?e.targetTouches[0]:e,r=-(t-this.touchStart.x)*this.options.touchMultiplier,i=-(n-this.touchStart.y)*this.options.touchMultiplier;this.touchStart.x=t,this.touchStart.y=n,this.lastDelta={x:r,y:i},this.emitter.emit(`scroll`,{deltaX:r,deltaY:i,event:e})};onTouchEnd=e=>{this.emitter.emit(`scroll`,{deltaX:this.lastDelta.x,deltaY:this.lastDelta.y,event:e})};onWheel=e=>{let{deltaMode:t}=e,{deltaX:n,deltaY:r}=e,i=u(t,this.window.width),a=u(t,this.window.height);n*=i,r*=a,n*=this.options.wheelMultiplier,r*=this.options.wheelMultiplier,this.emitter.emit(`scroll`,{deltaX:n,deltaY:r,event:e})};onWindowResize=()=>{this.window={width:window.innerWidth,height:window.innerHeight}}};let f=e=>Math.min(1,1.001-2**(-10*e)),p=/* @__PURE__ */ new WeakMap;var m=class n{_isScrolling=!1;_isStopped=!1;_isLocked=!1;_isManuallyLocked=!1;_preventNextNativeScrollEvent=!1;_resetVelocityTimeout=null;_rafId=null;_isDraggingSelection=!1;nestedInstances=/* @__PURE__ */ new Set;_nestedSweepFrame=0;_adopter=null;reducedMotionMediaQuery=window.matchMedia(`(prefers-reduced-motion: reduce)`);isTouching;isIos;time=0;userData={};lastVelocity=0;velocity=0;direction=0;options;targetScroll;animatedScroll;animate=new a;emitter=new c;dimensions;virtualScroll;static get(e){return p.get(e)}constructor({wrapper:t=window,content:n=document.documentElement,eventsTarget:r=t,smoothWheel:i=!0,syncTouch:a=!1,syncTouchLerp:o=.075,touchInertiaExponent:c=1.7,duration:l,easing:u,lerp:m=.1,infinite:h=!1,orientation:g=`vertical`,gestureOrientation:_=g===`horizontal`?`both`:`vertical`,touchMultiplier:v=1,wheelMultiplier:y=1,autoResize:b=!0,prevent:x,virtualScroll:S,overscroll:C=!0,autoRaf:w=!1,anchors:T=!1,autoToggle:E=!1,allowNestedScroll:D=!1,__experimental__naiveDimensions:O=!1,naiveDimensions:k=O,stopInertiaOnNavigate:A=!1,respectReducedMotion:j=!0}={}){window.lenisVersion=e,window.lenis||(window.lenis={}),window.lenis.version=e,g===`horizontal`&&(window.lenis.horizontal=!0),a===!0&&(window.lenis.touch=!0),this.isIos=/(iPad|iPhone|iPod)/g.test(navigator.userAgent),t&&t!==document.documentElement||(t=window),typeof l==`number`&&typeof u!=`function`?u=f:typeof u==`function`&&typeof l!=`number`&&(l=1),this.options={wrapper:t,content:n,eventsTarget:r,smoothWheel:i,syncTouch:a,syncTouchLerp:o,touchInertiaExponent:c,duration:l,easing:u,lerp:m,infinite:h,gestureOrientation:_,orientation:g,touchMultiplier:v,wheelMultiplier:y,autoResize:b,prevent:x,virtualScroll:S,overscroll:C,autoRaf:w,anchors:T,autoToggle:E,allowNestedScroll:D,naiveDimensions:k,stopInertiaOnNavigate:A,respectReducedMotion:j},this.dimensions=new s(t,n,{autoResize:b}),this.updateClassName(),this.targetScroll=this.animatedScroll=this.actualScroll,this.options.wrapper.addEventListener(`scroll`,this.onNativeScroll),this.options.wrapper.addEventListener(`scrollend`,this.onScrollEnd,{capture:!0}),(this.options.anchors||this.options.stopInertiaOnNavigate)&&this.options.wrapper.addEventListener(`click`,this.onClick),this.options.wrapper.addEventListener(`pointerdown`,this.onPointerDown),this.virtualScroll=new d(r,{touchMultiplier:v,wheelMultiplier:y}),this.virtualScroll.on(`scroll`,this.onVirtualScroll),this.options.autoToggle&&(this.checkOverflow(),this.rootElement.addEventListener(`transitionend`,this.onTransitionEnd)),p.set(this.rootElement,this)}destroy(){for(let e of this.nestedInstances)e.destroy();this.nestedInstances.clear(),p.get(this.rootElement)===this&&p.delete(this.rootElement),this.emitter.destroy(),this._resetVelocityTimeout!==null&&(clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null),this.options.wrapper.removeEventListener(`scroll`,this.onNativeScroll),this.options.wrapper.removeEventListener(`scrollend`,this.onScrollEnd,{capture:!0}),this.options.wrapper.removeEventListener(`pointerdown`,this.onPointerDown),(this.options.anchors||this.options.stopInertiaOnNavigate)&&this.options.wrapper.removeEventListener(`click`,this.onClick),this.options.autoToggle&&this.rootElement.removeEventListener(`transitionend`,this.onTransitionEnd),this.virtualScroll.destroy(),this.dimensions.destroy(),this.cleanUpClassName(),this._rafId&&cancelAnimationFrame(this._rafId)}on(e,t){return this.emitter.on(e,t)}off(e,t){return this.emitter.off(e,t)}onScrollEnd=e=>{e instanceof CustomEvent||(this.isScrolling===`smooth`||this.isScrolling===!1)&&e.stopPropagation()};dispatchScrollendEvent=()=>{this.options.wrapper.dispatchEvent(new CustomEvent(`scrollend`,{bubbles:this.options.wrapper===window,detail:{lenisScrollEnd:!0}}))};get overflow(){let e=this.isHorizontal?`overflow-x`:`overflow-y`;return getComputedStyle(this.rootElement)[e]}checkOverflow(){[`hidden`,`clip`].includes(this.overflow)?this.internalStop():this.internalStart()}onTransitionEnd=e=>{e.propertyName?.includes(`overflow`)&&e.target===this.rootElement&&this.checkOverflow()};setScroll(e){this.isHorizontal?this.options.wrapper.scrollTo({left:e,behavior:`instant`}):this.options.wrapper.scrollTo({top:e,behavior:`instant`})}onClick=e=>{let t=e.composedPath().filter(e=>e instanceof HTMLAnchorElement&&e.href).map(e=>new URL(e.href)),n=new URL(window.location.href);if(this.options.anchors){let e=t.find(e=>n.host===e.host&&n.pathname===e.pathname&&e.hash);if(e){let t=typeof this.options.anchors==`object`&&this.options.anchors?this.options.anchors:void 0,n=decodeURIComponent(e.hash);this.scrollTo(n,t);return}}this.options.stopInertiaOnNavigate&&t.some(e=>n.host===e.host&&n.pathname!==e.pathname)&&this.internalReset()};onPointerDown=e=>{e.button===1&&this.internalReset()};isTouchOnSelectionHandle(e){let t=window.getSelection();if(!t||t.isCollapsed||t.rangeCount===0)return!1;let n=e.targetTouches[0]??e.changedTouches[0];if(!n)return!1;let r=t.getRangeAt(0).getClientRects();if(r.length===0)return!1;let i=r[0],a=r[r.length-1],o=Math.hypot(n.clientX-i.left,n.clientY-i.top)<=40,s=Math.hypot(n.clientX-a.right,n.clientY-a.bottom)<=40;return o||s}onVirtualScroll=e=>{if(typeof this.options.virtualScroll==`function`&&this.options.virtualScroll(e)===!1)return;let{deltaX:t,deltaY:n,event:r}=e;if(this.emitter.emit(`virtual-scroll`,{deltaX:t,deltaY:n,event:r}),r.ctrlKey||r.lenisStopPropagation)return;let i=r.type.includes(`touch`),a=r.type.includes(`wheel`);if(i&&this.isIos&&(r.type===`touchstart`&&(this._isDraggingSelection=this.isTouchOnSelectionHandle(r)),this._isDraggingSelection)){r.type===`touchend`&&(this._isDraggingSelection=!1);return}this.isTouching=r.type===`touchstart`||r.type===`touchmove`;let o=t===0&&n===0;if(this.options.syncTouch&&i&&r.type===`touchstart`&&o&&!this.isStopped&&!this.isLocked){this.internalReset();return}let s=this.options.gestureOrientation===`vertical`&&n===0||this.options.gestureOrientation===`horizontal`&&t===0,c=this.options.allowNestedScroll===`smooth`;if(o||s&&!c)return;let l=Math.abs(t)>=Math.abs(n)?`horizontal`:`vertical`;if(this._adopter&&l!==(this.isHorizontal?`horizontal`:`vertical`))return;let u=r.composedPath();u=u.slice(0,u.indexOf(this.rootElement));let d=this.options.prevent,f=e=>typeof d==`function`&&d?.(e)||e.hasAttribute?.(`data-lenis-prevent`)||l===`vertical`&&e.hasAttribute?.(`data-lenis-prevent-vertical`)||l===`horizontal`&&e.hasAttribute?.(`data-lenis-prevent-horizontal`)||i&&e.hasAttribute?.(`data-lenis-prevent-touch`)||a&&e.hasAttribute?.(`data-lenis-prevent-wheel`),p=u.find(e=>e instanceof HTMLElement&&(f(e)||this.options.allowNestedScroll&&this.hasNestedScroll(e,{deltaX:t,deltaY:n})));if(p){c&&(a&&this.options.smoothWheel||i&&this.options.syncTouch)&&!u.slice(u.indexOf(p)).some(e=>e instanceof HTMLElement&&f(e))&&this.isNestedAdoptable(p)&&this.adoptNestedScroller(p,e);return}if(s)return;let m=this.options.syncTouch&&i||this.options.smoothWheel&&a,h=!m&&r.type===`touchmove`&&!r.cancelable;if(this.isStopped||this.isLocked&&!h){r.cancelable&&r.preventDefault();return}if(!m){this.isScrolling=`native`,this.isLocked=!1,this.animate.stop(),this.settleNativeScrollLater(),r.lenisStopPropagation=!0;return}let g=n;this.options.gestureOrientation===`both`?g=Math.abs(n)>Math.abs(t)?n:t:this.options.gestureOrientation===`horizontal`&&(g=t),(!this.options.overscroll||this.options.infinite||this.options.wrapper!==window&&this.limit>0&&(this.animatedScroll>0&&this.animatedScroll<this.limit||this.animatedScroll===0&&(this._adopter?g:n)>0||this.animatedScroll===this.limit&&(this._adopter?g:n)<0))&&(r.lenisStopPropagation=!0),r.cancelable&&r.preventDefault();let _=i&&this.options.syncTouch,v=i&&r.type===`touchend`;v&&(g=Math.sign(g)*Math.abs(this.velocity)**this.options.touchInertiaExponent),this.scrollTo(this.targetScroll+g,{programmatic:!1,..._?{lerp:v?this.options.syncTouchLerp:1}:{lerp:this.options.lerp,duration:this.options.duration,easing:this.options.easing}})};resize(){this.sweepNestedInstances(),this.dimensions.resize(),this.animatedScroll=this.targetScroll=this.actualScroll,this.emit()}emit(){this.emitter.emit(`scroll`,this)}onNativeScroll=()=>{if(this._resetVelocityTimeout!==null&&(clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null),this._preventNextNativeScrollEvent)this._preventNextNativeScrollEvent=!1;else if(this.isScrolling===!1||this.isScrolling===`native`){let e=this.animatedScroll;this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity,this.velocity=this.animatedScroll-e,this.direction=Math.sign(this.animatedScroll-e),this.isStopped||(this.isScrolling=`native`),this.emit(),this.settleNativeScrollLater()}};settleNativeScrollLater(){this._resetVelocityTimeout!==null&&clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=setTimeout(()=>{this._resetVelocityTimeout=null,this.isScrolling!==`smooth`&&(this.isScrolling!==!1||this.velocity!==0)&&(this.lastVelocity=this.velocity,this.velocity=0,this.isScrolling=!1,this.emit())},400)}internalReset(){this.isLocked=!1,this.isScrolling=!1,this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity=0,this.animate.stop()}reset(){this.internalReset(),this.emit()}start(){this.isStopped&&(this.options.autoToggle?this.rootElement.style.removeProperty(`overflow`):this.internalStart())}internalStart(){this.isStopped&&(this.internalReset(),this.isStopped=!1,this.emit())}stop(){this.isStopped||(this.options.autoToggle?this.rootElement.style.setProperty(`overflow`,`clip`):this.internalStop())}internalStop(){this.isStopped||(this.internalReset(),this.isStopped=!0,this.emit())}lock(){this._isManuallyLocked=!0,this.updateClassName()}unlock(){this._isManuallyLocked=!1,this._isLocked=!1,this.updateClassName()}raf=e=>{let t=this.time||e;if(this.time=e,this.animate.advance((e-t)*.001),this.nestedInstances.size>0){for(let n of this.nestedInstances)n.time=t,n.raf(e);++this._nestedSweepFrame>=60&&(this._nestedSweepFrame=0,this.sweepNestedInstances())}this.options.autoRaf&&(this._rafId=this.isAnimating?requestAnimationFrame(this.raf):null)};get isAnimating(){if(this.animate.isRunning)return!0;for(let e of this.nestedInstances)if(e.isAnimating)return!0;return!1}startRaf(){if(this._adopter)return this._adopter.startRaf();this.options.autoRaf&&this._rafId===null&&(this._rafId=requestAnimationFrame(e=>{this.time=e-1e3/60,this.raf(e)}))}scrollTo(e,{offset:n=0,immediate:r=!1,lock:i=!1,programmatic:a=!0,lerp:o=a?this.options.lerp:void 0,duration:s=a?this.options.duration:void 0,easing:c=a?this.options.easing:void 0,onStart:l,onComplete:u,force:d=!1,userData:p}={}){if(this.prefersReducedMotion&&(a?r=!0:(o=1,s=void 0,c=void 0)),(this.isStopped||this._isLocked)&&!d)return;let m=e,h=n;if(typeof m==`string`&&[`top`,`left`,`start`,`#`].includes(m))m=0;else if(typeof m==`string`&&[`bottom`,`right`,`end`].includes(m))m=this.limit;else{let e=null;if(typeof m==`string`?(e=m.startsWith(`#`)?document.getElementById(m.slice(1)):document.querySelector(m),e||(m===`#top`?m=0:console.warn(`Lenis: Target not found`,m))):m instanceof Element&&(e=m),e){if(this.options.wrapper!==window){let e=this.rootElement.getBoundingClientRect();h-=this.isHorizontal?e.left:e.top}let t=e.getBoundingClientRect(),n=getComputedStyle(e),r=this.isHorizontal?Number.parseFloat(n.scrollMarginLeft):Number.parseFloat(n.scrollMarginTop),i=getComputedStyle(this.rootElement),a=this.isHorizontal?Number.parseFloat(i.scrollPaddingLeft):Number.parseFloat(i.scrollPaddingTop);m=(this.isHorizontal?t.left:t.top)+this.animatedScroll-(Number.isNaN(r)?0:r)-(Number.isNaN(a)?0:a)}}if(typeof m==`number`){if(m+=h,this.options.infinite){if(a){this.targetScroll=this.animatedScroll=this.scroll;let e=m-this.animatedScroll;e>this.limit/2?m-=this.limit:e<-this.limit/2&&(m+=this.limit)}}else m=t(0,m,this.limit);m===this.targetScroll?(l?.(this),u?.(this)):(this.userData=p??{},r?(this.animatedScroll=this.targetScroll=m,this.setScroll(this.scroll),this.internalReset(),this.preventNextNativeScrollEvent(),this.emit(),u?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()})):(a||(this.targetScroll=m),typeof s==`number`&&typeof c!=`function`?c=f:typeof c==`function`&&typeof s!=`number`&&(s=1),this.animate.fromTo(this.animatedScroll,m,{duration:s,easing:c,lerp:o,onStart:()=>{i&&(this.isLocked=!0),this.isScrolling=`smooth`,l?.(this)},onUpdate:(e,t)=>{this.isScrolling=`smooth`,this.lastVelocity=this.velocity,this.velocity=e-this.animatedScroll,this.direction=Math.sign(this.velocity),this.animatedScroll=e,this.setScroll(this.scroll),a&&(this.targetScroll=e),t||this.emit(),t&&(this.internalReset(),this.emit(),u?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()}),this.preventNextNativeScrollEvent())}}),this.startRaf()))}}preventNextNativeScrollEvent(){this._preventNextNativeScrollEvent=!0,requestAnimationFrame(()=>{this._preventNextNativeScrollEvent=!1})}sweepNestedInstances(){for(let e of this.nestedInstances)e.rootElement.isConnected||(this.nestedInstances.delete(e),e.destroy())}isNestedAdoptable(e){return!(p.has(e)||e instanceof HTMLInputElement||e instanceof HTMLTextAreaElement||e instanceof HTMLSelectElement||e.isContentEditable)}adoptNestedScroller(e,t){let r=getComputedStyle(e),i=[`auto`,`overlay`,`scroll`].includes(r.overflowX)&&e.scrollWidth>e.clientWidth,a=[`auto`,`overlay`,`scroll`].includes(r.overflowY)&&e.scrollHeight>e.clientHeight,o=i&&!a?`horizontal`:`vertical`,s=window.lenis?.horizontal,c=new n({wrapper:e,content:e.firstElementChild??e,eventsTarget:e,orientation:o,gestureOrientation:o,smoothWheel:this.options.smoothWheel,syncTouch:this.options.syncTouch,syncTouchLerp:this.options.syncTouchLerp,touchInertiaExponent:this.options.touchInertiaExponent,duration:this.options.duration,easing:this.options.easing,lerp:this.options.lerp,touchMultiplier:this.options.touchMultiplier,wheelMultiplier:this.options.wheelMultiplier,autoResize:this.options.autoResize,prevent:this.options.prevent,overscroll:this.options.overscroll,allowNestedScroll:this.options.allowNestedScroll,naiveDimensions:this.options.naiveDimensions,respectReducedMotion:this.options.respectReducedMotion,infinite:!1,anchors:!1,autoToggle:!1,stopInertiaOnNavigate:!1,autoRaf:!1});c._adopter=this,window.lenis&&(window.lenis.horizontal=s),this.nestedInstances.add(c),t.event.type.includes(`touch`)&&(c.virtualScroll.touchStart.x=this.virtualScroll.touchStart.x,c.virtualScroll.touchStart.y=this.virtualScroll.touchStart.y,c.virtualScroll.lastDelta.x=this.virtualScroll.lastDelta.x,c.virtualScroll.lastDelta.y=this.virtualScroll.lastDelta.y),c.onVirtualScroll(t)}hasNestedScroll(e,{deltaX:t,deltaY:n}){let r=Date.now();e._lenis||={};let i=e._lenis,a,o,s,c,l,u,d,f,p,m;if(r-(i.time??0)>2e3){i.time=Date.now();let t=window.getComputedStyle(e);if(i.computedStyle=t,a=[`auto`,`overlay`,`scroll`].includes(t.overflowX),o=[`auto`,`overlay`,`scroll`].includes(t.overflowY),l=[`auto`].includes(t.overscrollBehaviorX),u=[`auto`].includes(t.overscrollBehaviorY),i.hasOverflowX=a,i.hasOverflowY=o,!(a||o))return!1;d=e.scrollWidth,f=e.scrollHeight,p=e.clientWidth,m=e.clientHeight,s=d>p,c=f>m,i.isScrollableX=s,i.isScrollableY=c,i.scrollWidth=d,i.scrollHeight=f,i.clientWidth=p,i.clientHeight=m,i.hasOverscrollBehaviorX=l,i.hasOverscrollBehaviorY=u}else s=i.isScrollableX,c=i.isScrollableY,a=i.hasOverflowX,o=i.hasOverflowY,d=i.scrollWidth,f=i.scrollHeight,p=i.clientWidth,m=i.clientHeight,l=i.hasOverscrollBehaviorX,u=i.hasOverscrollBehaviorY;if(!(a&&s||o&&c))return!1;let h=Math.abs(t)>=Math.abs(n)?`horizontal`:`vertical`,g,_,v,y,b,x;if(h===`horizontal`)g=Math.round(e.scrollLeft),_=d-p,v=t,y=a,b=s,x=l;else if(h===`vertical`)g=Math.round(e.scrollTop),_=f-m,v=n,y=o,b=c,x=u;else return!1;return!x&&(g>=_||g<=0)||(v>0?g<_:g>0)&&y&&b}get rootElement(){return this.options.wrapper===window?document.documentElement:this.options.wrapper}get limit(){return this.options.naiveDimensions?this.isHorizontal?this.rootElement.scrollWidth-this.rootElement.clientWidth:this.rootElement.scrollHeight-this.rootElement.clientHeight:this.dimensions.limit[this.isHorizontal?`x`:`y`]}get isHorizontal(){return this.options.orientation===`horizontal`}get actualScroll(){let e=this.options.wrapper;return this.isHorizontal?e.scrollX??e.scrollLeft:e.scrollY??e.scrollTop}get scroll(){return this.options.infinite?i(this.animatedScroll,this.limit):this.animatedScroll}get progress(){return this.limit===0?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(e){this._isScrolling!==e&&(this._isScrolling=e,this.updateClassName())}get isStopped(){return this._isStopped}set isStopped(e){this._isStopped!==e&&(this._isStopped=e,this.updateClassName())}get isLocked(){return this._isLocked||this._isManuallyLocked}set isLocked(e){this._isLocked!==e&&(this._isLocked=e,this.updateClassName())}get isSmooth(){return this.isScrolling===`smooth`}get prefersReducedMotion(){return this.options.respectReducedMotion&&this.reducedMotionMediaQuery.matches}get className(){let e=`lenis`;return this.options.autoToggle&&(e+=` lenis-autoToggle`),this.isStopped&&(e+=` lenis-stopped`),this.isLocked&&(e+=` lenis-locked`),this.isScrolling&&(e+=` lenis-scrolling`),this.isScrolling===`smooth`&&(e+=` lenis-smooth`),e}updateClassName(){this.cleanUpClassName(),this.className.split(` `).forEach(e=>{this.rootElement.classList.add(e)})}cleanUpClassName(){for(let e of Array.from(this.rootElement.classList))(e===`lenis`||e.startsWith(`lenis-`))&&this.rootElement.classList.remove(e)}};globalThis.Lenis=m,globalThis.Lenis.prototype=m.prototype})();
 </script>
 <script id="fluide-js">
@@ -770,7 +845,7 @@ const io=new IntersectionObserver((es)=>es.forEach((e)=>{if(!e.isIntersecting)re
 setTimeout(()=>targets.forEach((t)=>io.observe(t)),1950);
 // défilement fluide (ordinateur)
 let lenis=null;
-if(fine&&window.Lenis){lenis=new Lenis({lerp:.1,wheelMultiplier:1,anchors:{offset:-10},autoRaf:true});root.style.scrollBehavior='auto';}
+if(fine&&window.Lenis){lenis=new Lenis({lerp:.1,wheelMultiplier:1,anchors:{offset:-10},autoRaf:true});window.__lenis=lenis;root.style.scrollBehavior='auto';}
 // boucle : en-tête, parallaxe, vitesse des bandeaux
 const par=new Set();let ly=scrollY,vel=0,runs=null;
 const tick=()=>{const y=scrollY,dy=y-ly;ly=y;vel+=(Math.abs(dy)-vel)*.12;
@@ -790,6 +865,48 @@ if(fine){halo=document.createElement('div');halo.id='flh';halo.setAttribute('ari
 if(fine)$('.btn').forEach((b)=>{b.addEventListener('pointermove',(e)=>{const r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.22).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.3).toFixed(1)+'px';});b.addEventListener('pointerleave',()=>{b.style.translate='';});});
 // fondu enchaîné quand un choix change l'affichage (durée d'engagement, quiz)
 if(document.startViewTransition&&typeof update==='function'){let want=false;document.addEventListener('click',(e)=>{if(e.target.closest('[data-pick],.pill'))want=true;setTimeout(()=>{want=false;},0);},true);const u0=update;update=function(){if(want){want=false;document.startViewTransition(()=>u0());}else u0();};}
+})();
+</script>
+<script id="pop-js">
+(()=>{
+const A=document.getElementById('dlg-ateliers'),P=document.getElementById('dlg-pay');
+if(!A||!P||!A.showModal)return;
+const q=(s,c=P)=>c.querySelector(s);
+const PL={'Essentielle':['Un rendez-vous par semaine avec moi, chez toi.',[345,310,295,275]],'Équilibre':['Une séance avec moi + 1 à 2 séances en autonomie sur ton programme perso.',[405,365,345,325]],'Intensive':['Deux rendez-vous par semaine, chez toi.',[695,625,590,555]],'100 % Distancielle':['Visio tous les 15 jours + retour chaque semaine.',[150,135,125,120]]};
+const BOTH=[250,225,210,200],NUT=[null,80,50,0],MOIS=[0,3,6,12],TERM=['Sans engagement','3 mois','6 mois','12 mois'];
+let st={};
+const fmt=(n)=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+' €';
+const ouvrir=(d)=>{d.showModal();if(window.__lenis)window.__lenis.stop();document.documentElement.style.overflow='hidden';};
+[A,P].forEach((d)=>{d.addEventListener('close',()=>{if(window.__lenis)window.__lenis.start();document.documentElement.style.overflow='';});d.addEventListener('click',(e)=>{if(e.target===d||e.target.closest('[data-fermer]'))d.close();});});
+const rendre=()=>{
+  const plan=PL[st.nom],dist=st.nom==='100 % Distancielle';
+  q('#dp-nom').textContent=plan?'Formule '+st.nom:st.nom;q('#dp-desc').textContent=plan?plan[0]:st.desc;
+  q('#dp-eng').hidden=!plan;q('#dp-opt').hidden=!plan;
+  let mensuel=0,unique=0,ligne='';
+  if(plan){
+    [...q('#dp-pills').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===st.t?'true':'false'));
+    const ck=q('#dp-nut'),lab=q('#dp-nutl');
+    if(dist){ck.disabled=false;lab.textContent='Sport ET nutrition (2 volets) : '+fmt(BOTH[st.t])+' / mois';mensuel=ck.checked?BOTH[st.t]:plan[1][st.t];}
+    else{const n=NUT[st.t];ck.disabled=n===null;if(n===null)ck.checked=false;lab.textContent=n===null?'Suivi nutritionnel : proposé à partir de 3 mois d\u2019engagement':n===0?'Suivi nutritionnel : offert sur 12 mois':'Suivi nutritionnel : + '+fmt(n)+' / mois';mensuel=plan[1][st.t]+(ck.checked&&n?n:0);}
+    ligne=MOIS[st.t]?'Puis '+fmt(mensuel)+' / mois pendant '+(MOIS[st.t]-1)+' mois.':'Puis '+fmt(mensuel)+' / mois, sans durée imposée.';
+  }else unique=st.prix;
+  const gk=q('#dp-kdo'),gm=q('#dp-kdom');gm.disabled=!gk.checked;const kdo=gk.checked?Math.max(0,Number(gm.value)||0):0;
+  q('#dp-prix').textContent=plan?fmt(mensuel)+' / mois':fmt(unique);
+  q('#dp-tot').textContent=fmt((plan?mensuel:unique)+kdo);
+  q('#dp-suite').textContent=(plan?ligne:'Paiement en une fois.')+(kdo?' Dont '+fmt(kdo)+' de carte cadeau.':'');
+  q('#dp-ok').hidden=true;
+};
+const payer=(o)=>{st=o;q('#dp-nut').checked=false;q('#dp-kdo').checked=false;q('#dp-kdom').value='';rendre();if(A.open)A.close();ouvrir(P);};
+q('#dp-pills').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;st.t=[...b.parentNode.children].indexOf(b);rendre();});
+P.addEventListener('input',rendre);
+q('#dp-go').addEventListener('click',()=>{q('#dp-ok').hidden=false;});
+A.addEventListener('click',(e)=>{const b=e.target.closest('[data-atelier]');if(b)payer({nom:'Atelier nutrition · '+b.dataset.atelier,desc:'En petit groupe.',prix:25});});
+document.addEventListener('click',(e)=>{
+  const a=e.target.closest('a[href^="mailto:"]');if(!a||a.closest('.dlg'))return;const h=a.getAttribute('href');let s='';try{s=decodeURIComponent(h.split('subject=')[1]||'');}catch(_){}
+  if(s.indexOf('Formule ')===0){const m=s.slice(8).split(' — '),nom=m[0];if(!PL[nom])return;e.preventDefault();const t=Math.max(0,['sans engagement','3 mois','6 mois','12 mois'].indexOf(m[1]));payer({nom:nom,t:t});}
+  else if(/prochains ateliers/.test(s)){e.preventDefault();ouvrir(A);}
+  else if(/call Déclic/.test(s)){e.preventDefault();payer({nom:'Le call Déclic',desc:'1 h en visio, avec un questionnaire avant et ton plan d\u2019action après.',prix:65});}
+},true);
 })();
 </script>
 </body>
