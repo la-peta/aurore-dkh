@@ -113,6 +113,66 @@ html{scroll-behavior:smooth}
 .dlg input:disabled{opacity:.4}
 .dlg .tot{font:800 clamp(30px,4vw,42px)/1 'Bricolage Grotesque',sans-serif;color:#4A5CD6}
 .dlg :focus-visible{outline:3px solid #4A5CD6;outline-offset:2px}
+/* variantes mobile / ordinateur d'un même texte */
+.mb{display:none}
+@media (min-width:721px){#faq>.w{align-items:center!important}}
+/* tiroirs de la fenêtre de commande */
+.dlg .tir{background:#fff;border-radius:22px;padding:0 20px}
+.dlg .tir>summary{display:flex;justify-content:space-between;align-items:center;padding:16px 0;font:800 20px 'Bricolage Grotesque',sans-serif}
+.dlg .tir>summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;font:800 22px/1 'Bricolage Grotesque',sans-serif;transition:transform .3s}
+.dlg .tir[open]>summary::after{transform:rotate(45deg)}
+.dlg .tir>div{padding-bottom:18px}
+.dlg .opts{display:flex;flex-direction:column;gap:8px}
+.dlg .opts label{display:flex;align-items:center;gap:12px;border:2px solid #E4D6CB;border-radius:16px;padding:10px 14px;cursor:pointer;font-weight:600}
+.dlg .opts label:has(input:checked){border-color:#4A5CD6;background:#F1F2FD}
+.dlg .opts input{width:20px;height:20px;accent-color:#4A5CD6;flex:none}
+.dlg .opts span{flex:1}.dlg .opts small{display:block;font-weight:500;font-size:13px}
+.dlg .opts b{font:800 17px 'Bricolage Grotesque',sans-serif;color:#4A5CD6;white-space:nowrap}
+/* ===== mobile uniquement ===== */
+@media (max-width:720px){
+.mb{display:inline-flex;align-items:center;gap:8px}.dk{display:none}
+.eb{font-size:2.85vw!important;letter-spacing:.04em!important;white-space:nowrap}
+header .w,header nav{flex-wrap:nowrap!important}
+header a[href="#top"]{font-size:28px!important}
+html.fl header.gh{background:rgba(246,240,234,.93)!important;box-shadow:0 6px 20px rgba(43,36,32,.12)}
+/* cases à toucher */
+[data-list="mq"] button,[data-list="mp"] button{position:relative;box-shadow:0 5px 0 rgba(93,72,66,.16);transition:transform .2s,box-shadow .2s;animation:m-nudge 3.6s ease-in-out infinite}
+[data-list="mq"] button{padding-bottom:36px!important}
+[data-list="mq"] button:nth-child(2),[data-list="mp"] button:nth-child(2){animation-delay:.45s}[data-list="mq"] button:nth-child(3),[data-list="mp"] button:nth-child(3){animation-delay:.9s}[data-list="mq"] button:nth-child(4){animation-delay:1.35s}
+[data-list="mq"] button::after,[data-list="mp"] button::after{content:"+";position:absolute;right:8px;bottom:8px;width:24px;height:24px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;font:800 18px/1 'Bricolage Grotesque',sans-serif;transition:transform .3s}
+[data-list="mp"] button::after{top:6px;right:6px;bottom:auto;width:20px;height:20px;font-size:15px}
+[data-list="mq"] button[aria-pressed=true],[data-list="mp"] button[aria-pressed=true]{transform:translateY(4px);box-shadow:0 1px 0 rgba(93,72,66,.16);animation:none}
+[data-list="mq"] button[aria-pressed=true]::after,[data-list="mp"] button[aria-pressed=true]::after{transform:rotate(45deg);background:#fff;color:#4A5CD6}
+@keyframes m-nudge{0%,12%,100%{translate:0 0}6%{translate:0 -5px}}
+/* bouton « Convaincu·e ? » */
+.ctam{width:100%;box-sizing:border-box;justify-content:space-between;text-align:left;min-height:68px!important;padding:10px 10px 10px 22px!important;border-radius:22px!important;font:800 19px/1.1 'Bricolage Grotesque',sans-serif!important;box-shadow:0 7px 0 rgba(22,28,104,.45)}
+.ctam i{flex:none;width:48px;height:48px;border-radius:50%;background:#4A5CD6;color:#fff;display:flex;align-items:center;justify-content:center;animation:m-go 1.6s ease-in-out infinite}
+@keyframes m-go{50%{translate:5px 0}}
+.reco{transform:none!important}
+.tm{flex-wrap:nowrap!important;border-radius:999px!important;padding:4px!important;gap:2px!important}
+.tm .pill{flex:1 1 auto;min-height:36px;padding:0 6px;font-size:11.5px;white-space:nowrap}
+.duo{grid-template-columns:1fr 1fr!important;gap:10px!important}
+.duo>div{padding:14px!important;border-radius:18px!important;gap:6px!important}
+.duo h3{font-size:16px!important;line-height:1.1}.duo p{font-size:12px!important;line-height:1.3}.duo p[style*="font: 800"]{font-size:17px!important;line-height:1.1}
+.nimg{width:100%!important;max-width:none!important;aspect-ratio:3/2!important;border-radius:24px!important;transform:none!important}
+/* témoignages : défilement au doigt */
+.car{overflow-x:auto!important;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-inline:20px;scroll-padding-inline:20px}
+.car::-webkit-scrollbar{display:none}
+.car .run{animation:none!important}
+.car figure{scroll-snap-align:start;margin-right:12px!important;transform:none!important}
+.car figure[aria-hidden=true]{display:none!important}
+/* FAQ compacte */
+#faq :has(>.faq){gap:6px!important}
+.faq{padding:0 14px;border-radius:16px}
+.faq summary{font-size:14px!important;padding:10px 0;gap:10px;line-height:1.2}
+.faq summary::after{width:26px;height:26px;font-size:18px}
+.faq p{font-size:13px!important;margin:0 0 12px!important;line-height:1.4}
+.pm{color:#5D4842!important}
+.pop-go{animation:m-pop .9s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes m-pop{0%{transform:scale(.2);opacity:0}60%{transform:scale(1.18);opacity:1}100%{transform:scale(1)}}
+}
+@media (min-width:721px){.cl{display:none!important}}
+@media (max-width:720px){.dlg .tir{padding:0 14px}.dlg .opts label{padding:8px 10px;gap:10px;font-size:15px}.dlg .opts b{font-size:15px}.dlg .opts small{font-size:12px}}
 </style>
 <style id="fluide">
 /* ===== Couche « fluide » : verre dépoli, feuilles qui se recouvrent, révélations. Active seulement si html.fl (posé par le script). ===== */
@@ -160,6 +220,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .fl .fab{-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);background:rgba(74,92,214,.86)!important;border-color:rgba(255,255,255,.6)!important}
 .fl .totop{background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);border:1px solid rgba(255,255,255,.9)}
 /* boutons : aimant + reflet */
+.fl .btn.fab{position:fixed}
 .fl .btn{position:relative;overflow:hidden;transition:transform .5s var(--e),translate .5s var(--e)}
 .fl .btn::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%);translate:-120% 0;pointer-events:none}
 .fl .btn:hover::before{translate:120% 0;transition:translate .9s var(--e)}
@@ -184,8 +245,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @media (max-width:720px){.fl header.gh{top:8px;margin:8px 10px calc(-1*var(--hh))}.fl header.gh>.w{padding-block:5px!important;padding-inline:18px 6px}.fl header.gh+section{padding-top:calc(var(--hh) + 6px)}.fl .au i{--s:110vw}.fl .rv{translate:0 28px;filter:blur(6px)}}
 .fl.fin .fab{opacity:0;pointer-events:none;translate:0 20px}.fl .fab{transition:opacity .4s,translate .5s var(--e),transform .5s var(--e)}
 .fl .chars .wd{overflow:visible}.fl .chars .wd>span{translate:0 .5em;rotate:-14deg;scale:0;opacity:0;transform-origin:50% 100%}
-.fl .chars.in .wd>span{translate:none;rotate:none;scale:1;opacity:1;transition:translate .8s cubic-bezier(.34,1.56,.64,1),rotate .8s cubic-bezier(.34,1.56,.64,1),scale .8s cubic-bezier(.34,1.56,.64,1),opacity .3s;transition-delay:calc(var(--n,0)*60ms)}
-.fl .chars.in .wd:last-child>span{animation:fl-quoi 1s cubic-bezier(.34,1.56,.64,1) 1.1s}
+.fl .chars.in .wd>span{translate:none;rotate:none;scale:1;opacity:1;transition:translate .8s cubic-bezier(.34,1.56,.64,1),rotate .8s cubic-bezier(.34,1.56,.64,1),scale .8s cubic-bezier(.34,1.56,.64,1),opacity .3s;transition-delay:calc(var(--n,0)*var(--pas,60ms))}
+.fl .chars.in>.wd:last-child>span,.fl .chars.in>span:last-child>.wd:last-child>span{animation:fl-quoi 1s cubic-bezier(.34,1.56,.64,1) 1.2s}
 @keyframes fl-quoi{30%{transform:rotate(18deg) scale(1.25)}60%{transform:rotate(-10deg) scale(1.1)}}
 .fl [data-count]{font-variant-numeric:tabular-nums}
 </style>
@@ -213,7 +274,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section style="background: #E4D6CB; overflow: hidden">
 <div class="w hw" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center; padding-block: clamp(32px, 5vw, 72px) clamp(56px, 8vw, 104px)">
 <div class="ht" style="display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
-<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Coach sportive diplômée · chez toi ou en visio</p>
+<p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase" class="eb">Coach sportive diplômée · chez toi ou en visio</p>
 <h1 style="font-size: calc(clamp(44px, 8.4vw, 118px) - var(--fz)); font-weight: 800; line-height: 0.92">Plus fort·e <span class="rot"><span>que lundi dernier.</span><span aria-hidden="true">que tes excuses.</span><span aria-hidden="true">que tu ne le crois.</span></span></h1>
 <p class="o3" style="margin: 0; font-size: calc(clamp(18px, 1.6vw, 22px) - var(--fz)); max-width: 30em">Musculation, renforcement musculaire : je t'accompagne avec un programme fait pour <strong>TOI</strong>, ton rythme et ton quotidien. Et si tu veux aller plus loin, on s'occupe aussi de ton assiette.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
@@ -259,7 +320,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« Passé un certain âge, c'est foutu. »</h3>
-<p style="margin: 0; font-size: calc(16px - var(--fz))">J'ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.</p>
+<p style="margin: 0; font-size: calc(16px - var(--fz))">Il n'y a pas d'âge pour s'y mettre. On part de ton niveau, et on avance à ton rythme.</p>
 </div>
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="font-size: calc(24px - var(--fz)); line-height: 1.15">« Je mange équilibré. En théorie. »</h3>
@@ -271,7 +332,6 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <span data-list="mq" style="display: contents"></span>
 </div>
 <div data-if="mqOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #F6F0EA; border-radius: 18px; padding: 14px 16px; font-size: calc(15px - var(--fz))"><span data-v="mqText"></span></p></div>
-<div data-if="mqHint" style="display: none"><p style="margin: 0; font-size: calc(13px - var(--fz)); font-style: italic">Touche une phrase pour voir ma réponse.</p></div>
 </div>
 <p style="margin: 0; font: 700 calc(clamp(22px, 2.2vw, 28px) - var(--fz))/1.2 'Bricolage Grotesque', sans-serif">Nous sommes tous différents. Il n'existe pas de solution universelle, seulement la tienne.</p>
 </div>
@@ -337,7 +397,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <h3 style="font-size: calc(20px - var(--fz)); line-height: 1.15; color: #4A5CD6"><span data-v="mrTitle"></span></h3>
 <p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="mrText"></span></p>
 </div>
-<a class="btn" href="#contact" style="background: #fff; color: #5D4842">Convaincu·e ? On en parle</a>
+<a class="btn ctam" href="#contact" style="background: #fff; color: #5D4842"><span>Convaincu·e ?<br>On en parle</span><i aria-hidden="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
 </div>
 </div>
 </section>
@@ -357,13 +417,6 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </ul>
 </div>
 </div>
-<div class="ag" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 32px">
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">35<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Première salle de muscu</p><p class="mh" style="margin: 12px 0 0">Je pousse la porte d'une salle de musculation. Pour la première fois.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">37<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Je me lance en force athlétique</p><p class="mh" style="margin: 12px 0 0">Je me lance dans la force athlétique. Un défi, une envie de challenge.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #E4D6CB">38<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">Première compétition</p><p class="mh" style="margin: 12px 0 0">Première compétition. Le trac, la magnésie, et l'envie de recommencer.</p></div>
-<div style="border-top: 2px solid #E4D6CB; padding-top: 18px"><p class="an" style="margin: 0; font: 800 calc(clamp(64px, 7vw, 96px) - var(--fz))/0.9 'Bricolage Grotesque', sans-serif; color: #fff">39<span style="font-size: 0.3em"> ans</span></p><p class="mo" style="margin: 6px 0 0; font-size: calc(12px - var(--fz)); line-height: 1.25">5e au Championnat de France</p><p class="mh" style="margin: 12px 0 0">5<sup>e</sup> à mon premier Championnat de France, puis qualifiée pour les Championnats du Monde.</p></div>
-</div>
-<p class="mq3" style="margin: 0; font: 700 calc(clamp(26px, 3.2vw, 44px) - var(--fz))/1.1 'Bricolage Grotesque', sans-serif; max-width: 20em">Alors non : après un certain âge, ce n'est pas foutu. Que tu aies 30, 40, 50 ans ou plus.</p>
 <div class="vw" style="position: relative">
 <div data-picture-slot class="vid" style="width: 100%; aspect-ratio: 16 / 9; background: #7a635c; border-radius: 32px; color: #F6F0EA; display: flex; align-items: flex-end; padding: 28px; box-sizing: border-box; font-weight: 600">Vidéo de présentation d'Aurore</div>
 <div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 104px; height: 104px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; pointer-events: none"><svg width="38" height="38" viewBox="0 0 24 24" fill="#4A5CD6"><path d="M7 4v16l14-8z"/></svg></div>
@@ -393,11 +446,10 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <span data-list="mp" style="display: contents"></span>
 </div>
 <div data-if="mpOpen" style="display: none"><p role="status" class="popin" style="margin: 0; background: #fff; border-radius: 18px; padding: 14px 16px; font-size: calc(15px - var(--fz))"><span data-v="mpText"></span></p></div>
-<div data-if="mpHint" style="display: none"><p style="margin: 0; font-size: calc(13px - var(--fz)); font-style: italic">Touche une case pour en savoir plus.</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; margin-top: 24px; border-top: 2px solid #5D4842; padding-top: 36px">
-<h3 style="font-size: calc(clamp(32px, 4vw, 56px) - var(--fz)); font-weight: 800">Et comment ça se passe</h3>
-<p class="hw2 bas">Quatre marches à monter. La première est offerte.<svg class="mh" aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c14 1 29 9 32 28M36 33l-9-6M36 33l5-10"/></svg></p>
+<h3 style="font-size: calc(clamp(32px, 4vw, 56px) - var(--fz)); font-weight: 800">Et comment ça se passe<span class="mb"> ?</span></h3>
+<p class="hw2 bas mh">Quatre marches à monter. La première est offerte !<svg class="mh" aria-hidden="true" viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c14 1 29 9 32 28M36 33l-9-6M36 33l5-10"/></svg></p>
 </div>
 <ol class="mh" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; align-items: end">
 <li class="s1 rise" style="background: #4A5CD6; color: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
@@ -442,7 +494,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <p style="margin: 0; font-weight: 700; font-size: calc(12px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase; color: #4A5CD6"><span data-v="msTag"></span></p>
 <h3 style="font-size: calc(20px - var(--fz))"><span data-v="msTitle"></span></h3>
 <p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="msText"></span></p>
-<div data-if="msCta" style="display: none"><a class="btn" href="#contact" style="background: #4A5CD6; color: #fff; min-height: 44px">Réserver mon bilan</a></div>
+<div data-if="msCta" style="display: none"><a class="btn" href="#contact" style="background: #4A5CD6; color: #fff; min-height: 44px">Réserver mon bilan <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div>
 </div>
 </div>
@@ -454,7 +506,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Quelle formule est faite pour toi ?</h2>
+<h2 class="mch" style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Quelle formule est faite pour toi ?</h2>
 </div>
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
 <legend style="font: 700 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; padding: 0; margin-bottom: 12px">1. Tu veux travailler quoi ?</legend>
@@ -478,13 +530,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 32px">
-<div aria-live="polite" style="background: #fff; color: #5D4842; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; align-items: flex-start; transform: rotate(1.2deg)">
+<div aria-live="polite" style="background: #fff; color: #5D4842; border-radius: 32px; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; align-items: flex-start; transform: rotate(1.2deg)" class="reco">
 <p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase">Je te conseille</p>
 <h3 style="font-size: calc(clamp(34px, 4vw, 52px) - var(--fz)); font-weight: 800; color: #4A5CD6"><span data-v="recoName"></span></h3>
 <p style="margin: 0"><span data-v="recoText"></span></p>
 <p style="margin: 0; font: 800 calc(30px - var(--fz)) 'Bricolage Grotesque', sans-serif"><span data-v="recoPrice"></span></p>
 <p style="margin: 0; font-size: calc(15px - var(--fz))"><span data-v="recoNote"></span></p>
-<a class="btn" href="#contact" style="background: #4A5CD6; color: #fff">On en parle au bilan offert</a>
+<a class="btn" href="#contact" style="background: #4A5CD6; color: #fff"><span class="dk">On en parle au bilan offert</span><span class="mb">Parlons-en <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div>
 <div style="border: 2px solid rgba(255,255,255,.7); border-radius: 28px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
@@ -505,17 +557,17 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w" style="display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Les formules</h2>
+<h2 class="mch" style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Les formules</h2>
 <p class="mh" style="margin: 0; max-width: 28em">Plus tu t'engages longtemps, plus le tarif mensuel baisse. Et comme tu le sais : quand on investit, on honore ses rendez-vous.</p>
 </div>
-<div role="group" aria-label="Durée d'engagement" style="display: flex; flex-wrap: wrap; gap: 6px; background: #fff; border-radius: 28px; padding: 6px">
+<div role="group" aria-label="Durée d'engagement" class="tm" style="display: flex; flex-wrap: wrap; gap: 6px; background: #fff; border-radius: 28px; padding: 6px">
 <span data-list="terms" style="display: contents"></span>
 </div>
 </div>
-<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; align-items: stretch">
+<div class="sc inf" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; align-items: stretch">
 <span data-list="plans" style="display: contents"></span>
 </div>
-<div class="sc" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
+<div class="duo" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
 <div style="background: #fff; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
 <h3 style="font-size: calc(24px - var(--fz))">Option suivi nutritionnel</h3>
 <p style="margin: 0; font-size: calc(16px - var(--fz))">À ajouter aux formules Essentielle, Équilibre et Intensive.</p>
@@ -533,8 +585,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section id="nutrition" class="sec">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; align-self: flex-start; background: #4A5CD6; color: #fff; border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.06em; text-transform: uppercase">Nouveau · côté nutrition</p>
-<h2 style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Apprendre à se nourrir, sans culpabiliser</h2>
+<p style="margin: 0; align-self: flex-start; background: #4A5CD6; color: #fff; border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.06em; text-transform: uppercase" class="popm">Nouveau · côté nutrition</p>
+<h2 class="mch" style="font-size: calc(clamp(40px, 5.4vw, 72px) - var(--fz)); font-weight: 800">Apprendre à se nourrir, sans culpabiliser</h2>
 <div class="mh" style="display: flex; flex-direction: column; gap: 16px">
 <div class="rise tilt" style="background: #F6F0EA; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
 <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; width: 100%">
@@ -563,13 +615,13 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </div>
 </div>
 </div>
-<img loading="lazy" decoding="async" class="mh" src="img/cuisine.jpg" alt="Aurore en train de couper des carottes dans sa cuisine, en souriant" style="width: 100%; max-width: 500px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 240px 240px 32px 32px; justify-self: center">
+<img loading="lazy" decoding="async" class="nimg" src="img/cuisine.jpg" alt="Aurore en train de couper des carottes dans sa cuisine, en souriant" style="width: 100%; max-width: 500px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 240px 240px 32px 32px; justify-self: center">
 </div>
 </section>
 
 <section class="sec" style="background: #F6F0EA; overflow: hidden">
 <div class="w" style="display: flex; flex-direction: column; gap: 28px">
-<h2 style="font-size: calc(clamp(44px, 6.4vw, 92px) - var(--fz)); font-weight: 800; max-width: 11em; color: #4A5CD6">Mes coachés en parlent mieux que moi</h2>
+<h2 class="mch" style="font-size: calc(clamp(44px, 6.4vw, 92px) - var(--fz)); font-weight: 800; max-width: 11em; color: #4A5CD6">Mes coachés en parlent mieux que moi</h2>
 </div>
 <div class="car" style="margin-top: 40px; padding-block: 12px 20px">
 <div class="run" style="gap: 0; animation-duration: 45s">
@@ -611,7 +663,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div style="display: flex; flex-wrap: wrap; gap: 10px; width: 100%; align-items: flex-end">
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: calc(15px - var(--fz)); flex: 1 1 220px">Ton e-mail
 <input id="guide-email" type="email" autocomplete="email" placeholder="prenom@exemple.fr" style="min-height: 52px; border-radius: 999px; border: 2px solid #5D4842; padding: 0 20px; font: 500 calc(17px - var(--fz)) 'Instrument Sans', sans-serif; color: #5D4842; box-sizing: border-box; width: 100%"></label>
-<button type="button" class="btn" data-click="sendGuide" style="background: #4A5CD6; color: #fff">Je le reçois</button>
+<button type="button" class="btn" data-click="sendGuide" style="background: #4A5CD6; color: #fff"><span class="dk">Je le reçois</span><span class="mb">Recevoir mon guide</span></button>
 </div>
 </div>
 <div data-if="guideDone" style="display: none">
@@ -632,19 +684,19 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <div class="w sec" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 26px; align-items: flex-start">
 <p style="margin: 0; font-weight: 700; font-size: calc(15px - var(--fz)); letter-spacing: 0.12em; text-transform: uppercase; color: #E4D6CB">Premier bilan téléphonique offert</p>
-<h2 style="font-size: calc(clamp(44px, 6.4vw, 88px) - var(--fz)); font-weight: 800; line-height: 0.95">On commence par en parler ?</h2>
+<h2 class="mch" style="font-size: calc(clamp(44px, 6.4vw, 88px) - var(--fz)); font-weight: 800; line-height: 0.95">On commence par en parler ?</h2>
 <p class="lead" style="margin: 0; font-size: calc(clamp(18px, 1.6vw, 22px) - var(--fz))">Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd'hui. On regarde ensemble quelle formule aurait du sens pour toi.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a class="btn" href="mailto:aurore.dkh@gmail.com?subject=Je%20pr%C3%A9pare%20mon%20appel%20bilan" style="background: #fff; color: #2B2420">Préparer mon appel <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<a class="btn pm" href="mailto:aurore.dkh@gmail.com?subject=Je%20pr%C3%A9pare%20mon%20appel%20bilan" style="background: #fff; color: #2B2420">Préparer mon appel <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
 <a class="btn" href="tel:+33659788944" style="border-color: #F6F0EA; color: #F6F0EA">06 59 78 89 44</a>
 </div>
-<p class="hw2"><span>Ou viens me dire bonjour sur Instagram : <a href="https://www.instagram.com/aurore_dkh/" style="color: #fff; font-weight: 700">@aurore_dkh</a></span></p>
+<p class="hw2"><span>Ou viens me dire bonjour sur Instagram : <a class="popm" href="https://www.instagram.com/aurore_dkh/" style="color: #fff; font-weight: 700; display: inline-block">@aurore_dkh</a></span></p>
 </div>
 <img loading="lazy" decoding="async" class="ph" src="img/laptop.jpg" alt="Aurore, souriante, en visio sur son ordinateur, assise sur son plan de travail" style="width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 28%; border-radius: 32px; transform: rotate(2deg); justify-self: center">
 </div>
 <div class="w" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 24px 110px; border-top: 1px solid rgba(246,240,234,.3); font-size: calc(15px - var(--fz))">
 <span><span style="font: 800 calc(20px - var(--fz)) 'Inter Tight', sans-serif; letter-spacing: -0.045em; color: #fff">aurore<i>.dkh</i></span> · Coach sportive &amp; nutrition</span>
-<span><a href="#guide" style="color: #fff; font-weight: 700">Recevoir le guide gratuit</a> · aurore.dkh@gmail.com · [Mentions légales]</span>
+<span><a href="#guide" style="color: #fff; font-weight: 700">Recevoir le guide gratuit</a> · aurore.dkh@gmail.com · <span class="dk">[Mentions légales]</span><span class="mb">Mentions légales</span></span>
 </div>
 </section>
 
@@ -655,7 +707,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 </div>
 <script>
-const TPL={"mq": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; min-height: 86px; font: 700 calc(16px - var(--fz))/1.2 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.t }}</button>"}, "mr": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.aria }}\" data-pick style=\"position: absolute; left: {{ o.x }}; top: {{ o.y }}; width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; font: 800 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.n }}</button>"}, "mp": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 700 calc(14px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"width: 44px; height: 44px; border-radius: 50%; background: {{ o.ibg }}; display: inline-flex; align-items: center; justify-content: center\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"{{ o.ifg }}\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"{{ o.d }}\"/></svg></span>{{ o.t }}</button>"}, "ms": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 16px; padding: 10px; height: {{ o.h }}; display: flex; flex-direction: column; justify-content: space-between; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"font: 800 {{ o.fs }}/0.9 'Bricolage Grotesque', sans-serif; color: {{ o.nc }}\">{{ o.n }}</span><span style=\"font: 700 calc(12px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span></button>"}, "goals": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "places": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "rythms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "terms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "plans": {"as": "p", "html": "<div style=\"background: {{ p.bg }}; color: {{ p.fg }}; border-radius: 28px; padding: 30px 26px; display: flex; flex-direction: column; gap: 16px\">\n<p style=\"margin: 0; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase\">{{ p.tag }}</p>\n<h3 style=\"font-size: calc(32px - var(--fz)); font-weight: 800; min-height: 64px\">{{ p.name }}</h3>\n<p style=\"margin: 0; font-size: calc(16px - var(--fz)); min-height: 4.6em\">{{ p.desc }}</p>\n<p class=\"pp\" style=\"margin: 0; font: 800 calc(56px - var(--fz))/1 'Bricolage Grotesque', sans-serif\">{{ p.price }} €<span style=\"font: 600 calc(16px - var(--fz)) 'Instrument Sans', sans-serif\"> / mois</span></p>\n<p style=\"margin: 0; font-size: calc(15px - var(--fz)); min-height: 3em\">{{ p.total }}</p>\n<a class=\"btn\" href=\"{{ p.mail }}\" style=\"background: {{ p.btnBg }}; color: {{ p.btnFg }}; justify-content: center; text-align: center; margin-top: auto\"><span>{{ p.cta }}</span></a>\n</div>"}, "mn": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: {{ o.bg }}; color: {{ o.fg }}\"><span style=\"font: 700 calc(16px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span><span style=\"font-size: calc(13px - var(--fz))\">{{ o.sub }}</span><span style=\"font: 800 calc(26px - var(--fz))/1.1 'Bricolage Grotesque', sans-serif; color: {{ o.pc }}\">{{ o.price }}</span></button>"}, "testis": {"as": "t", "html": "<figure aria-hidden=\"{{ t.hide }}\" style=\"margin: 0 20px 0 0; flex: none; width: min(82vw, 420px); box-sizing: border-box; background: #fff; border: 3px solid #4A5CD6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; transform: rotate({{ t.rot }})\">\n<span aria-hidden=\"true\" style=\"font: 800 calc(72px - var(--fz))/0.6 'Bricolage Grotesque', sans-serif; color: #4A5CD6; margin-top: 14px\">“</span>\n<blockquote class=\"bq\" style=\"margin: 0; font: 700 calc(22px - var(--fz))/1.3 'Bricolage Grotesque', sans-serif\">{{ t.q }}</blockquote>\n<figcaption style=\"font-size: calc(16px - var(--fz)); font-weight: 700; color: #4A5CD6; margin-top: auto\">[Prénom, âge] · [Formule suivie]</figcaption>\n</figure>"}};
+const TPL={"mq": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; min-height: 86px; font: 700 calc(16px - var(--fz))/1.2 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.t }}</button>"}, "mr": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.aria }}\" data-pick style=\"position: absolute; left: {{ o.x }}; top: {{ o.y }}; width: 52px; height: 52px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; font: 800 calc(22px - var(--fz)) 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.n }}</button>"}, "mp": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font: 700 calc(14px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"width: 44px; height: 44px; border-radius: 50%; background: {{ o.ibg }}; display: inline-flex; align-items: center; justify-content: center\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"{{ o.ifg }}\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"{{ o.d }}\"/></svg></span>{{ o.t }}</button>"}, "ms": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" aria-label=\"{{ o.n }}. {{ o.t }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 16px; padding: 10px; height: {{ o.h }}; display: flex; flex-direction: column; justify-content: space-between; background: {{ o.bg }}; color: {{ o.fg }}\"><span aria-hidden=\"true\" style=\"font: 800 {{ o.fs }}/0.9 'Bricolage Grotesque', sans-serif; color: {{ o.nc }}\">{{ o.n }}</span></button>"}, "goals": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "places": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "rythms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 2px solid #fff; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "terms": {"as": "o", "html": "<button type=\"button\" class=\"pill\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; background: {{ o.bg }}; color: {{ o.fg }}\">{{ o.label }}</button>"}, "plans": {"as": "p", "html": "<div style=\"background: {{ p.bg }}; color: {{ p.fg }}; border-radius: 28px; padding: 30px 26px; display: flex; flex-direction: column; gap: 16px\">\n<p style=\"margin: 0; font-weight: 700; font-size: calc(14px - var(--fz)); letter-spacing: 0.08em; text-transform: uppercase\">{{ p.tag }}</p>\n<h3 style=\"font-size: calc(32px - var(--fz)); font-weight: 800; min-height: 64px\">{{ p.name }}</h3>\n<p style=\"margin: 0; font-size: calc(16px - var(--fz)); min-height: 4.6em\">{{ p.desc }}</p>\n<p class=\"pp\" style=\"margin: 0; font: 800 calc(56px - var(--fz))/1 'Bricolage Grotesque', sans-serif\">{{ p.price }} €<span style=\"font: 600 calc(16px - var(--fz)) 'Instrument Sans', sans-serif\"> / mois</span></p>\n<p style=\"margin: 0; font-size: calc(15px - var(--fz)); min-height: 3em\">{{ p.total }}</p>\n<a class=\"btn\" href=\"{{ p.mail }}\" style=\"background: {{ p.btnBg }}; color: {{ p.btnFg }}; justify-content: center; text-align: center; margin-top: auto\"><span>{{ p.cta }}</span></a>\n</div>"}, "mn": {"as": "o", "html": "<button type=\"button\" aria-pressed=\"{{ o.on }}\" data-pick style=\"border: 0; cursor: pointer; font-family: inherit; text-align: left; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: {{ o.bg }}; color: {{ o.fg }}\"><span style=\"font: 700 calc(16px - var(--fz))/1.15 'Bricolage Grotesque', sans-serif\">{{ o.t }}</span><span style=\"font-size: calc(13px - var(--fz))\">{{ o.sub }}</span><span style=\"font: 800 calc(26px - var(--fz))/1.1 'Bricolage Grotesque', sans-serif; color: {{ o.pc }}\">{{ o.price }}</span></button>"}, "testis": {"as": "t", "html": "<figure aria-hidden=\"{{ t.hide }}\" style=\"margin: 0 20px 0 0; flex: none; width: min(82vw, 420px); box-sizing: border-box; background: #fff; border: 3px solid #4A5CD6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; transform: rotate({{ t.rot }})\">\n<span aria-hidden=\"true\" style=\"font: 800 calc(72px - var(--fz))/0.6 'Bricolage Grotesque', sans-serif; color: #4A5CD6; margin-top: 14px\">“</span>\n<blockquote class=\"bq\" style=\"margin: 0; font: 700 calc(22px - var(--fz))/1.3 'Bricolage Grotesque', sans-serif\">{{ t.q }}</blockquote>\n<figcaption style=\"font-size: calc(16px - var(--fz)); font-weight: 700; color: #4A5CD6; margin-top: auto\">[Prénom, âge] · [Formule suivie]</figcaption>\n</figure>"}};
 class DCLogic{constructor(p){this.props=p||{};}setState(p){Object.assign(this.state,p);update();}}
 class Component extends DCLogic {
   constructor(props) {
@@ -706,7 +758,7 @@ class Component extends DCLogic {
     });
     const nutri = ['Proposée à partir de 3 mois d\u2019engagement', '+ 80 € / mois', '+ 50 € / mois', 'Offerte sur 12 mois'][t];
 
-    const QA = ["Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.", "J\u2019ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire.", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."];
+    const QA = ["Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière.", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances.", "Il n\u2019y a pas d\u2019âge pour s\u2019y mettre. On part de ton niveau, et on avance à ton rythme.", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."];
     const RS = [["La motivation", "Quelqu\u2019un derrière toi qui te pousse à te surpasser : c\u2019est toujours une motivation plus forte que la tienne un dimanche soir."], ["L\u2019objectivité", "Il est rare d\u2019être objectif envers soi-même. Je t\u2019aide à garder les pieds sur terre, pour reconnaître vraiment ton évolution."], ["Ta posture s\u2019améliore", "Je corrige tes mouvements, quel que soit ton sport. Moins de blessures, et des progrès qui arrivent plus vite."], ["Une charge mentale en moins", "Tu n\u2019as plus à te soucier de planifier ta séance. Je m\u2019en charge, il ne te reste qu\u2019à suivre."], ["Ta coach t\u2019attend", "Un rendez-vous fixé, c\u2019est difficile de faire marche arrière. Par respect, tu viens. (Même si parfois, tu auras un impératif.)"], ["Un vrai retour sur investissement", "Quand on investit, on honore ses engagements. Tu es plus assidu·e, et les résultats suivent."], ["Des objectifs atteints plus vite", "Et plus sereinement. Avec un suivi qui te correspond entièrement, tes objectifs deviennent beaucoup plus accessibles."]];
     const PS = [["Coaching sportif", "Musculation et renforcement musculaire, à ton niveau. Je corrige tes mouvements, tu progresses sans te blesser.", "M6.500 6.500v11M17.500 6.500v11M3 9.500v5M21 9.500v5M6.500 12h11"], ["Nutrition", "Un rééquilibrage alimentaire, pas un régime. Certifiée en nutrition et en naturopathie, spécialisée en santé hormonale de la femme.", "M12 7c-2-2.500-7-1.500-7 4 0 4.500 3.500 9 7 9s7-4.500 7-9c0-5.500-5-6.500-7-4zM12 7c0-2 1-3.500 3-4"], ["Le combo", "Bouger et bien manger, ensemble : tes objectifs arrivent plus vite, et plus sereinement.", "M13 2 4 14h7l-1 8 9-12h-7z"]];
     const SS = [["Offert · par téléphone", "Le bilan", "Raconte-moi ce que tu aimerais réussir et ce qui te freine aujourd\u2019hui. Je t\u2019explique tout, tu décides ensuite."], ["Sur mesure", "Ton programme", "Tes objectifs deviennent ton programme. Le tien, pas celui de la voisine."], ["Chez toi ou en visio", "On s\u2019y met", "Tu n\u2019as plus à planifier ta séance : je m\u2019en charge, tu suis. Et on rigole un peu au passage."], ["Tout au long du suivi", "On ajuste", "Ta vie bouge, ton programme aussi. On regarde ton évolution avec objectivité, et on adapte."]];
@@ -731,13 +783,13 @@ class Component extends DCLogic {
       moti: s.moti, fire: s.moti >= 100, setMoti: (e) => this.setState({ moti: Number(e.target.value) }),
       motiMsg: s.moti >= 100 ? 'En feu ! Réserve ton bilan tant que c\u2019est chaud.' : s.moti >= 65 ? 'Ça chauffe. Encore un petit effort…' : s.moti >= 25 ? 'Il y a de l\u2019idée. Le reste, on va le chercher ensemble.' : 'On a vu pire. Et c\u2019est justement mon métier.',
       away: s.away,
-      mq: [["« Je m\u2019y remets lundi. »", "Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière."], ["« J\u2019ai pas le temps. »", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances."], ["« Passé un certain âge, c\u2019est foutu. »", "J\u2019ai commencé la muscu à 35 ans. La suite est un peu plus bas, et elle va te plaire."], ["« Je mange équilibré. En théorie. »", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."]].map((x, i) => ({ t: x[0], a: x[1], on: s.mq === i ? 'true' : 'false', bg: s.mq === i ? '#4A5CD6' : '#F6F0EA', fg: s.mq === i ? '#fff' : '#5D4842', pick: () => this.setState({ mq: s.mq === i ? -1 : i }) })),
+      mq: [["« Je m\u2019y remets lundi. »", "Ça fait combien de lundis, déjà ? Avec un rendez-vous fixé, difficile de faire marche arrière."], ["« J\u2019ai pas le temps. »", "On construit la routine qui rentre dans ta semaine. Chez toi, au travail ou en vacances."], ["« Passé un certain âge, c\u2019est foutu. »", "Il n\u2019y a pas d\u2019âge pour s\u2019y mettre. On part de ton niveau, et on avance à ton rythme."], ["« Je mange équilibré. En théorie. »", "On ne supprime pas le chocolat. On apprend à manger en fonction de toi et de tes objectifs."]].map((x, i) => ({ t: x[0], a: x[1], on: s.mq === i ? 'true' : 'false', bg: s.mq === i ? '#4A5CD6' : '#F6F0EA', fg: s.mq === i ? '#fff' : '#5D4842', pick: () => this.setState({ mq: s.mq === i ? -1 : i }) })),
       mqOpen: s.mq >= 0, mqText: s.mq >= 0 ? QA[s.mq] : '', mqHint: s.mq < 0,
       mr: RS.map((x, i) => { const a = (-90 + i * 360 / 7) * Math.PI / 180; return { n: i + 1, aria: 'Raison ' + (i + 1) + ' : ' + x[0], x: Math.round(114 + 108 * Math.cos(a)) + 'px', y: Math.round(114 + 108 * Math.sin(a)) + 'px', on: s.mr === i ? 'true' : 'false', bg: s.mr === i ? '#fff' : '#4A5CD6', fg: s.mr === i ? '#4A5CD6' : '#fff', pick: () => this.setState({ mr: i }) }; }),
       mrTitle: (s.mr + 1) + '. ' + RS[s.mr][0], mrText: RS[s.mr][1],
       mp: PS.map((x, i) => ({ t: x[0], d: x[2], on: s.mp === i ? 'true' : 'false', bg: s.mp === i ? '#4A5CD6' : '#fff', fg: s.mp === i ? '#fff' : '#5D4842', ibg: s.mp === i ? '#fff' : '#4A5CD6', ifg: s.mp === i ? '#4A5CD6' : '#fff', pick: () => this.setState({ mp: s.mp === i ? -1 : i }) })),
       mpOpen: s.mp >= 0, mpText: s.mp >= 0 ? PS[s.mp][1] : '', mpHint: s.mp < 0,
-      ms: SS.map((x, i) => ({ n: i + 1, t: x[1], h: (96 + i * 26) + 'px', fs: (34 + i * 8) + 'px', on: s.ms === i ? 'true' : 'false', bg: s.ms === i ? '#4A5CD6' : '#fff', fg: s.ms === i ? '#fff' : '#5D4842', nc: s.ms === i ? '#fff' : '#4A5CD6', pick: () => this.setState({ ms: i }) })),
+      ms: SS.map((x, i) => ({ n: i + 1, t: x[1], h: (58 + i * 16) + 'px', fs: (34 + i * 8) + 'px', on: s.ms === i ? 'true' : 'false', bg: s.ms === i ? '#4A5CD6' : '#fff', fg: s.ms === i ? '#fff' : '#5D4842', nc: s.ms === i ? '#fff' : '#4A5CD6', pick: () => this.setState({ ms: i }) })),
       msTag: SS[s.ms][0], msTitle: SS[s.ms][1], msText: SS[s.ms][2], msCta: s.ms === 0,
       mn: NS.map((x, i) => ({ t: x[0], sub: x[1], price: x[2], on: s.mn === i ? 'true' : 'false', bg: s.mn === i ? '#4A5CD6' : '#F6F0EA', fg: s.mn === i ? '#fff' : '#5D4842', pc: s.mn === i ? '#fff' : '#4A5CD6', pick: () => this.setState({ mn: i }) })),
       mnText: NS[s.mn][3], mnCta: NS[s.mn][4], mnHref: NS[s.mn][5],
@@ -798,16 +850,20 @@ if(c.componentDidMount)c.componentDidMount();
 <dialog id="dlg-pay" class="dlg" aria-labelledby="dp-t" data-lenis-prevent>
 <button type="button" class="x" data-fermer aria-label="Fermer">×</button>
 <div class="col">
-<h2 id="dp-t">Ton récapitulatif</h2>
-<div class="card col" style="gap: 8px">
-<div class="lg"><h3 id="dp-nom" style="font-size: 22px; line-height: 1.1"></h3><b id="dp-prix" style="font: 800 22px 'Bricolage Grotesque', sans-serif"></b></div>
-<p id="dp-desc" class="mini"></p>
+<h2 id="dp-t">Ta commande</h2>
+<details class="tir" id="dp-abo"><summary>Abonnements</summary>
+<div class="col" style="gap: 14px">
+<div id="dp-plans" class="opts"></div>
+<div class="col" style="gap: 8px"><p class="mini" style="font-weight: 700">Durée d'engagement</p><div id="dp-pills" class="pills"><button type="button">Sans engagement</button><button type="button">3 mois</button><button type="button">6 mois</button><button type="button">12 mois</button></div></div>
+<label class="ck"><input id="dp-nut" type="checkbox"><span id="dp-nutl"></span></label>
 </div>
-<div id="dp-eng" class="col" style="gap: 8px"><p class="mini" style="font-weight: 700">Durée d'engagement</p><div id="dp-pills" class="pills"><button type="button">Sans engagement</button><button type="button">3 mois</button><button type="button">6 mois</button><button type="button">12 mois</button></div></div>
-<div id="dp-opt" class="card lg"><label class="ck"><input id="dp-nut" type="checkbox"><span id="dp-nutl"></span></label></div>
-<div class="card lg"><label class="ck"><input id="dp-kdo" type="checkbox"><span>Ajouter une carte cadeau à offrir</span></label><label style="display: flex; align-items: center; gap: 8px; font-weight: 600"><span class="mini">Montant</span><input id="dp-kdom" type="number" min="25" step="5" inputmode="numeric" placeholder="50" aria-label="Montant de la carte cadeau en euros"><span>€</span></label></div>
+</details>
+<details class="tir" id="dp-carte"><summary>À la carte</summary>
+<div id="dp-items" class="opts"></div>
+</details>
+<div class="card lg"><label class="ck"><input id="dp-kdo" type="checkbox"><span>Carte cadeau à offrir</span></label><label style="display: flex; align-items: center; gap: 8px; font-weight: 600"><span class="mini">Montant</span><input id="dp-kdom" type="number" min="25" step="5" inputmode="numeric" placeholder="50" aria-label="Montant de la carte cadeau en euros"><span>€</span></label></div>
+<div class="card col" style="gap: 6px"><div class="lg"><b id="dp-nom" style="font: 800 20px 'Bricolage Grotesque', sans-serif"></b><b id="dp-prix" style="font: 800 20px 'Bricolage Grotesque', sans-serif"></b></div><p id="dp-suite" class="mini"></p></div>
 <div class="lg"><div><p class="mini" style="font-weight: 700">À régler aujourd'hui</p><p id="dp-tot" class="tot" style="margin: 4px 0 0"></p></div><button type="button" id="dp-go" class="btn" style="background: #4A5CD6; color: #fff">Passer au paiement</button></div>
-<p id="dp-suite" class="mini"></p>
 <p id="dp-ok" role="status" hidden style="margin: 0; font-weight: 700; color: #4A5CD6">Maquette : le paiement sécurisé sera branché ici à la mise en ligne.</p>
 <p class="mini"><a href="#contact" data-fermer style="font-weight: 700">Je préfère d'abord mon bilan offert</a></p>
 </div>
@@ -828,14 +884,15 @@ cur.addEventListener('animationend',(e)=>{if(e.animationName==='fl-lift')cur.rem
 const head=document.getElementById('top');head.classList.add('gh');head.removeAttribute('id');const ancre=document.createElement('i');ancre.id='top';ancre.style.cssText='position:absolute;top:0;left:0';document.body.prepend(ancre);
 const mes=()=>root.style.setProperty('--hh',(head.offsetHeight+(innerWidth<=720?16:20))+'px');mes();addEventListener('resize',mes);
 // lumière d'aurore
-const AU={hero:[['#5C6EE8','-8%','-30%',.34,23],['#FFC46B','58%','18%',.5,17],['#ffffff','18%','46%',.9,21]],bleu:[['#8E9BFF','60%','-20%',.55,19],['#2A379F','-12%','40%',.7,24],['#FFC46B','70%','62%',.22,21]],brun:[['#8A6A60','55%','-25%',.6,22],['#5C6EE8','-15%','45%',.3,18],['#FFC46B','72%','60%',.16,25]],sable:[['#ffffff','-10%','-10%',.9,20],['#5C6EE8','64%','22%',.22,24],['#FFC46B','10%','62%',.34,18]]};
+const AU={hero:[['#FFC46B','58%','18%',.5,17],['#ffffff','18%','46%',.9,21]],bleu:[['#8E9BFF','60%','-20%',.55,19],['#2A379F','-12%','40%',.7,24],['#FFC46B','70%','62%',.22,21]],brun:[['#8A6A60','55%','-25%',.6,22],['#5C6EE8','-15%','45%',.3,18],['#FFC46B','72%','60%',.16,25]],sable:[['#ffffff','-10%','-10%',.9,20],['#5C6EE8','64%','22%',.22,24],['#FFC46B','10%','62%',.34,18]]};
 const aurora=(sec,k)=>{if(!sec)return;const a=document.createElement('div');a.className='au';a.setAttribute('aria-hidden','true');a.innerHTML=AU[k].map((b,i)=>`<i style="--c:${b[0]};--x:${b[1]};--y:${b[2]};opacity:${b[3]};--d:${b[4]}s;--tx:${i%2?-8:9}vw;--ty:${i%2?6:-7}vh;--k:${14+i*10}px"></i>`).join('');sec.prepend(a);};
 const hero=head.nextElementSibling;
 aurora(hero,'hero');aurora(document.getElementById('raisons'),'bleu');aurora(document.getElementById('quiz'),'bleu');aurora(document.getElementById('moi'),'brun');aurora(document.getElementById('tarifs'),'sable');aurora(document.getElementById('faq'),'sable');aurora(document.getElementById('contact'),'brun');
 if(fine)hero.addEventListener('pointermove',(e)=>{hero.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));hero.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3));});
 // titres : mot par mot
 const dyn='[data-v],[data-list],[data-if]';
-const split=(h)=>{let n=0;const walk=(el)=>{[...el.childNodes].forEach((c)=>{if(c.nodeType===3){if(!c.nodeValue.trim())return;const f=document.createDocumentFragment();(h.classList.contains('chars')?c.nodeValue.split(/(\s+|)/):c.nodeValue.split(/(\s+)/)).forEach((w)=>{if(!w)return;if(/^\s+$/.test(w)){f.append(' ');return;}const o=document.createElement('span');o.className='wd';const i=document.createElement('span');i.textContent=w;i.style.setProperty('--n',n++);o.append(i);f.append(o);});c.replaceWith(f);}else if(c.nodeType===1&&!c.classList.contains('rot')&&c.tagName!=='BR'&&c.tagName!=='svg')walk(c);else if(c.nodeType===1&&c.classList.contains('rot')){c.classList.add('rv');c.style.setProperty('--i',4);rot=c;}});};let rot=null;walk(h);h.classList.add('ws');return rot;};
+const petit=innerWidth<=720;
+const split=(h)=>{let n=0;const lettres=h.classList.contains('chars')||(petit&&h.classList.contains('mch'));if(lettres)h.classList.add('chars');if(lettres&&h.classList.contains('mch'))h.style.setProperty('--pas','26ms');const walk=(el)=>{[...el.childNodes].forEach((c)=>{if(c.nodeType===3){if(!c.nodeValue.trim())return;const f=document.createDocumentFragment();c.nodeValue.split(/(\s+)/).forEach((w)=>{if(!w)return;if(/^\s+$/.test(w)){f.append(' ');return;}const un=(t,into)=>{const o=document.createElement('span');o.className='wd';const i=document.createElement('span');i.textContent=t;i.style.setProperty('--n',n++);o.append(i);into.append(o);};if(lettres){const g=document.createElement('span');g.style.whiteSpace='nowrap';[...w].forEach((ch)=>un(ch,g));f.append(g);}else un(w,f);});c.replaceWith(f);}else if(c.nodeType===1&&!c.classList.contains('rot')&&c.tagName!=='BR'&&c.tagName!=='svg')walk(c);else if(c.nodeType===1&&c.classList.contains('rot')){c.classList.add('rv');c.style.setProperty('--i',4);rot=c;}});};let rot=null;walk(h);h.classList.add('ws');return rot;};
 const compte=(el)=>{const but=Number(el.dataset.count),cible=el.querySelector('.wd>span')||el,t0=performance.now(),dur=1500;cible.textContent='0';const pas=(now)=>{const k=Math.min(1,(now-t0)/dur),v=Math.round(but*(1-Math.pow(1-k,3)));cible.textContent=String(v);if(k<1)requestAnimationFrame(pas);else cible.animate([{scale:1},{scale:1.18},{scale:1}],{duration:500,easing:'cubic-bezier(.34,1.56,.64,1)'});};requestAnimationFrame(pas);};
 const seen=new Set(),targets=[];
 const add=(el,cls,i)=>{if(seen.has(el))return;seen.add(el);if(cls)el.classList.add(cls);if(i!=null)el.style.setProperty('--i',i);targets.push(el);};
@@ -856,6 +913,8 @@ const tick=()=>{const y=scrollY,dy=y-ly;ly=y;vel+=(Math.abs(dy)-vel)*.12;
   if(halo){hx+=(px-hx)*.22;hy+=(py-hy)*.22;halo.style.translate=hx.toFixed(1)+'px '+hy.toFixed(1)+'px';}
   requestAnimationFrame(tick);};
 requestAnimationFrame(tick);
+// éléments qui « poppent » à l'arrivée (mobile)
+const pio=new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting){pio.unobserve(e.target);e.target.classList.add('pop-go');}}),{threshold:.6});setTimeout(()=>$('.popm').forEach((e)=>pio.observe(e)),1950);
 // le bouton flottant s'efface en bas de page, où le contact est déjà à l'écran
 const fin=document.getElementById('contact');if(fin)new IntersectionObserver((es)=>es.forEach((e)=>root.classList.toggle('fin',e.isIntersecting)),{threshold:.15}).observe(fin);
 // halo bleu autour du pointeur
@@ -872,41 +931,55 @@ if(document.startViewTransition&&typeof update==='function'){let want=false;docu
 const A=document.getElementById('dlg-ateliers'),P=document.getElementById('dlg-pay');
 if(!A||!P||!A.showModal)return;
 const q=(s,c=P)=>c.querySelector(s);
-const PL={'Essentielle':['Un rendez-vous par semaine avec moi, chez toi.',[345,310,295,275]],'Équilibre':['Une séance avec moi + 1 à 2 séances en autonomie sur ton programme perso.',[405,365,345,325]],'Intensive':['Deux rendez-vous par semaine, chez toi.',[695,625,590,555]],'100 % Distancielle':['Visio tous les 15 jours + retour chaque semaine.',[150,135,125,120]]};
-const BOTH=[250,225,210,200],NUT=[null,80,50,0],MOIS=[0,3,6,12],TERM=['Sans engagement','3 mois','6 mois','12 mois'];
-let st={};
+const PL={'Essentielle':['1 séance par semaine, chez toi',[345,310,295,275]],'Équilibre':['1 séance + 1 à 2 en autonomie',[405,365,345,325]],'Intensive':['2 séances par semaine, chez toi',[695,625,590,555]],'100 % Distancielle':['Visio tous les 15 jours + retour chaque semaine',[150,135,125,120]]};
+const IT={unite:['Séance à l\u2019unité','À domicile',80],pack:['Pack de 5 séances','À domicile',375],atelier:['Atelier nutrition','En petit groupe',25],call:['Call Déclic','1 h en visio',65]};
+const BOTH=[250,225,210,200],NUT=[null,80,50,0],MOIS=[0,3,6,12];
+let st={sel:'Équilibre',t:3,lib:''};
 const fmt=(n)=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+' €';
 const ouvrir=(d)=>{d.showModal();if(window.__lenis)window.__lenis.stop();document.documentElement.style.overflow='hidden';};
 [A,P].forEach((d)=>{d.addEventListener('close',()=>{if(window.__lenis)window.__lenis.start();document.documentElement.style.overflow='';});d.addEventListener('click',(e)=>{if(e.target===d||e.target.closest('[data-fermer]'))d.close();});});
+const abo=q('#dp-abo'),carte=q('#dp-carte');
+[abo,carte].forEach((d)=>d.addEventListener('toggle',()=>{if(d.open)(d===abo?carte:abo).open=false;}));
+const radio=(id,nom,sous,prix)=>'<label><input type="radio" name="dp-choix" value="'+id+'"'+(st.sel===id?' checked':'')+'><span>'+nom+'<small>'+sous+'</small></span><b>'+prix+'</b></label>';
 const rendre=()=>{
-  const plan=PL[st.nom],dist=st.nom==='100 % Distancielle';
-  q('#dp-nom').textContent=plan?'Formule '+st.nom:st.nom;q('#dp-desc').textContent=plan?plan[0]:st.desc;
-  q('#dp-eng').hidden=!plan;q('#dp-opt').hidden=!plan;
-  let mensuel=0,unique=0,ligne='';
-  if(plan){
-    [...q('#dp-pills').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===st.t?'true':'false'));
-    const ck=q('#dp-nut'),lab=q('#dp-nutl');
-    if(dist){ck.disabled=false;lab.textContent='Sport ET nutrition (2 volets) : '+fmt(BOTH[st.t])+' / mois';mensuel=ck.checked?BOTH[st.t]:plan[1][st.t];}
-    else{const n=NUT[st.t];ck.disabled=n===null;if(n===null)ck.checked=false;lab.textContent=n===null?'Suivi nutritionnel : proposé à partir de 3 mois d\u2019engagement':n===0?'Suivi nutritionnel : offert sur 12 mois':'Suivi nutritionnel : + '+fmt(n)+' / mois';mensuel=plan[1][st.t]+(ck.checked&&n?n:0);}
-    ligne=MOIS[st.t]?'Puis '+fmt(mensuel)+' / mois pendant '+(MOIS[st.t]-1)+' mois.':'Puis '+fmt(mensuel)+' / mois, sans durée imposée.';
-  }else unique=st.prix;
+  const plan=PL[st.sel],dist=st.sel==='100 % Distancielle';
+  q('#dp-plans').innerHTML=Object.keys(PL).map((k)=>radio(k,k,PL[k][0],fmt(PL[k][1][st.t])+' / mois')).join('');
+  q('#dp-items').innerHTML=Object.keys(IT).map((k)=>radio(k,IT[k][0],k==='atelier'&&st.lib?st.lib:IT[k][1],fmt(IT[k][2]))).join('');
+  [...q('#dp-pills').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===st.t?'true':'false'));
+  const ck=q('#dp-nut'),lab=q('#dp-nutl');let prix=0,suite='';
+  if(dist){ck.disabled=false;lab.textContent='Ajouter le volet nutrition (2 volets) : '+fmt(BOTH[st.t])+' / mois';}
+  else{const n=NUT[st.t];ck.disabled=n===null;if(n===null)ck.checked=false;lab.textContent=n===null?'Volet nutrition : proposé à partir de 3 mois d\u2019engagement':n===0?'Ajouter le volet nutrition : offert sur 12 mois':'Ajouter le volet nutrition : + '+fmt(n)+' / mois';}
+  if(plan){prix=dist?(ck.checked?BOTH[st.t]:plan[1][st.t]):plan[1][st.t]+(ck.checked&&NUT[st.t]?NUT[st.t]:0);
+    q('#dp-nom').textContent='Formule '+st.sel+(ck.checked?' + nutrition':'');q('#dp-prix').textContent=fmt(prix)+' / mois';
+    suite=MOIS[st.t]?'Engagement '+MOIS[st.t]+' mois : puis '+fmt(prix)+' / mois pendant '+(MOIS[st.t]-1)+' mois.':'Sans engagement : puis '+fmt(prix)+' / mois, sans durée imposée.';}
+  else{const it=IT[st.sel];prix=it[2];q('#dp-nom').textContent=it[0];q('#dp-prix').textContent=fmt(prix);suite=(st.sel==='atelier'&&st.lib?st.lib+'. ':'')+'Paiement en une fois.';}
   const gk=q('#dp-kdo'),gm=q('#dp-kdom');gm.disabled=!gk.checked;const kdo=gk.checked?Math.max(0,Number(gm.value)||0):0;
-  q('#dp-prix').textContent=plan?fmt(mensuel)+' / mois':fmt(unique);
-  q('#dp-tot').textContent=fmt((plan?mensuel:unique)+kdo);
-  q('#dp-suite').textContent=(plan?ligne:'Paiement en une fois.')+(kdo?' Dont '+fmt(kdo)+' de carte cadeau.':'');
-  q('#dp-ok').hidden=true;
+  q('#dp-tot').textContent=fmt(prix+kdo);q('#dp-suite').textContent=suite+(kdo?' Dont '+fmt(kdo)+' de carte cadeau.':'');q('#dp-ok').hidden=true;
 };
-const payer=(o)=>{st=o;q('#dp-nut').checked=false;q('#dp-kdo').checked=false;q('#dp-kdom').value='';rendre();if(A.open)A.close();ouvrir(P);};
+const payer=(o)=>{st=Object.assign({sel:'Équilibre',t:3,lib:''},o);q('#dp-nut').checked=false;q('#dp-kdo').checked=false;q('#dp-kdom').value='';const estPlan=!!PL[st.sel];abo.open=estPlan;carte.open=!estPlan;rendre();if(A.open)A.close();ouvrir(P);};
 q('#dp-pills').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;st.t=[...b.parentNode.children].indexOf(b);rendre();});
-P.addEventListener('input',rendre);
+P.addEventListener('change',(e)=>{if(e.target.name==='dp-choix'){st.sel=e.target.value;if(!PL[st.sel])q('#dp-nut').checked=false;}rendre();});
+q('#dp-kdom').addEventListener('input',rendre);
 q('#dp-go').addEventListener('click',()=>{q('#dp-ok').hidden=false;});
-A.addEventListener('click',(e)=>{const b=e.target.closest('[data-atelier]');if(b)payer({nom:'Atelier nutrition · '+b.dataset.atelier,desc:'En petit groupe.',prix:25});});
+A.addEventListener('click',(e)=>{const b=e.target.closest('[data-atelier]');if(b)payer({sel:'atelier',lib:b.dataset.atelier});});
 document.addEventListener('click',(e)=>{
   const a=e.target.closest('a[href^="mailto:"]');if(!a||a.closest('.dlg'))return;const h=a.getAttribute('href');let s='';try{s=decodeURIComponent(h.split('subject=')[1]||'');}catch(_){}
-  if(s.indexOf('Formule ')===0){const m=s.slice(8).split(' — '),nom=m[0];if(!PL[nom])return;e.preventDefault();const t=Math.max(0,['sans engagement','3 mois','6 mois','12 mois'].indexOf(m[1]));payer({nom:nom,t:t});}
+  if(s.indexOf('Formule ')===0){const m=s.slice(8).split(' — '),nom=m[0];if(!PL[nom])return;e.preventDefault();payer({sel:nom,t:Math.max(0,['sans engagement','3 mois','6 mois','12 mois'].indexOf(m[1]))});}
   else if(/prochains ateliers/.test(s)){e.preventDefault();ouvrir(A);}
-  else if(/call Déclic/.test(s)){e.preventDefault();payer({nom:'Le call Déclic',desc:'1 h en visio, avec un questionnaire avant et ton plan d\u2019action après.',prix:65});}
+  else if(/call Déclic/.test(s)){e.preventDefault();payer({sel:'call'});}
 },true);
+// mobile : carrousel infini des formules
+const mob=matchMedia('(max-width:720px)'),inf=document.querySelector('.inf');
+if(inf){const list=inf.querySelector('[data-list]');let setW=0,rel=0,tm=0,n=0;
+  const cloner=()=>{if(!mob.matches){list.querySelectorAll('.cl').forEach((e)=>e.remove());return;}
+    if(list.querySelector('.cl'))return;const orig=[...list.children];n=orig.length;if(!n)return;
+    const mk=(e)=>{const c=e.cloneNode(true);c.classList.add('cl');c.setAttribute('aria-hidden','true');c.querySelectorAll('a,button').forEach((a)=>{a.tabIndex=-1;});return c;};
+    orig.forEach((e)=>list.append(mk(e)));orig.slice().reverse().forEach((e)=>list.prepend(mk(e)));
+    const k=list.children;setW=k[n].offsetLeft-k[0].offsetLeft;inf.scrollLeft=setW+rel;};
+  const recaler=()=>{if(!setW||!mob.matches)return;const x=inf.scrollLeft;if(x<setW*.5)inf.scrollLeft=x+setW;else if(x>=setW*1.5)inf.scrollLeft=x-setW;rel=((inf.scrollLeft-setW)%setW+setW)%setW;};
+  inf.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(recaler,110);},{passive:true});
+  new MutationObserver(()=>{if(!list.querySelector('.cl'))cloner();}).observe(list,{childList:true});
+  mob.addEventListener('change',cloner);cloner();}
 })();
 </script>
 </body>
